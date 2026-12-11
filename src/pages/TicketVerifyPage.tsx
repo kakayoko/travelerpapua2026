@@ -14,7 +14,8 @@ import {
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { getPaymentStatusLabel, getStatusLabel, getTicketStatusLabel } from '../utils/i18n';
-import { BOOKING_STATUS_STYLE, buildWhatsAppLink, formatIdr } from '../utils/validation';
+import { formatCurrencyForLocale } from '../utils/currency';
+import { BOOKING_STATUS_STYLE, buildWhatsAppLink } from '../utils/validation';
 import { PAYMENT_STATUS_STYLE, type GuestTicketLookupResult } from '../utils/travelSystem';
 import { ETicketQrModal } from '../components/common/ETicketQrModal';
 import type { Booking, ETicket } from '../types';
@@ -355,7 +356,8 @@ export function TicketVerifyPage() {
                 <div>
                   <span className="text-slate-500 block">{t('verify.paid_label')} / {t('verify.remaining_label')}</span>
                   <span className="font-mono font-semibold text-[#123B67]">
-                    {formatIdr(info.paid_amount)} / {formatIdr(info.remaining_amount)}
+                    {formatCurrencyForLocale(info.paid_amount, locale)} /{' '}
+                    {formatCurrencyForLocale(info.remaining_amount, locale)}
                   </span>
                 </div>
               </div>

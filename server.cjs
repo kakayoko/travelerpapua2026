@@ -220,7 +220,24 @@ var SERVICE_SEED = {
       short_description: "Timber overwater bungalows in Yenbeser Village with direct house-reef access and 3 daily home-cooked meals.",
       full_description: "Located along the calm shore of Yenbeser Village on Gam Island, this homestay is run by a local Papuan family verified in person by our DAMPIER team. Rooms feature mosquito nets, clean bedding, evening-to-morning power outlets, and a private jetty for snorkeling right outside your bungalow.",
       price_label: "IDR 650,000 / guest / night (3 meals included)",
+      duration_label: "Minimum 2 Nights (Check-in 14:00 WIT)",
+      meeting_point: "Waisai Harbor (35-minute boat pickup)",
       facilities: ["3 daily meals (fresh local menu)", "Coffee, tea & refillable drinking water", "Direct house-reef snorkeling jetty", "Clean bathroom & mosquito net", "Generator electricity 18:00\u201306:00 WIT"],
+      itinerary: [
+        "Day 1: Pickup at Waisai Harbor to Yenbeser Village & overwater bungalow check-in.",
+        "Day 1 Evening: Relaxed house-reef snorkeling right off the jetty at sunset.",
+        "Day 2 Morning: Home-cooked breakfast, Dampier Strait coral exploration & Bird-of-Paradise walk.",
+        "Day 2 Afternoon: Warm lunch on the wooden pier, lagoon rest & photos in clear water.",
+        "Day 3 Morning: Breakfast, check-out & boat transfer back to Waisai Harbor."
+      ],
+      exclusions: [
+        "Raja Ampat BLUD marine conservation card IDR 1,000,000",
+        "Sorong\u2013Waisai fast ferry tickets IDR 175,000"
+      ],
+      requirements: [
+        "Valid passport or ID card (KTP) upon check-in",
+        "Reef-safe sunscreen"
+      ],
       additional_info: "Around 35 minutes by boat from Waisai Harbor. Our team coordinates direct jetty pickup for arriving guests.",
       cancellation_policy: "Full refund (minus bank transfer fee) for cancellations up to 14 days prior. Flexible rescheduling subject to room availability."
     },
@@ -231,7 +248,24 @@ var SERVICE_SEED = {
       short_description: "Bungalow in legno sull\u2019acqua nel villaggio di Yenbeser con accesso diretto al reef e 3 pasti al giorno.",
       full_description: "Situato lungo la costa tranquilla del villaggio di Yenbeser sull\u2019isola di Gam, questo homestay \xE8 gestito da una famiglia locale verificata di persona dal team DAMPIER. Le camere dispongono di zanzariere, letti puliti, prese elettriche serali e pontile privato per fare snorkeling davanti alla camera.",
       price_label: "650.000 IDR / ospite / notte (3 pasti inclusi)",
+      duration_label: "Minimo 2 Notti (Check-in 14:00 WIT)",
+      meeting_point: "Porto di Waisai (trasferimento in barca 35 minuti)",
+      itinerary: [
+        "Giorno 1: Accoglienza al porto di Waisai, trasferimento a Yenbeser e check-in nel bungalow sull\u2019acqua.",
+        "Giorno 1 Sera: Snorkeling rilassante sul reef davanti all\u2019alloggio al tramonto.",
+        "Giorno 2 Mattina: Colazione locale, esplorazione coralli dello Stretto di Dampier e passeggiata naturalistica.",
+        "Giorno 2 Pomeriggio: Pranzo caldo sul pontile in legno, relax e foto nella laguna cristallina.",
+        "Giorno 3 Mattina: Colazione, check-out e rientro in barca al porto di Waisai."
+      ],
       facilities: ["3 pasti al giorno (cucina locale fresca)", "Caff\xE8, t\xE8 e acqua potabile illimitata", "Pontile diretto per snorkeling sul reef", "Bagno pulito e zanzariera", "Elettricit\xE0 con generatore 18:00\u201306:00 WIT"],
+      exclusions: [
+        "Carta di conservazione marina BLUD Raja Ampat 1.000.000 IDR",
+        "Biglietti traghetto veloce Sorong\u2013Waisai 175.000 IDR"
+      ],
+      requirements: [
+        "Passaporto o documento d\u2019identit\xE0 valido al check-in",
+        "Crema solare reef-safe"
+      ],
       additional_info: "Circa 35 minuti in barca dal porto di Waisai. Il nostro team organizza il trasferimento diretto dal molo.",
       cancellation_policy: "Rimborso completo (al netto delle spese bancarie) fino a 14 giorni prima. Cambio date flessibile secondo disponibilit\xE0."
     },
@@ -242,7 +276,24 @@ var SERVICE_SEED = {
       short_description: "\u4F4D\u4E8E\u5EF6\u8D1D\u585E\u5C14\u6751\u6E05\u6F88\u6D77\u57DF\u7684\u6728\u8D28\u6C34\u4E0A\u5C4B\uFF0C\u95E8\u524D\u76F4\u901A\u73CA\u745A\u7901\u5E76\u542B\u6BCF\u65E5\u4E09\u9910\u3002",
       full_description: "\u5750\u843D\u4E8E\u7518\u5C9B\u5EF6\u8D1D\u585E\u5C14\u6751\u5B81\u9759\u6D77\u5CB8\uFF0C\u7531\u7ECF DAMPIER \u56E2\u961F\u5B9E\u5730\u6838\u5B9E\u7684\u5F53\u5730\u5BB6\u5EAD\u7ECF\u8425\u3002\u623F\u95F4\u914D\u5907\u9632\u868A\u5E10\u3001\u6574\u6D01\u5E8A\u54C1\u3001\u591C\u95F4\u81F3\u6E05\u6668\u4F9B\u7535\u63D2\u5EA7\u4EE5\u53CA\u4E13\u4F9B\u95E8\u53E3\u6D6E\u6F5C\u7684\u79C1\u4EBA\u6728\u6808\u9053\u3002",
       price_label: "IDR 650,000 / \u4EBA / \u665A\uFF08\u542B\u6BCF\u65E5\u4E09\u9910\uFF09",
+      duration_label: "\u81F3\u5C11\u8FDE\u4F4F 2 \u665A\uFF0814:00 WIT \u529E\u7406\u5165\u4F4F\uFF09",
+      meeting_point: "\u74E6\u4F0A\u8D5B\u7801\u5934\uFF08\u8239\u7A0B\u63A5\u9001\u7EA6 35 \u5206\u949F\uFF09",
+      itinerary: [
+        "\u7B2C 1 \u5929\uFF1A\u74E6\u4F0A\u8D5B\u7801\u5934\u63A5\u8239\u524D\u5F80\u5EF6\u8D1D\u585E\u5C14\u6751\uFF0C\u5165\u4F4F\u6C34\u4E0A\u6728\u5C4B\u6C11\u5BBF\u3002",
+        "\u7B2C 1 \u5929\u508D\u665A\uFF1A\u5728\u6C11\u5BBF\u95E8\u524D\u6728\u6808\u9053\u76F4\u63A5\u4E0B\u6C34\u6D6E\u6F5C\u5E76\u6B23\u8D4F\u6D77\u4E0A\u65E5\u843D\u3002",
+        "\u7B2C 2 \u5929\u4E0A\u5348\uFF1A\u4EAB\u7528\u5F53\u5730\u65E9\u9910\uFF0C\u63A2\u7D22\u4E39\u76AE\u5C14\u6D77\u5CE1\u73CA\u745A\u7901\u5E76\u6E05\u6668\u6797\u95F4\u89C2\u5929\u5802\u9E1F\u3002",
+        "\u7B2C 2 \u5929\u4E0B\u5348\uFF1A\u6728\u6808\u9053\u70ED\u98DF\u5348\u9910\u3001\u6CFB\u6E56\u78A7\u6D77\u62CD\u7167\u4E0E\u4F11\u95F2\u65F6\u5149\u3002",
+        "\u7B2C 3 \u5929\u4E0A\u5348\uFF1A\u65E9\u9910\u540E\u9000\u623F\uFF0C\u4E58\u8239\u9001\u56DE\u74E6\u4F0A\u8D5B\u7801\u5934\u3002"
+      ],
       facilities: ["\u6BCF\u65E5\u4E09\u9910\uFF08\u65B0\u9C9C\u5F53\u5730\u9910\u98DF\uFF09", "\u5496\u5561\u3001\u8336\u4E0E\u514D\u8D39\u76F4\u996E\u6C34\u8865\u7ED9", "\u95E8\u524D\u76F4\u901A\u73CA\u745A\u7901\u6D6E\u6F5C\u6808\u9053", "\u6D01\u51C0\u536B\u6D74\u4E0E\u9632\u868A\u5E10", "\u53D1\u7535\u673A\u4F9B\u7535 18:00\u201306:00 WIT"],
+      exclusions: [
+        "\u56DB\u738B\u7FA4\u5C9B BLUD \u6D77\u6D0B\u4FDD\u80B2\u5361 IDR 1,000,000",
+        "\u7D22\u9F99\u2013\u74E6\u4F0A\u8D5B\u5FEB\u8247\u8239\u7968 IDR 175,000"
+      ],
+      requirements: [
+        "\u529E\u7406\u5165\u4F4F\u65F6\u51FA\u793A\u6709\u6548\u62A4\u7167\u6216\u8EAB\u4EFD\u8BC1\u4EF6",
+        "\u73CA\u745A\u53CB\u597D\u578B\u9632\u6652\u971C"
+      ],
       additional_info: "\u8DDD\u74E6\u4F0A\u8D5B\u7801\u5934\u4E58\u8239\u7EA6 35 \u5206\u949F\uFF0C\u6211\u4EEC\u56E2\u961F\u53EF\u4E3A\u60A8\u534F\u8C03\u7801\u5934\u63A5\u8239\u670D\u52A1\u3002",
       cancellation_policy: "\u5165\u4F4F\u524D 14 \u5929\u53D6\u6D88\u53EF\u5168\u989D\u9000\u6B3E\uFF08\u6263\u9664\u94F6\u884C\u8F6C\u8D26\u624B\u7EED\u8D39\uFF09\uFF1B\u53EF\u6839\u636E\u7A7A\u623F\u7075\u6D3B\u6539\u671F\u3002"
     },
@@ -253,7 +304,24 @@ var SERVICE_SEED = {
       short_description: "Bungalows en bois sur pilotis \xE0 Yenbeser avec acc\xE8s direct au r\xE9cif et 3 repas par jour.",
       full_description: "Situ\xE9 sur la c\xF4te paisible du village de Yenbeser \xE0 Gam, cet homestay est g\xE9r\xE9 par une famille papoue v\xE9rifi\xE9e sur place par notre \xE9quipe DAMPIER. Chambres \xE9quip\xE9es de moustiquaires, literie propre, \xE9lectricit\xE9 en soir\xE9e et ponton priv\xE9 pour le snorkeling.",
       price_label: "650 000 IDR / pers. / nuit (3 repas inclus)",
+      duration_label: "Minimum 2 Nuits (Check-in 14h00 WIT)",
+      meeting_point: "Port de Waisai (transfert bateau 35 minutes)",
+      itinerary: [
+        "Jour 1 : Prise en charge au port de Waisai vers le village de Yenbeser et installation sur pilotis.",
+        "Jour 1 Soir : Snorkeling paisible devant le bungalow au coucher du soleil.",
+        "Jour 2 Matin : Petit-d\xE9jeuner local, d\xE9couverte des r\xE9cifs du d\xE9troit de Dampier et observation des oiseaux.",
+        "Jour 2 Apr\xE8s-midi : D\xE9jeuner chaud sur le ponton, d\xE9tente et baignade dans le lagon cristallin.",
+        "Jour 3 Matin : Petit-d\xE9jeuner, d\xE9part et transfert retour en bateau vers le port de Waisai."
+      ],
       facilities: ["3 repas par jour (cuisine locale fra\xEEche)", "Caf\xE9, th\xE9 et eau potable \xE0 volont\xE9", "Ponton priv\xE9 sur le r\xE9cif corallien", "Salle d\u2019eau propre et moustiquaire", "\xC9lectricit\xE9 par g\xE9n\xE9rateur 18h00\u201306h00 WIT"],
+      exclusions: [
+        "Carte de conservation marine BLUD Raja Ampat 1 000 000 IDR",
+        "Billets ferry rapide Sorong\u2013Waisai 175 000 IDR"
+      ],
+      requirements: [
+        "Passeport ou pi\xE8ce d\u2019identit\xE9 valide \xE0 l\u2019arriv\xE9e",
+        "Cr\xE8me solaire respectueuse des coraux"
+      ],
       additional_info: "\xC0 environ 35 minutes en bateau du port de Waisai. Notre \xE9quipe coordonne le bateau de prise en charge.",
       cancellation_policy: "Remboursement int\xE9gral (hors frais bancaires) jusqu\u2019\xE0 J-14. Modification de dates flexible selon disponibilit\xE9."
     },
@@ -264,7 +332,24 @@ var SERVICE_SEED = {
       short_description: "\u0414\u0435\u0440\u0435\u0432\u044F\u043D\u043D\u044B\u0435 \u0431\u0443\u043D\u0433\u0430\u043B\u043E \u043D\u0430 \u0432\u043E\u0434\u0435 \u0432 \u0434\u0435\u0440\u0435\u0432\u043D\u0435 \u0419\u0435\u043D\u0431\u0435\u0441\u0435\u0440 \u0441 \u0432\u044B\u0445\u043E\u0434\u043E\u043C \u043D\u0430 \u0434\u043E\u043C\u0430\u0448\u043D\u0438\u0439 \u0440\u0438\u0444 \u0438 \u0442\u0440\u0451\u0445\u0440\u0430\u0437\u043E\u0432\u044B\u043C \u043F\u0438\u0442\u0430\u043D\u0438\u0435\u043C.",
       full_description: "\u0420\u0430\u0441\u043F\u043E\u043B\u043E\u0436\u0435\u043D \u043D\u0430 \u0441\u043F\u043E\u043A\u043E\u0439\u043D\u043E\u043C \u043F\u043E\u0431\u0435\u0440\u0435\u0436\u044C\u0435 \u0434\u0435\u0440\u0435\u0432\u043D\u0438 \u0419\u0435\u043D\u0431\u0435\u0441\u0435\u0440 (\u043E\u0441\u0442\u0440\u043E\u0432 \u0413\u0430\u043C) \u0438 \u0443\u043F\u0440\u0430\u0432\u043B\u044F\u0435\u0442\u0441\u044F \u043C\u0435\u0441\u0442\u043D\u043E\u0439 \u0441\u0435\u043C\u044C\u0451\u0439, \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u043E\u0439 \u043A\u043E\u043C\u0430\u043D\u0434\u043E\u0439 DAMPIER. \u0412 \u043D\u043E\u043C\u0435\u0440\u0430\u0445 \u0435\u0441\u0442\u044C \u043C\u043E\u0441\u043A\u0438\u0442\u043D\u044B\u0435 \u0441\u0435\u0442\u043A\u0438, \u0447\u0438\u0441\u0442\u043E\u0435 \u0431\u0435\u043B\u044C\u0451, \u0432\u0435\u0447\u0435\u0440\u043D\u0435\u0435 \u044D\u043B\u0435\u043A\u0442\u0440\u0438\u0447\u0435\u0441\u0442\u0432\u043E \u0438 \u0441\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 \u043F\u0438\u0440\u0441 \u0434\u043B\u044F \u0441\u043D\u043E\u0440\u043A\u043B\u0438\u043D\u0433\u0430 \u043F\u0440\u044F\u043C\u043E \u0443 \u0431\u0443\u043D\u0433\u0430\u043B\u043E.",
       price_label: "650 000 IDR / \u0433\u043E\u0441\u0442\u044C / \u043D\u043E\u0447\u044C (3-\u0440\u0430\u0437\u043E\u0432\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435 \u0432\u043A\u043B\u044E\u0447\u0435\u043D\u043E)",
+      duration_label: "\u041C\u0438\u043D\u0438\u043C\u0443\u043C 2 \u043D\u043E\u0447\u0438 (\u0437\u0430\u0435\u0437\u0434 \u0441 14:00 WIT)",
+      meeting_point: "\u041F\u043E\u0440\u0442 \u0412\u0430\u0438\u0441\u0430\u0438 (\u0442\u0440\u0430\u043D\u0441\u0444\u0435\u0440 \u043D\u0430 \u043B\u043E\u0434\u043A\u0435 35 \u043C\u0438\u043D\u0443\u0442)",
+      itinerary: [
+        "\u0414\u0435\u043D\u044C 1: \u0412\u0441\u0442\u0440\u0435\u0447\u0430 \u0432 \u043F\u043E\u0440\u0442\u0443 \u0412\u0430\u0438\u0441\u0430\u0438, \u043B\u043E\u0434\u043A\u0430 \u0432 \u0434\u0435\u0440\u0435\u0432\u043D\u044E \u0419\u0435\u043D\u0431\u0435\u0441\u0435\u0440 \u0438 \u0437\u0430\u0441\u0435\u043B\u0435\u043D\u0438\u0435 \u0432 \u0431\u0443\u043D\u0433\u0430\u043B\u043E \u043D\u0430 \u0432\u043E\u0434\u0435.",
+        "\u0414\u0435\u043D\u044C 1 \u0412\u0435\u0447\u0435\u0440: \u0421\u043D\u043E\u0440\u043A\u043B\u0438\u043D\u0433 \u0443 \u0434\u043E\u043C\u0430\u0448\u043D\u0435\u0433\u043E \u0440\u0438\u0444\u0430 \u043F\u0440\u044F\u043C\u043E \u0441 \u043F\u0438\u0440\u0441\u0430 \u043D\u0430 \u0437\u0430\u043A\u0430\u0442\u0435.",
+        "\u0414\u0435\u043D\u044C 2 \u0423\u0442\u0440\u043E: \u0414\u043E\u043C\u0430\u0448\u043D\u0438\u0439 \u0437\u0430\u0432\u0442\u0440\u0430\u043A, \u0440\u0438\u0444\u044B \u043F\u0440\u043E\u043B\u0438\u0432\u0430 \u0414\u0430\u043C\u043F\u0438\u0440 \u0438 \u043D\u0430\u0431\u043B\u044E\u0434\u0435\u043D\u0438\u0435 \u0437\u0430 \u0440\u0430\u0439\u0441\u043A\u0438\u043C\u0438 \u043F\u0442\u0438\u0446\u0430\u043C\u0438.",
+        "\u0414\u0435\u043D\u044C 2 \u0414\u0435\u043D\u044C: \u0422\u0451\u043F\u043B\u044B\u0439 \u043E\u0431\u0435\u0434 \u043D\u0430 \u0434\u0435\u0440\u0435\u0432\u044F\u043D\u043D\u043E\u043C \u043F\u0438\u0440\u0441\u0435 \u0438 \u043E\u0442\u0434\u044B\u0445 \u0432 \u043F\u0440\u043E\u0437\u0440\u0430\u0447\u043D\u043E\u0439 \u043B\u0430\u0433\u0443\u043D\u0435 \u0419\u0435\u043D\u0431\u0435\u0441\u0435\u0440.",
+        "\u0414\u0435\u043D\u044C 3 \u0423\u0442\u0440\u043E: \u0417\u0430\u0432\u0442\u0440\u0430\u043A, \u0432\u044B\u0435\u0437\u0434 \u0438 \u043E\u0431\u0440\u0430\u0442\u043D\u044B\u0439 \u0442\u0440\u0430\u043D\u0441\u0444\u0435\u0440 \u043D\u0430 \u043B\u043E\u0434\u043A\u0435 \u0432 \u043F\u043E\u0440\u0442 \u0412\u0430\u0438\u0441\u0430\u0438."
+      ],
       facilities: ["3-\u0440\u0430\u0437\u043E\u0432\u043E\u0435 \u0441\u0432\u0435\u0436\u0435\u0435 \u043C\u0435\u0441\u0442\u043D\u043E\u0435 \u043F\u0438\u0442\u0430\u043D\u0438\u0435", "\u041A\u043E\u0444\u0435, \u0447\u0430\u0439 \u0438 \u043F\u0438\u0442\u044C\u0435\u0432\u0430\u044F \u0432\u043E\u0434\u0430", "\u0421\u043E\u0431\u0441\u0442\u0432\u0435\u043D\u043D\u044B\u0439 \u043F\u0438\u0440\u0441 \u0434\u043B\u044F \u0441\u043D\u043E\u0440\u043A\u043B\u0438\u043D\u0433\u0430", "\u0427\u0438\u0441\u0442\u044B\u0439 \u0441\u0430\u043D\u0443\u0437\u0435\u043B \u0438 \u043C\u043E\u0441\u043A\u0438\u0442\u043D\u0430\u044F \u0441\u0435\u0442\u043A\u0430", "\u0413\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440 18:00\u201306:00 WIT"],
+      exclusions: [
+        "\u041F\u0440\u0438\u0440\u043E\u0434\u043E\u043E\u0445\u0440\u0430\u043D\u043D\u0430\u044F \u043A\u0430\u0440\u0442\u0430 BLUD \u0420\u0430\u0434\u0436\u0430-\u0410\u043C\u043F\u0430\u0442 1 000 000 IDR",
+        "\u0411\u0438\u043B\u0435\u0442\u044B \u043D\u0430 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u043D\u043E\u0439 \u043F\u0430\u0440\u043E\u043C \u0421\u043E\u0440\u043E\u043D\u0433\u2013\u0412\u0430\u0438\u0441\u0430\u0438 175 000 IDR"
+      ],
+      requirements: [
+        "\u0414\u0435\u0439\u0441\u0442\u0432\u0443\u044E\u0449\u0438\u0439 \u043F\u0430\u0441\u043F\u043E\u0440\u0442 \u0438\u043B\u0438 \u0443\u0434\u043E\u0441\u0442\u043E\u0432\u0435\u0440\u0435\u043D\u0438\u0435 \u043B\u0438\u0447\u043D\u043E\u0441\u0442\u0438 \u043F\u0440\u0438 \u0437\u0430\u0435\u0437\u0434\u0435",
+        "\u0421\u043E\u043B\u043D\u0446\u0435\u0437\u0430\u0449\u0438\u0442\u043D\u044B\u0439 \u043A\u0440\u0435\u043C, \u0431\u0435\u0437\u043E\u043F\u0430\u0441\u043D\u044B\u0439 \u0434\u043B\u044F \u043A\u043E\u0440\u0430\u043B\u043B\u043E\u0432"
+      ],
       additional_info: "\u041E\u043A\u043E\u043B\u043E 35 \u043C\u0438\u043D\u0443\u0442 \u043D\u0430 \u043B\u043E\u0434\u043A\u0435 \u043E\u0442 \u043F\u043E\u0440\u0442\u0430 \u0412\u0430\u0438\u0441\u0430\u0438. \u041D\u0430\u0448\u0430 \u043A\u043E\u043C\u0430\u043D\u0434\u0430 \u043E\u0440\u0433\u0430\u043D\u0438\u0437\u0443\u0435\u0442 \u0432\u0441\u0442\u0440\u0435\u0447\u0443 \u043F\u0440\u044F\u043C\u043E \u0443 \u043F\u0440\u0438\u0447\u0430\u043B\u0430.",
       cancellation_policy: "\u041F\u043E\u043B\u043D\u044B\u0439 \u0432\u043E\u0437\u0432\u0440\u0430\u0442 (\u0437\u0430 \u0432\u044B\u0447\u0435\u0442\u043E\u043C \u0431\u0430\u043D\u043A\u043E\u0432\u0441\u043A\u043E\u0439 \u043A\u043E\u043C\u0438\u0441\u0441\u0438\u0438) \u043F\u0440\u0438 \u043E\u0442\u043C\u0435\u043D\u0435 \u0437\u0430 14 \u0434\u043D\u0435\u0439. \u0412\u043E\u0437\u043C\u043E\u0436\u0435\u043D \u043F\u0435\u0440\u0435\u043D\u043E\u0441 \u0434\u0430\u0442 \u043F\u0440\u0438 \u043D\u0430\u043B\u0438\u0447\u0438\u0438 \u043C\u0435\u0441\u0442."
     }
@@ -277,6 +362,12 @@ var SERVICE_SEED = {
       short_description: "2-dive boat excursion to Cape Kri, Sardine Reef, and Manta Sandy with certified local dive guides.",
       full_description: "Explore the highest marine biodiversity on Earth with verified local dive centers on Kri and Mansuar. Dive boats carry tank racks, life jackets, first-aid kits, emergency oxygen, and serve a warm island lunch.",
       price_label: "IDR 1,950,000 / diver (2 dives + boat)",
+      itinerary: [
+        "07:30 WIT: Gear check and safety briefing with certified local dive guide.",
+        "08:15 WIT: First boat dive at Cape Kri or Sardine Reef.",
+        "10:30 WIT: Surface interval on a sandy beach with warm tea and snacks.",
+        "11:30 WIT: Second dive at Manta Sandy followed by hot island lunch."
+      ],
       facilities: ["2x guided boat dives", "Tanks & weights included", "Hot island lunch & drinking water", "Experienced local dive guide", "Full marine safety equipment"],
       additional_info: "Minimum Open Water certification required. Full dive gear rental is available separately with transparent rates.",
       cancellation_policy: "If weather or sea conditions are declared unsafe by the captain and harbor authority, dives are rescheduled or refunded."
@@ -288,6 +379,12 @@ var SERVICE_SEED = {
       short_description: "Escursione da 2 immersioni a Cape Kri, Sardine Reef e Manta Sandy con guide sub locali certificate.",
       full_description: "Esplora la pi\xF9 ricca biodiversit\xE0 marina del pianeta con i centri diving locali partner a Kri e Mansuar. Barche attrezzate con portabombole, giubbotti salvagente, kit medico, ossigeno d\u2019emergenza e pranzo caldo sull\u2019isola.",
       price_label: "1.950.000 IDR / sub (2 immersioni + barca)",
+      itinerary: [
+        "07:30 WIT: Controllo attrezzatura e briefing di sicurezza con guida sub certificata.",
+        "08:15 WIT: Prima immersione dalla barca a Cape Kri o Sardine Reef.",
+        "10:30 WIT: Pausa su spiaggia bianca con t\xE8 caldo e snack.",
+        "11:30 WIT: Seconda immersione a Manta Sandy e pranzo caldo sull\u2019isola."
+      ],
       facilities: ["2 immersioni guidate dalla barca", "Bombole e zavorre incluse", "Pranzo e acqua potabile", "Guida sub locale esperta", "Dotazioni complete di sicurezza"],
       additional_info: "Richiesto brevetto minimo Open Water. Noleggio attrezzatura completa disponibile con tariffa trasparente.",
       cancellation_policy: "In caso di meteo o mare avverso dichiarato non sicuro dal capitano, l\u2019uscita viene spostata o rimborsata."
@@ -299,6 +396,12 @@ var SERVICE_SEED = {
       short_description: "\u6301\u8BC1\u5F53\u5730\u6F5C\u5BFC\u5E26\u9886\u524D\u5F80 Cape Kri\u3001Sardine Reef \u4E0E Manta Sandy \u4F53\u9A8C 2 \u6B21\u8239\u6F5C\u3002",
       full_description: "\u4E0E\u514B\u91CC\u5C9B\u53CA\u66FC\u82CF\u963F\u5C14\u5C9B\u5408\u4F5C\u6F5C\u6C34\u4E2D\u5FC3\u4E00\u8D77\u63A2\u7D22\u5730\u7403\u4E0A\u6D77\u6D0B\u751F\u7269\u591A\u6837\u6027\u6700\u4E30\u5BCC\u7684\u6D77\u57DF\u3002\u6F5C\u8239\u914D\u6709\u6C14\u74F6\u67B6\u3001\u6551\u751F\u8863\u3001\u6025\u6551\u7BB1\u3001\u5E94\u6025\u6C27\u6C14\u4EE5\u53CA\u70ED\u98DF\u5C9B\u5C7F\u5348\u9910\u3002",
       price_label: "IDR 1,950,000 / \u6F5C\u6C34\u5458\uFF082 \u6F5C + \u6F5C\u8239\uFF09",
+      itinerary: [
+        "07:30 WIT\uFF1A\u68C0\u67E5\u6F5C\u6C34\u88C5\u5907\u5E76\u7531\u6301\u8BC1\u6F5C\u5BFC\u8FDB\u884C\u5B89\u5168\u7B80\u62A5\u3002",
+        "08:15 WIT\uFF1A\u524D\u5F80 Cape Kri \u6216 Sardine Reef \u5B8C\u6210\u7B2C\u4E00\u6F5C\u3002",
+        "10:30 WIT\uFF1A\u767B\u4E0A\u767D\u6C99\u6EE9\u4F11\u606F\u6C34\u9762\u95F4\u9694\uFF0C\u4EAB\u7528\u70ED\u8336\u4E0E\u8336\u70B9\u3002",
+        "11:30 WIT\uFF1A\u524D\u5F80 Manta Sandy \u8FDB\u884C\u7B2C\u4E8C\u6F5C\u5E76\u5728\u6D77\u5C9B\u4EAB\u7528\u70ED\u98DF\u5348\u9910\u3002"
+      ],
       facilities: ["2 \u6B21\u5F53\u5730\u6F5C\u5BFC\u8239\u6F5C", "\u542B\u6C14\u74F6\u4E0E\u914D\u91CD", "\u5C9B\u5C7F\u70ED\u98DF\u5348\u9910\u4E0E\u996E\u7528\u6C34", "\u7ECF\u9A8C\u4E30\u5BCC\u7684\u5F53\u5730\u6F5C\u5BFC", "\u5168\u5957\u6D77\u4E0A\u5B89\u5168\u6025\u6551\u88C5\u5907"],
       additional_info: "\u9700\u6301\u6709\u81F3\u5C11 Open Water \u5F00\u653E\u6C34\u57DF\u6F5C\u6C34\u8BC1\uFF1B\u5982\u9700\u79DF\u8D41\u5168\u5957\u6F5C\u6C34\u88C5\u5907\u53EF\u5355\u72EC\u900F\u660E\u8BA1\u8D39\u3002",
       cancellation_policy: "\u82E5\u8239\u957F\u4E0E\u6D77\u4E8B\u90E8\u95E8\u5224\u5B9A\u6D77\u51B5\u6216\u5929\u6C14\u4E0D\u5B89\u5168\uFF0C\u53EF\u6539\u671F\u6216\u9000\u8D39\u3002"
@@ -310,6 +413,12 @@ var SERVICE_SEED = {
       short_description: "Sortie de 2 plong\xE9es \xE0 Cape Kri, Sardine Reef et Manta Sandy avec guides locaux certifi\xE9s.",
       full_description: "D\xE9couvrez la plus grande biodiversit\xE9 marine au monde avec nos centres partenaires locaux \xE0 Kri et Mansuar. Bateaux \xE9quip\xE9s de porte-bouteilles, gilets, trousse de secours, oxyg\xE8ne d\u2019urgence et d\xE9jeuner chaud sur l\u2019\xEEle.",
       price_label: "1 950 000 IDR / plongeur (2 plong\xE9es + bateau)",
+      itinerary: [
+        "07h30 WIT : V\xE9rification du mat\xE9riel et briefing s\xE9curit\xE9 avec guide certifi\xE9.",
+        "08h15 WIT : Premi\xE8re plong\xE9e bateau \xE0 Cape Kri ou Sardine Reef.",
+        "10h30 WIT : Pause sur une plage de sable blanc avec boisson chaude.",
+        "11h30 WIT : Seconde plong\xE9e \xE0 Manta Sandy suivie d\u2019un d\xE9jeuner chaud sur l\u2019\xEEle."
+      ],
       facilities: ["2 plong\xE9es encadr\xE9es en bateau", "Bouteilles & plombs inclus", "D\xE9jeuner chaud & eau potable", "Guide de plong\xE9e local exp\xE9riment\xE9", "\xC9quipement complet de s\xE9curit\xE9"],
       additional_info: "Niveau minimum Open Water requis. Location d\u2019\xE9quipement complet disponible s\xE9par\xE9ment \xE0 tarif transparent.",
       cancellation_policy: "Si la m\xE9t\xE9o ou la mer est jug\xE9e dangereuse par le capitaine, report ou remboursement garanti."
@@ -321,6 +430,12 @@ var SERVICE_SEED = {
       short_description: "2 \u043F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u044F \u0441 \u043B\u043E\u0434\u043A\u0438 \u043D\u0430 Cape Kri, Sardine Reef \u0438 Manta Sandy \u0441 \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u0446\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u044B\u043C \u043C\u0435\u0441\u0442\u043D\u044B\u043C \u0433\u0438\u0434\u043E\u043C.",
       full_description: "\u041E\u0442\u043A\u0440\u043E\u0439\u0442\u0435 \u0431\u043E\u0433\u0430\u0442\u043E\u0435 \u043C\u043E\u0440\u0441\u043A\u043E\u0435 \u0431\u0438\u043E\u0440\u0430\u0437\u043D\u043E\u043E\u0431\u0440\u0430\u0437\u0438\u0435 \u0432\u043C\u0435\u0441\u0442\u0435 \u0441 \u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u044B\u043C\u0438 \u0434\u0430\u0439\u0432-\u0446\u0435\u043D\u0442\u0440\u0430\u043C\u0438 \u043D\u0430 \u041A\u0440\u0438 \u0438 \u041C\u0430\u043D\u0441\u0443\u0430\u0440\u0435. \u041B\u043E\u0434\u043A\u0438 \u043E\u0431\u043E\u0440\u0443\u0434\u043E\u0432\u0430\u043D\u044B \u0441\u0442\u043E\u0439\u043A\u0430\u043C\u0438 \u0434\u043B\u044F \u0431\u0430\u043B\u043B\u043E\u043D\u043E\u0432, \u0436\u0438\u043B\u0435\u0442\u0430\u043C\u0438, \u0430\u043F\u0442\u0435\u0447\u043A\u043E\u0439, \u043A\u0438\u0441\u043B\u043E\u0440\u043E\u0434\u043E\u043C \u0438 \u0433\u043E\u0440\u044F\u0447\u0438\u043C \u043E\u0431\u0435\u0434\u043E\u043C \u043D\u0430 \u043E\u0441\u0442\u0440\u043E\u0432\u0435.",
       price_label: "1 950 000 IDR / \u0434\u0430\u0439\u0432\u0435\u0440 (2 \u043F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u044F + \u043B\u043E\u0434\u043A\u0430)",
+      itinerary: [
+        "07:30 WIT: \u041F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0441\u043D\u0430\u0440\u044F\u0436\u0435\u043D\u0438\u044F \u0438 \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u0430\u0436 \u043F\u043E \u0431\u0435\u0437\u043E\u043F\u0430\u0441\u043D\u043E\u0441\u0442\u0438 \u0441 \u0433\u0438\u0434\u043E\u043C.",
+        "08:15 WIT: \u041F\u0435\u0440\u0432\u043E\u0435 \u043F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u0435 \u0441 \u043B\u043E\u0434\u043A\u0438 \u043D\u0430 Cape Kri \u0438\u043B\u0438 Sardine Reef.",
+        "10:30 WIT: \u041E\u0442\u0434\u044B\u0445 \u043D\u0430 \u0431\u0435\u043B\u043E\u043C \u043F\u0435\u0441\u0447\u0430\u043D\u043E\u043C \u043F\u043B\u044F\u0436\u0435, \u0447\u0430\u0439 \u0438 \u043B\u0451\u0433\u043A\u0438\u0435 \u0437\u0430\u043A\u0443\u0441\u043A\u0438.",
+        "11:30 WIT: \u0412\u0442\u043E\u0440\u043E\u0435 \u043F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u0435 \u043D\u0430 Manta Sandy \u0438 \u0433\u043E\u0440\u044F\u0447\u0438\u0439 \u043E\u0431\u0435\u0434 \u043D\u0430 \u043E\u0441\u0442\u0440\u043E\u0432\u0435."
+      ],
       facilities: ["2 \u043F\u043E\u0433\u0440\u0443\u0436\u0435\u043D\u0438\u044F \u0441 \u0433\u0438\u0434\u043E\u043C \u0441 \u043B\u043E\u0434\u043A\u0438", "\u0411\u0430\u043B\u043B\u043E\u043D\u044B \u0438 \u0433\u0440\u0443\u0437\u044B", "\u041E\u0431\u0435\u0434 \u0438 \u043F\u0438\u0442\u044C\u0435\u0432\u0430\u044F \u0432\u043E\u0434\u0430", "\u041E\u043F\u044B\u0442\u043D\u044B\u0439 \u043C\u0435\u0441\u0442\u043D\u044B\u0439 \u0434\u0430\u0439\u0432-\u0433\u0438\u0434", "\u041F\u043E\u043B\u043D\u044B\u0439 \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442 \u0441\u0440\u0435\u0434\u0441\u0442\u0432 \u0431\u0435\u0437\u043E\u043F\u0430\u0441\u043D\u043E\u0441\u0442\u0438"],
       additional_info: "\u0422\u0440\u0435\u0431\u0443\u0435\u0442\u0441\u044F \u0441\u0435\u0440\u0442\u0438\u0444\u0438\u043A\u0430\u0442 \u043D\u0435 \u043D\u0438\u0436\u0435 Open Water. \u0410\u0440\u0435\u043D\u0434\u0430 \u043F\u043E\u043B\u043D\u043E\u0433\u043E \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\u0430 \u0441\u043D\u0430\u0440\u044F\u0436\u0435\u043D\u0438\u044F \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u0430 \u043E\u0442\u0434\u0435\u043B\u044C\u043D\u043E.",
       cancellation_policy: "\u041F\u0440\u0438 \u043D\u0435\u0431\u043B\u0430\u0433\u043E\u043F\u0440\u0438\u044F\u0442\u043D\u043E\u0439 \u043F\u043E\u0433\u043E\u0434\u0435 \u0438 \u0437\u0430\u043F\u0440\u0435\u0442\u0435 \u043A\u0430\u043F\u0438\u0442\u0430\u043D\u0430 \u0432\u044B\u0445\u043E\u0434 \u043F\u0435\u0440\u0435\u043D\u043E\u0441\u0438\u0442\u0441\u044F \u0438\u043B\u0438 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0430\u0435\u0442\u0441\u044F \u043E\u043F\u043B\u0430\u0442\u0430."
@@ -334,6 +449,12 @@ var SERVICE_SEED = {
       short_description: "Full-day twin-engine speedboat charter to Piaynemo karst viewpoints and Sauwandarek Village.",
       full_description: "An iconic Raja Ampat day route paced comfortably without rushing. Depart early from Waisai or your Dampier Strait homestay to climb Piaynemo viewpoint and Telaga Bintang, swim with reef fish beneath Sauwandarek jetty, and stop at Pasir Timbul sandbank at low tide.",
       price_label: "IDR 5,800,000 / boat (up to 8 guests)",
+      itinerary: [
+        "07:30 WIT: Morning departure from Waisai or your homestay jetty by twin-engine speedboat.",
+        "09:30 WIT: Guided walk up Piaynemo karst viewpoint & Star Lagoon (Telaga Bintang).",
+        "12:00 WIT: Lunch break & fish-filled snorkeling beneath Sauwandarek jetty.",
+        "14:30 WIT: Low-tide photo stop at Pasir Timbul sandbank before afternoon return."
+      ],
       facilities: ["Twin-engine speedboat + fuel", "Experienced local captain & crew", "Life jackets for every guest", "Cooler box & bottled water", "Low-tide timing coordination for Pasir Timbul"],
       additional_info: "Rate is charged per boat charter rather than per person, making it cost-effective for groups of 4\u20138 travelers.",
       cancellation_policy: "Free date change up to 7 days prior. Weather-related cancellations receive priority rescheduling."
@@ -345,6 +466,12 @@ var SERVICE_SEED = {
       short_description: "Giornata intera in motoscafo bimotore privato verso i belvedere carsici di Piaynemo e il villaggio di Sauwandarek.",
       full_description: "Itinerario iconico di Raja Ampat pensato con ritmi rilassati. Partenza al mattino da Waisai o dal tuo homestay nello Stretto di Dampier verso il punto panoramico di Piaynemo, Telaga Bintang, snorkeling al molo di Sauwandarek e sosta a Pasir Timbul con la bassa marea.",
       price_label: "5.800.000 IDR / barca (fino a 8 ospiti)",
+      itinerary: [
+        "07:30 WIT: Partenza da Waisai o dal tuo homestay con motoscafo bimotore privato.",
+        "09:30 WIT: Salita panoramica ai belvedere carsici di Piaynemo e Telaga Bintang.",
+        "12:00 WIT: Pausa pranzo e snorkeling ricco di pesci al molo di Sauwandarek.",
+        "14:30 WIT: Sosta fotografica a Pasir Timbul con bassa marea e rientro pomeridiano."
+      ],
       facilities: ["Motoscafo bimotore + carburante", "Capitano e equipaggio locale esperto", "Giubbotti salvagente per tutti", "Borsa frigo e acqua minerale", "Coordinamento orari marea per Pasir Timbul"],
       additional_info: "Il prezzo \xE8 inteso per intera imbarcazione, molto conveniente per gruppi da 4 a 8 persone.",
       cancellation_policy: "Cambio data gratuito fino a 7 giorni prima. Riprogrammazione prioritaria in caso di maltempo."
@@ -356,6 +483,12 @@ var SERVICE_SEED = {
       short_description: "\u53CC\u5F15\u64CE\u5FEB\u8247\u5168\u5929\u79C1\u4EBA\u5305\u8239\uFF0C\u6E38\u89C8\u76AE\u4E9A\u6D85\u83AB\u89C2\u666F\u53F0\u3001\u661F\u5F62\u6CFB\u6E56\u4E0E\u7ECD\u4E07\u8FBE\u96F7\u514B\u6751\u3002",
       full_description: "\u8282\u594F\u8212\u9002\u4E0D\u8D76\u8DEF\u7684\u56DB\u738B\u7FA4\u5C9B\u7ECF\u5178\u4E00\u65E5\u8DEF\u7EBF\u3002\u6E05\u6668\u4ECE\u74E6\u4F0A\u8D5B\u6216\u4E39\u76AE\u5C14\u6D77\u5CE1\u6C11\u5BBF\u51FA\u53D1\uFF0C\u767B\u4E0A\u76AE\u4E9A\u6D85\u83AB\u89C2\u666F\u53F0\u3001\u63A2\u8BBF\u661F\u5F62\u6CFB\u6E56\u3001\u5728\u7ECD\u4E07\u8FBE\u96F7\u514B\u6728\u6808\u9053\u4E0B\u4E0E\u9C7C\u7FA4\u5171\u6E38\uFF0C\u5E76\u5728\u9000\u6F6E\u65F6\u767B\u9646\u767D\u6C99\u6EE9\u6C99\u6D32\u3002",
       price_label: "IDR 5,800,000 / \u8239\uFF08\u6700\u591A 8 \u4F4D\u5BA2\u4EBA\uFF09",
+      itinerary: [
+        "07:30 WIT\uFF1A\u4ECE\u74E6\u4F0A\u8D5B\u6216\u6C11\u5BBF\u6808\u9053\u4E58\u53CC\u5F15\u64CE\u5FEB\u8247\u51FA\u53D1\u3002",
+        "09:30 WIT\uFF1A\u5F92\u6B65\u767B\u4E0A\u76AE\u4E9A\u6D85\u83AB\u5580\u65AF\u7279\u89C2\u666F\u53F0\u4E0E\u661F\u5F62\u6CFB\u6E56\u3002",
+        "12:00 WIT\uFF1A\u5348\u9910\u4F11\u606F\uFF0C\u968F\u540E\u5728\u7ECD\u4E07\u8FBE\u96F7\u514B\u6808\u9053\u4E0B\u6D6E\u6F5C\u89C2\u8D4F\u9C7C\u7FA4\u3002",
+        "14:30 WIT\uFF1A\u9000\u6F6E\u65F6\u505C\u9760 Pasir Timbul \u62D6\u5C3E\u767D\u6C99\u6EE9\u62CD\u7167\u540E\u8FD4\u7A0B\u3002"
+      ],
       facilities: ["\u53CC\u5F15\u64CE\u5FEB\u8247 + \u71C3\u6CB9\u8D39", "\u7ECF\u9A8C\u4E30\u5BCC\u7684\u5F53\u5730\u8239\u957F\u4E0E\u8239\u5458", "\u6309\u4EBA\u6570\u914D\u5907\u6551\u751F\u8863", "\u51B7\u85CF\u7BB1\u4E0E\u74F6\u88C5\u996E\u7528\u6C34", "\u7CBE\u51C6\u5B89\u6392\u9000\u6F6E\u65F6\u6BB5\u767B\u9646\u6C99\u6D32"],
       additional_info: "\u6309\u6574\u8239\u8BA1\u8D39\u800C\u975E\u6309\u4EBA\u5934\u6536\u8D39\uFF0C\u975E\u5E38\u9002\u5408 4\u20138 \u4EBA\u5C0F\u56E2\u4F53\u5206\u644A\u8D39\u7528\u3002",
       cancellation_policy: "\u51FA\u53D1\u524D 7 \u5929\u53EF\u514D\u8D39\u6539\u671F\uFF1B\u5982\u9047\u6076\u52A3\u5929\u6C14\u5C06\u4F18\u5148\u5B89\u6392\u6539\u671F\u3002"
@@ -367,6 +500,12 @@ var SERVICE_SEED = {
       short_description: "Journ\xE9e compl\xE8te en hors-bord bimoteur priv\xE9 vers les belv\xE9d\xE8res de Piaynemo et le village de Sauwandarek.",
       full_description: "Un circuit embl\xE9matique de Raja Ampat pens\xE9 pour profiter sans pr\xE9cipitation. D\xE9part matinal depuis Waisai ou votre homestay vers le panorama de Piaynemo, Telaga Bintang, snorkeling au ponton de Sauwandarek et halte au banc de sable de Pasir Timbul \xE0 mar\xE9e basse.",
       price_label: "5 800 000 IDR / bateau (jusqu\u2019\xE0 8 pers.)",
+      itinerary: [
+        "07h30 WIT : D\xE9part de Waisai ou de votre homestay en hors-bord bimoteur.",
+        "09h30 WIT : Mont\xE9e panoramique au belv\xE9d\xE8re de Piaynemo et Lagon \xC9toile.",
+        "12h00 WIT : D\xE9jeuner et snorkeling poissonneux sous le ponton de Sauwandarek.",
+        "14h30 WIT : Halte photo \xE0 Pasir Timbul \xE0 mar\xE9e basse puis retour."
+      ],
       facilities: ["Hors-bord bimoteur + carburant", "Capitaine et \xE9quipage locaux exp\xE9riment\xE9s", "Gilets de sauvetage pour chaque passager", "Glaci\xE8re et eau min\xE9rale", "Coordination de la mar\xE9e pour Pasir Timbul"],
       additional_info: "Tarif calcul\xE9 par bateau et non par personne, tr\xE8s avantageux pour des groupes de 4 \xE0 8 voyageurs.",
       cancellation_policy: "Modification gratuite jusqu\u2019\xE0 J-7. Report prioritaire en cas de mauvaise m\xE9t\xE9o."
@@ -378,6 +517,12 @@ var SERVICE_SEED = {
       short_description: "\u041F\u043E\u043B\u043D\u043E\u0434\u043D\u0435\u0432\u043D\u0430\u044F \u0430\u0440\u0435\u043D\u0434\u0430 \u0434\u0432\u0443\u0445\u043C\u043E\u0442\u043E\u0440\u043D\u043E\u0433\u043E \u043A\u0430\u0442\u0435\u0440\u0430 \u043D\u0430 \u0441\u043C\u043E\u0442\u0440\u043E\u0432\u0443\u044E \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0443 \u041F\u0438\u0430\u0439\u043D\u0435\u043C\u043E \u0438 \u0432 \u0434\u0435\u0440\u0435\u0432\u043D\u044E \u0421\u0430\u0443\u0432\u0430\u043D\u0434\u0430\u0440\u0435\u043A.",
       full_description: "\u041A\u043B\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043A\u0438\u0439 \u043C\u0430\u0440\u0448\u0440\u0443\u0442 \u0420\u0430\u0434\u0436\u0430-\u0410\u043C\u043F\u0430\u0442 \u0432 \u0441\u043F\u043E\u043A\u043E\u0439\u043D\u043E\u043C \u0442\u0435\u043C\u043F\u0435. \u0423\u0442\u0440\u0435\u043D\u043D\u0438\u0439 \u0432\u044B\u0435\u0437\u0434 \u0438\u0437 \u0412\u0430\u0438\u0441\u0430\u0438 \u0438\u043B\u0438 \u0432\u0430\u0448\u0435\u0433\u043E \u0445\u043E\u0443\u043C\u0441\u0442\u0435\u044F \u043A \u043F\u0430\u043D\u043E\u0440\u0430\u043C\u0435 \u041F\u0438\u0430\u0439\u043D\u0435\u043C\u043E, \u043E\u0437\u0435\u0440\u0443 \u0422\u0435\u043B\u0430\u0433\u0430 \u0411\u0438\u043D\u0442\u0430\u043D\u0433, \u0441\u043D\u043E\u0440\u043A\u043B\u0438\u043D\u0433 \u0443 \u043F\u0438\u0440\u0441\u0430 \u0421\u0430\u0443\u0432\u0430\u043D\u0434\u0430\u0440\u0435\u043A \u0438 \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u043D\u0430 \u043F\u0435\u0441\u0447\u0430\u043D\u043E\u0439 \u043A\u043E\u0441\u0435 \u041F\u0430\u0441\u0438\u0440 \u0422\u0438\u043C\u0431\u0443\u043B \u0432\u043E \u0432\u0440\u0435\u043C\u044F \u043E\u0442\u043B\u0438\u0432\u0430.",
       price_label: "5 800 000 IDR / \u043B\u043E\u0434\u043A\u0430 (\u0434\u043E 8 \u0447\u0435\u043B\u043E\u0432\u0435\u043A)",
+      itinerary: [
+        "07:30 WIT: \u0412\u044B\u0435\u0437\u0434 \u0438\u0437 \u0412\u0430\u0438\u0441\u0430\u0438 \u0438\u043B\u0438 \u043E\u0442 \u043F\u0440\u0438\u0447\u0430\u043B\u0430 \u0445\u043E\u0443\u043C\u0441\u0442\u0435\u044F \u043D\u0430 \u0434\u0432\u0443\u0445\u043C\u043E\u0442\u043E\u0440\u043D\u043E\u043C \u043A\u0430\u0442\u0435\u0440\u0435.",
+        "09:30 WIT: \u041F\u043E\u0434\u044A\u0451\u043C \u043D\u0430 \u0441\u043C\u043E\u0442\u0440\u043E\u0432\u0443\u044E \u043F\u043B\u043E\u0449\u0430\u0434\u043A\u0443 \u041F\u0438\u0430\u0439\u043D\u0435\u043C\u043E \u0438 \u0417\u0432\u0451\u0437\u0434\u043D\u0443\u044E \u043B\u0430\u0433\u0443\u043D\u0443.",
+        "12:00 WIT: \u041E\u0431\u0435\u0434 \u0438 \u0441\u043D\u043E\u0440\u043A\u043B\u0438\u043D\u0433 \u0441\u0440\u0435\u0434\u0438 \u0440\u044B\u0431 \u0443 \u043F\u0438\u0440\u0441\u0430 \u0434\u0435\u0440\u0435\u0432\u043D\u0438 \u0421\u0430\u0443\u0432\u0430\u043D\u0434\u0430\u0440\u0435\u043A.",
+        "14:30 WIT: \u0424\u043E\u0442\u043E\u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u043D\u0430 \u043F\u0435\u0441\u0447\u0430\u043D\u043E\u0439 \u043E\u0442\u043C\u0435\u043B\u0438 \u041F\u0430\u0441\u0438\u0440 \u0422\u0438\u043C\u0431\u0443\u043B \u0432\u043E \u0432\u0440\u0435\u043C\u044F \u043E\u0442\u043B\u0438\u0432\u0430 \u0438 \u0432\u043E\u0437\u0432\u0440\u0430\u0449\u0435\u043D\u0438\u0435."
+      ],
       facilities: ["\u0414\u0432\u0443\u0445\u043C\u043E\u0442\u043E\u0440\u043D\u044B\u0439 \u043A\u0430\u0442\u0435\u0440 \u0438 \u0442\u043E\u043F\u043B\u0438\u0432\u043E", "\u041E\u043F\u044B\u0442\u043D\u044B\u0439 \u043C\u0435\u0441\u0442\u043D\u044B\u0439 \u043A\u0430\u043F\u0438\u0442\u0430\u043D \u0438 \u043A\u043E\u043C\u0430\u043D\u0434\u0430", "\u0421\u043F\u0430\u0441\u0436\u0438\u043B\u0435\u0442\u044B \u0434\u043B\u044F \u0432\u0441\u0435\u0445 \u0433\u043E\u0441\u0442\u0435\u0439", "\u0425\u043E\u043B\u043E\u0434\u0438\u043B\u044C\u043D\u0438\u043A \u0438 \u043F\u0438\u0442\u044C\u0435\u0432\u0430\u044F \u0432\u043E\u0434\u0430", "\u0423\u0447\u0451\u0442 \u0432\u0440\u0435\u043C\u0435\u043D\u0438 \u043E\u0442\u043B\u0438\u0432\u0430 \u0434\u043B\u044F \u041F\u0430\u0441\u0438\u0440 \u0422\u0438\u043C\u0431\u0443\u043B"],
       additional_info: "\u041E\u043F\u043B\u0430\u0442\u0430 \u0437\u0430 \u043B\u043E\u0434\u043A\u0443 \u0446\u0435\u043B\u0438\u043A\u043E\u043C, \u0447\u0442\u043E \u043E\u0441\u043E\u0431\u0435\u043D\u043D\u043E \u0432\u044B\u0433\u043E\u0434\u043D\u043E \u0434\u043B\u044F \u043A\u043E\u043C\u043F\u0430\u043D\u0438\u0439 \u0438\u0437 4\u20138 \u0447\u0435\u043B\u043E\u0432\u0435\u043A.",
       cancellation_policy: "\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u0439 \u043F\u0435\u0440\u0435\u043D\u043E\u0441 \u0434\u0430\u0442\u044B \u0437\u0430 7 \u0434\u043D\u0435\u0439. \u041F\u0440\u0438 \u043F\u043B\u043E\u0445\u043E\u0439 \u043F\u043E\u0433\u043E\u0434\u0435 \u043F\u0440\u0438\u043E\u0440\u0438\u0442\u0435\u0442\u043D\u044B\u0439 \u043F\u0435\u0440\u0435\u043D\u043E\u0441."
@@ -391,6 +536,11 @@ var SERVICE_SEED = {
       short_description: "Official Economy or VIP ferry seats for 09:00 & 14:00 WIT sailings without port ticket queues.",
       full_description: "We secure official fast ferry seats (Bahari Express / Marina Express) between Sorong Harbor and Waisai Harbor, while guiding port levy payments and BLUD conservation card pickup.",
       price_label: "From IDR 175,000 (Domestic Eco) \xB7 IDR 300,000 (VIP)",
+      itinerary: [
+        "08:00 WIT: Port coordinator meets guests at Sorong Rakyat Harbor with boarding passes.",
+        "09:00 / 14:00 WIT: Fast ferry crossing from Sorong to Waisai (~2 hours).",
+        "Arrival in Waisai: Direct coordination with your homestay boat or local driver."
+      ],
       facilities: ["Confirmed official ferry seats", "Boarding pass handed by port crew", "Guidance for Sorong BLUD card desk", "Real-time updates on departure gates"],
       additional_info: "Official rates: VIP IDR 300,000 \xB7 Foreign Economy IDR 200,000 \xB7 Non-local Indonesian IDR 175,000 \xB7 Raja Ampat ID IDR 125,000. Port levies: Sorong IDR 12,000 & Waisai IDR 5,000.",
       cancellation_policy: "Subject to official Sorong\u2013Waisai fast ferry operator terms."
@@ -402,6 +552,11 @@ var SERVICE_SEED = {
       short_description: "Prenotazione posti ufficiali Economy o VIP per le corse delle 09:00 e 14:00 WIT senza file allo sportello.",
       full_description: "Garantiamo posti ufficiali sui traghetti veloci (Bahari Express / Marina Express) tra il porto di Sorong e quello di Waisai, assistendo anche per le tasse portuali e la carta di conservazione BLUD.",
       price_label: "Da 175.000 IDR (Economica) \xB7 300.000 IDR (VIP)",
+      itinerary: [
+        "08:00 WIT: Il nostro staff accoglie gli ospiti al porto di Sorong con le carte d\u2019imbarco.",
+        "09:00 / 14:00 WIT: Traversata in traghetto veloce Sorong\u2013Waisai (~2 ore).",
+        "Arrivo a Waisai: Coordinamento diretto con barca dell\u2019homestay o autista locale."
+      ],
       facilities: ["Posti ufficiali confermati", "Consegna carta d\u2019imbarco al porto", "Assistenza per carta BLUD a Sorong", "Aggiornamenti orari in tempo reale"],
       additional_info: "Tariffe ufficiali: VIP 300.000 IDR \xB7 Stranieri Economy 200.000 IDR \xB7 Residenti ID 175.000 IDR. Tasse portuali: Sorong 12.000 IDR e Waisai 5.000 IDR.",
       cancellation_policy: "Secondo regolamento ufficiale dell\u2019operatore navale Sorong\u2013Waisai."
@@ -413,6 +568,11 @@ var SERVICE_SEED = {
       short_description: "\u4EE3\u529E 09:00 \u4E0E 14:00 WIT \u822A\u73ED\u5B98\u65B9\u7ECF\u6D4E\u8231\u6216 VIP \u8239\u7968\uFF0C\u514D\u53BB\u7801\u5934\u7A97\u53E3\u6392\u961F\u3002",
       full_description: "\u534F\u52A9\u9501\u5B9A Bahari Express / Marina Express \u7D22\u9F99\u4EBA\u6C11\u7801\u5934\u81F3\u74E6\u4F0A\u8D5B\u7801\u5934\u5B98\u65B9\u5FEB\u8247\u5EA7\u4F4D\uFF0C\u5E76\u6307\u5F15\u529E\u7406\u6E2F\u53E3\u8D39\u53CA BLUD \u6D77\u6D0B\u4FDD\u80B2\u5361\u3002",
       price_label: "\u7ECF\u6D4E\u8231 IDR 175,000 \u8D77 \xB7 VIP \u8231 IDR 300,000",
+      itinerary: [
+        "08:00 WIT\uFF1A\u7801\u5934\u56E2\u961F\u5728\u7D22\u9F99\u4EBA\u6C11\u7801\u5934\u4E0E\u65C5\u5BA2\u4F1A\u5408\u5E76\u4EA4\u4ED8\u767B\u8239\u724C\u3002",
+        "09:00 / 14:00 WIT\uFF1A\u642D\u4E58\u9AD8\u901F\u5BA2\u8F6E\u524D\u5F80\u74E6\u4F0A\u8D5B\uFF08\u822A\u7A0B\u7EA6 2 \u5C0F\u65F6\uFF09\u3002",
+        "\u62B5\u8FBE\u74E6\u4F0A\u8D5B\uFF1A\u73B0\u573A\u8854\u63A5\u6C11\u5BBF\u63A5\u8239\u6216\u9646\u5730\u8F66\u8F86\u3002"
+      ],
       facilities: ["\u9501\u5B9A\u5B98\u65B9\u5B9E\u540D\u8239\u4F4D", "\u7801\u5934\u5DE5\u4F5C\u4EBA\u5458\u73B0\u573A\u4EA4\u4ED8\u767B\u8239\u724C", "\u534F\u52A9\u6307\u5F15\u529E\u7406\u7D22\u9F99 BLUD \u4FDD\u80B2\u5361", "\u5B9E\u65F6\u901A\u62A5\u822A\u73ED\u9760\u6CCA\u53D8\u5316"],
       additional_info: "\u5B98\u65B9\u7968\u4EF7\uFF1AVIP 300,000 IDR \xB7 \u5916\u7C4D\u7ECF\u6D4E\u8231 200,000 IDR \xB7 \u5370\u5C3C\u56FD\u6C11 175,000 IDR\u3002\u6E2F\u53E3\u8D39\uFF1A\u7D22\u9F99 12,000 IDR\uFF0C\u74E6\u4F0A\u8D5B 5,000 IDR\u3002",
       cancellation_policy: "\u9075\u5FAA\u7D22\u9F99\u2013\u74E6\u4F0A\u8D5B\u5FEB\u8247\u8239\u8FD0\u516C\u53F8\u5B98\u65B9\u9000\u6539\u89C4\u5B9A\u3002"
@@ -424,6 +584,11 @@ var SERVICE_SEED = {
       short_description: "Places officielles \xC9conomique ou VIP pour les d\xE9parts de 09h00 et 14h00 WIT sans file d\u2019attente.",
       full_description: "Nous r\xE9servons vos places officielles \xE0 bord des ferries rapides (Bahari Express / Marina Express) entre Sorong et Waisai et vous guidons pour les taxes portuaires et la carte de conservation BLUD.",
       price_label: "D\xE8s 175 000 IDR (\xC9co) \xB7 300 000 IDR (VIP)",
+      itinerary: [
+        "08h00 WIT : Accueil au port de Sorong et remise des cartes d\u2019embarquement.",
+        "09h00 / 14h00 WIT : Travers\xE9e rapide en ferry Sorong\u2013Waisai (~2 heures).",
+        "Arriv\xE9e \xE0 Waisai : Coordination directe avec le bateau de votre homestay ou chauffeur."
+      ],
       facilities: ["Si\xE8ges officiels confirm\xE9s", "Remise de la carte d\u2019embarquement au port", "Accompagnement carte BLUD \xE0 Sorong", "Suivi en direct des horaires d\u2019embarquement"],
       additional_info: "Tarifs officiels : VIP 300 000 IDR \xB7 \xC9trangers \xC9co 200 000 IDR \xB7 Indon\xE9siens 175 000 IDR. Taxes portuaires : Sorong 12 000 IDR, Waisai 5 000 IDR.",
       cancellation_policy: "Soumis aux conditions officielles de la compagnie maritime Sorong\u2013Waisai."
@@ -435,6 +600,11 @@ var SERVICE_SEED = {
       short_description: "\u041E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0435 \u0431\u0438\u043B\u0435\u0442\u044B \u042D\u043A\u043E\u043D\u043E\u043C \u0438 VIP \u043D\u0430 \u0440\u0435\u0439\u0441\u044B 09:00 \u0438 14:00 WIT \u0431\u0435\u0437 \u043E\u0447\u0435\u0440\u0435\u0434\u0438 \u0432 \u043A\u0430\u0441\u0441\u0443 \u043F\u043E\u0440\u0442\u0430.",
       full_description: "\u041C\u044B \u0431\u0440\u043E\u043D\u0438\u0440\u0443\u0435\u043C \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0435 \u043C\u0435\u0441\u0442\u0430 \u043D\u0430 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u043D\u043E\u043C \u043F\u0430\u0440\u043E\u043C\u0435 (Bahari Express / Marina Express) \u043C\u0435\u0436\u0434\u0443 \u0421\u043E\u0440\u043E\u043D\u0433\u043E\u043C \u0438 \u0412\u0430\u0438\u0441\u0430\u0438 \u0438 \u043F\u043E\u043C\u043E\u0433\u0430\u0435\u043C \u0441 \u043F\u043E\u0440\u0442\u043E\u0432\u044B\u043C\u0438 \u0441\u0431\u043E\u0440\u0430\u043C\u0438 \u0438 \u043F\u043E\u043B\u0443\u0447\u0435\u043D\u0438\u0435\u043C \u043A\u0430\u0440\u0442\u044B BLUD.",
       price_label: "\u041E\u0442 175 000 IDR (\u042D\u043A\u043E\u043D\u043E\u043C) \xB7 300 000 IDR (VIP)",
+      itinerary: [
+        "08:00 WIT: \u041A\u043E\u043E\u0440\u0434\u0438\u043D\u0430\u0442\u043E\u0440 \u0432\u0441\u0442\u0440\u0435\u0447\u0430\u0435\u0442 \u0433\u043E\u0441\u0442\u0435\u0439 \u0432 \u043F\u043E\u0440\u0442\u0443 \u0421\u043E\u0440\u043E\u043D\u0433 \u0438 \u043F\u0435\u0440\u0435\u0434\u0430\u0451\u0442 \u043F\u043E\u0441\u0430\u0434\u043E\u0447\u043D\u044B\u0435 \u0442\u0430\u043B\u043E\u043D\u044B.",
+        "09:00 / 14:00 WIT: \u041F\u0435\u0440\u0435\u043F\u0440\u0430\u0432\u0430 \u043D\u0430 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u043D\u043E\u043C \u043F\u0430\u0440\u043E\u043C\u0435 \u0421\u043E\u0440\u043E\u043D\u0433\u2013\u0412\u0430\u0438\u0441\u0430\u0438 (~2 \u0447\u0430\u0441\u0430).",
+        "\u041F\u0440\u0438\u0431\u044B\u0442\u0438\u0435 \u0432 \u0412\u0430\u0438\u0441\u0430\u0438: \u0412\u0441\u0442\u0440\u0435\u0447\u0430 \u0441 \u043B\u043E\u0434\u043A\u043E\u0439 \u0445\u043E\u0443\u043C\u0441\u0442\u0435\u044F \u0438\u043B\u0438 \u043C\u0435\u0441\u0442\u043D\u044B\u043C \u0432\u043E\u0434\u0438\u0442\u0435\u043B\u0435\u043C."
+      ],
       facilities: ["\u041F\u043E\u0434\u0442\u0432\u0435\u0440\u0436\u0434\u0451\u043D\u043D\u044B\u0435 \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0435 \u043C\u0435\u0441\u0442\u0430", "\u041F\u0435\u0440\u0435\u0434\u0430\u0447\u0430 \u043F\u043E\u0441\u0430\u0434\u043E\u0447\u043D\u043E\u0433\u043E \u0442\u0430\u043B\u043E\u043D\u0430 \u0432 \u043F\u043E\u0440\u0442\u0443", "\u041F\u043E\u043C\u043E\u0449\u044C \u0441 \u043E\u0444\u043E\u0440\u043C\u043B\u0435\u043D\u0438\u0435\u043C \u043A\u0430\u0440\u0442\u044B BLUD", "\u0410\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u0430\u044F \u0438\u043D\u0444\u043E\u0440\u043C\u0430\u0446\u0438\u044F \u043E \u043F\u043E\u0441\u0430\u0434\u043A\u0435"],
       additional_info: "\u041E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0435 \u0442\u0430\u0440\u0438\u0444\u044B: VIP 300 000 IDR \xB7 \u0418\u043D\u043E\u0441\u0442\u0440\u0430\u043D\u0446\u044B \u042D\u043A\u043E\u043D\u043E\u043C 200 000 IDR \xB7 \u0413\u0440\u0430\u0436\u0434\u0430\u043D\u0435 \u0418\u043D\u0434\u043E\u043D\u0435\u0437\u0438\u0438 175 000 IDR. \u0421\u0431\u043E\u0440\u044B \u043F\u043E\u0440\u0442\u0430: \u0421\u043E\u0440\u043E\u043D\u0433 12 000 IDR, \u0412\u0430\u0438\u0441\u0430\u0438 5 000 IDR.",
       cancellation_policy: "\u0421\u043E\u0433\u043B\u0430\u0441\u043D\u043E \u043E\u0444\u0438\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u043C \u043F\u0440\u0430\u0432\u0438\u043B\u0430\u043C \u043F\u0435\u0440\u0435\u0432\u043E\u0437\u0447\u0438\u043A\u0430 \u0421\u043E\u0440\u043E\u043D\u0433\u2013\u0412\u0430\u0438\u0441\u0430\u0438."
@@ -448,6 +618,11 @@ var SERVICE_SEED = {
       short_description: "Transfers between Waisai Harbor, Marinda Airport, Kali Biru Warsambin, and supply stops in Waisai town.",
       full_description: "Clean air-conditioned MPV vehicles with indigenous Waigeo drivers who know road conditions, working ATMs, Telkomsel kiosks, and scenic land routes such as Kali Biru and Bird-of-Paradise viewing spots.",
       price_label: "From IDR 250,000 (transfer) \xB7 IDR 750,000 (full day)",
+      itinerary: [
+        "Punctual pickup at Waisai Harbor or Marinda Airport upon arrival.",
+        "Optional stop at working ATMs, Telkomsel kiosks, or supply shops in Waisai.",
+        "Direct transfer to Kali Biru Warsambin, accommodation, or Waigeo sites."
+      ],
       facilities: ["Air-conditioned MPV for 4\u20136 guests", "Experienced local Waigeo driver", "Fuel included for Waisai town routes", "Optional ATM & convenience store stops"],
       additional_info: "Longer routes such as Kali Biru or Warsambin are priced clearly by distance prior to departure.",
       cancellation_policy: "Free cancellation up to 24 hours before pickup."
@@ -459,6 +634,11 @@ var SERVICE_SEED = {
       short_description: "Trasferimenti tra porto di Waisai, aeroporto Marinda, Kali Biru Warsambin e soste rifornimento in citt\xE0.",
       full_description: "Veicoli MPV climatizzati con autisti locali originari di Waigeo che conoscono perfettamente strade, bancomat attivi, punti Telkomsel e percorsi verso Kali Biru e i punti di osservazione degli uccelli del paradiso.",
       price_label: "Da 250.000 IDR (transfer) \xB7 750.000 IDR (giornata)",
+      itinerary: [
+        "Accoglienza puntuale al porto di Waisai o all\u2019aeroporto Marinda all\u2019arrivo.",
+        "Sosta opzionale a bancomat, negozi Telkomsel o minimarket a Waisai.",
+        "Trasferimento diretto verso Kali Biru Warsambin, alloggi o mete su Waigeo."
+      ],
       facilities: ["Auto MPV climatizzata per 4\u20136 ospiti", "Autista locale esperto di Waigeo", "Carburante incluso per tratte urbane", "Sosta ATM e minimarket su richiesta"],
       additional_info: "Per tratte lunghe come Kali Biru o Warsambin la tariffa viene comunicata con precisione prima della partenza.",
       cancellation_policy: "Cancellazione gratuita fino a 24 ore prima del ritiro."
@@ -470,6 +650,11 @@ var SERVICE_SEED = {
       short_description: "\u63D0\u4F9B\u74E6\u4F0A\u8D5B\u7801\u5934\u3001\u9A6C\u6797\u8FBE\u673A\u573A\u3001Kali Biru \u84DD\u6CB3\u63A5\u9001\u53CA\u74E6\u4F0A\u8D5B\u5E02\u533A\u91C7\u8D2D\u884C\u7A0B\u3002",
       full_description: "\u6574\u6D01\u7A7A\u8C03\u4E03\u5EA7\u5546\u52A1\u8F66\u914D\u719F\u6089\u8DEF\u51B5\u7684\u536B\u5409\u5C9B\u5F53\u5730\u53F8\u673A\uFF0C\u53EF\u987A\u8DEF\u534F\u52A9\u5BFB\u627E\u53EF\u7528 ATM\u3001Telkomsel \u7535\u8BDD\u5361\u7F51\u70B9\u53CA\u524D\u5F80\u84DD\u6CB3\u4E0E\u5929\u5802\u9E1F\u89C2\u9E1F\u70B9\u3002",
       price_label: "\u5355\u7A0B\u63A5\u9001 IDR 250,000 \u8D77 \xB7 \u5305\u5929 IDR 750,000",
+      itinerary: [
+        "\u6309\u65F6\u5728\u74E6\u4F0A\u8D5B\u7801\u5934\u6216\u9A6C\u6797\u8FBE\u673A\u573A\u63A5\u9A73\u62B5\u8FBE\u65C5\u5BA2\u3002",
+        "\u5982\u6709\u9700\u8981\u53EF\u987A\u8DEF\u5728\u74E6\u4F0A\u8D5B\u5E02\u533A\u505C\u9760 ATM\u3001Telkomsel \u6216\u91C7\u8D2D\u8865\u7ED9\u3002",
+        "\u76F4\u8FBE Kali Biru \u84DD\u6CB3\u3001\u9152\u5E97\u6C11\u5BBF\u6216\u536B\u5409\u5C9B\u89C2\u5149\u666F\u70B9\u3002"
+      ],
       facilities: ["\u7A7A\u8C03\u5546\u52A1\u8F66\uFF08\u53EF\u4E58 4\u20136 \u4F4D\u5BA2\u4EBA\uFF09", "\u719F\u6089\u8DEF\u51B5\u7684\u5F53\u5730\u53F8\u673A", "\u542B\u74E6\u4F0A\u8D5B\u5E02\u533A\u884C\u7A0B\u6CB9\u8D39", "\u53EF\u987A\u8DEF\u505C\u9760 ATM \u6216\u8D85\u5E02\u91C7\u8D2D"],
       additional_info: "\u524D\u5F80 Kali Biru \u6216 Warsambin \u7B49\u8FDC\u9014\u8DEF\u7EBF\u5C06\u6309\u91CC\u7A0B\u5728\u51FA\u53D1\u524D\u660E\u7801\u6807\u4EF7\u3002",
       cancellation_policy: "\u63A5\u9001\u524D 24 \u5C0F\u65F6\u53EF\u514D\u8D39\u53D6\u6D88\u3002"
@@ -481,6 +666,11 @@ var SERVICE_SEED = {
       short_description: "Transferts entre le port de Waisai, l\u2019a\xE9roport Marinda, Kali Biru Warsambin et arr\xEAts ravitaillement.",
       full_description: "Monospaces climatis\xE9s avec chauffeurs originaires de Waigeo connaissant l\u2019\xE9tat des routes, les distributeurs fonctionnels, les boutiques Telkomsel et les sites de Kali Biru ou d\u2019observation des oiseaux de paradis.",
       price_label: "D\xE8s 250 000 IDR (transfert) \xB7 750 000 IDR (journ\xE9e)",
+      itinerary: [
+        "Prise en charge ponctuelle au port de Waisai ou \xE0 l\u2019a\xE9roport Marinda.",
+        "Arr\xEAt optionnel aux distributeurs, boutiques Telkomsel ou commerces \xE0 Waisai.",
+        "Trajet direct vers Kali Biru Warsambin, votre h\xE9bergement ou les sites de Waigeo."
+      ],
       facilities: ["Monospace climatis\xE9 4\u20136 passagers", "Chauffeur local exp\xE9riment\xE9", "Carburant inclus en zone urbaine", "Arr\xEAt distributeur / sup\xE9rette sur demande"],
       additional_info: "Les trajets plus longs comme Kali Biru sont tarif\xE9s clairement selon la distance avant le d\xE9part.",
       cancellation_policy: "Annulation gratuite jusqu\u2019\xE0 24h avant la prise en charge."
@@ -492,6 +682,11 @@ var SERVICE_SEED = {
       short_description: "\u0422\u0440\u0430\u043D\u0441\u0444\u0435\u0440 \u043C\u0435\u0436\u0434\u0443 \u043F\u043E\u0440\u0442\u043E\u043C \u0412\u0430\u0438\u0441\u0430\u0438, \u0430\u044D\u0440\u043E\u043F\u043E\u0440\u0442\u043E\u043C \u041C\u0430\u0440\u0438\u043D\u0434\u0430, \u0440\u0435\u043A\u043E\u0439 \u041A\u0430\u043B\u0438 \u0411\u0438\u0440\u0443 \u0438 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0430\u043C\u0438 \u0433\u043E\u0440\u043E\u0434\u0430.",
       full_description: "\u041A\u043E\u043C\u0444\u043E\u0440\u0442\u043D\u044B\u0435 \u043C\u0438\u043D\u0438\u0432\u044D\u043D\u044B \u0441 \u043A\u043E\u043D\u0434\u0438\u0446\u0438\u043E\u043D\u0435\u0440\u043E\u043C \u0438 \u043C\u0435\u0441\u0442\u043D\u044B\u043C\u0438 \u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044F\u043C\u0438 \u0412\u0430\u0439\u0433\u0435\u043E, \u0437\u043D\u0430\u044E\u0449\u0438\u043C\u0438 \u0440\u0430\u0431\u043E\u0442\u0430\u044E\u0449\u0438\u0435 \u0431\u0430\u043D\u043A\u043E\u043C\u0430\u0442\u044B, \u0442\u043E\u0447\u043A\u0438 Telkomsel \u0438 \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u044B \u043A \u041A\u0430\u043B\u0438 \u0411\u0438\u0440\u0443 \u0438 \u043C\u0435\u0441\u0442\u0430\u043C \u043D\u0430\u0431\u043B\u044E\u0434\u0435\u043D\u0438\u044F \u0437\u0430 \u0440\u0430\u0439\u0441\u043A\u0438\u043C\u0438 \u043F\u0442\u0438\u0446\u0430\u043C\u0438.",
       price_label: "\u041E\u0442 250 000 IDR (\u0442\u0440\u0430\u043D\u0441\u0444\u0435\u0440) \xB7 750 000 IDR (\u043F\u043E\u043B\u043D\u044B\u0439 \u0434\u0435\u043D\u044C)",
+      itinerary: [
+        "\u0421\u0432\u043E\u0435\u0432\u0440\u0435\u043C\u0435\u043D\u043D\u0430\u044F \u043F\u043E\u0434\u0430\u0447\u0430 \u0430\u0432\u0442\u043E\u043C\u043E\u0431\u0438\u043B\u044F \u0432 \u043F\u043E\u0440\u0442 \u0412\u0430\u0438\u0441\u0430\u0438 \u0438\u043B\u0438 \u0430\u044D\u0440\u043E\u043F\u043E\u0440\u0442 \u041C\u0430\u0440\u0438\u043D\u0434\u0430.",
+        "\u041F\u043E \u0436\u0435\u043B\u0430\u043D\u0438\u044E \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u0443 \u0431\u0430\u043D\u043A\u043E\u043C\u0430\u0442\u0430, Telkomsel \u0438\u043B\u0438 \u0432 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0435 \u0432 \u0412\u0430\u0438\u0441\u0430\u0438.",
+        "\u041F\u0440\u044F\u043C\u0430\u044F \u0434\u043E\u0441\u0442\u0430\u0432\u043A\u0430 \u043A \u0440\u0435\u043A\u0435 \u041A\u0430\u043B\u0438 \u0411\u0438\u0440\u0443, \u043E\u0442\u0435\u043B\u044E \u0438\u043B\u0438 \u043B\u043E\u043A\u0430\u0446\u0438\u044F\u043C \u043D\u0430 \u043E\u0441\u0442\u0440\u043E\u0432\u0435 \u0412\u0430\u0439\u0433\u0435\u043E."
+      ],
       facilities: ["\u041C\u0438\u043D\u0438\u0432\u044D\u043D \u0441 \u043A\u043E\u043D\u0434\u0438\u0446\u0438\u043E\u043D\u0435\u0440\u043E\u043C \u043D\u0430 4\u20136 \u0433\u043E\u0441\u0442\u0435\u0439", "\u041E\u043F\u044B\u0442\u043D\u044B\u0439 \u043C\u0435\u0441\u0442\u043D\u044B\u0439 \u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C", "\u0422\u043E\u043F\u043B\u0438\u0432\u043E \u043F\u043E \u0433\u043E\u0440\u043E\u0434\u0443 \u0432\u043A\u043B\u044E\u0447\u0435\u043D\u043E", "\u041E\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u0443 \u0431\u0430\u043D\u043A\u043E\u043C\u0430\u0442\u0430 \u0438 \u043C\u0430\u0433\u0430\u0437\u0438\u043D\u0430"],
       additional_info: "\u0414\u043B\u044F \u0434\u0430\u043B\u044C\u043D\u0438\u0445 \u043C\u0430\u0440\u0448\u0440\u0443\u0442\u043E\u0432 (\u041A\u0430\u043B\u0438 \u0411\u0438\u0440\u0443, \u0412\u0430\u0440\u0441\u0430\u043C\u0431\u0438\u043D) \u0446\u0435\u043D\u0430 \u0440\u0430\u0441\u0441\u0447\u0438\u0442\u044B\u0432\u0430\u0435\u0442\u0441\u044F \u0437\u0430\u0440\u0430\u043D\u0435\u0435 \u043F\u043E \u0440\u0430\u0441\u0441\u0442\u043E\u044F\u043D\u0438\u044E.",
       cancellation_policy: "\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u0430\u044F \u043E\u0442\u043C\u0435\u043D\u0430 \u0437\u0430 24 \u0447\u0430\u0441\u0430 \u0434\u043E \u043F\u043E\u0434\u0430\u0447\u0438 \u0430\u0432\u0442\u043E\u043C\u043E\u0431\u0438\u043B\u044F."
@@ -505,6 +700,11 @@ var SERVICE_SEED = {
       short_description: "Punctual airport pickups for 06:00 WIT arrivals so you catch the 09:00 WIT morning ferry to Waisai.",
       full_description: "Overnight flights from Jakarta or Makassar land early at Domine Eduard Osok (SOQ) Airport in Sorong. Our driver meets you at arrivals with a name sign, handles luggage, and drives straight to Sorong Harbor or your transit hotel.",
       price_label: "IDR 200,000 / car (up to 4 passengers + luggage)",
+      itinerary: [
+        "Driver waits at Sorong DEO Airport arrivals gate holding a guest name sign.",
+        "Luggage transfer straight to Sorong Harbor with directions to the official BLUD desk.",
+        "Optional short Sorong breakfast or city stop prior to ferry departure."
+      ],
       facilities: ["Live flight arrival monitoring", "Air-conditioned MPV vehicle", "Punctual local Sorong driver", "Guidance to Sorong Harbor BLUD desk"],
       additional_info: "Short Sorong city tours (Tembok Berlin, Jembatan Puri market, or souvenir stops) are also available for afternoon departures.",
       cancellation_policy: "Adjusts flexibly to airline flight delays."
@@ -516,6 +716,11 @@ var SERVICE_SEED = {
       short_description: "Accoglienza puntuale per i voli delle 06:00 WIT cos\xEC da prendere con calma il traghetto delle 09:00 per Waisai.",
       full_description: "I voli notturni da Giacarta o Makassar arrivano all\u2019alba all\u2019aeroporto DEO di Sorong. Il nostro autista ti accoglie agli arrivi con cartello nominativo, ti aiuta con i bagagli e ti accompagna al porto o in hotel.",
       price_label: "200.000 IDR / auto (max 4 passeggeri + bagagli)",
+      itinerary: [
+        "L\u2019autista attende agli arrivi dell\u2019aeroporto DEO di Sorong con cartello nominativo.",
+        "Trasferimento bagagli al porto di Sorong e supporto per sportello BLUD.",
+        "Sosta opzionale per colazione o breve giro in citt\xE0 prima del traghetto."
+      ],
       facilities: ["Monitoraggio orario di atterraggio", "Auto MPV climatizzata", "Autista locale puntuale", "Assistenza per sportello BLUD al porto"],
       additional_info: "Disponibili anche brevi tour di Sorong (Tembok Berlin, mercato o negozi souvenir) per partenze pomeridiane.",
       cancellation_policy: "Si adatta automaticamente a eventuali ritardi dei voli."
@@ -527,6 +732,11 @@ var SERVICE_SEED = {
       short_description: "\u51C6\u70B9\u63A5\u9A73 06:00 WIT \u843D\u5730\u822A\u73ED\uFF0C\u4ECE\u5BB9\u8D76\u4E0A 09:00 WIT \u5F00\u5F80\u74E6\u4F0A\u8D5B\u7684\u65E9\u73ED\u5FEB\u8247\u3002",
       full_description: "\u96C5\u52A0\u8FBE\u6216\u671B\u52A0\u9521\u591C\u73ED\u822A\u73ED\u901A\u5E38\u6E05\u6668\u62B5\u8FBE\u7D22\u9F99 DEO \u673A\u573A\u3002\u6211\u4EEC\u7684\u53F8\u673A\u4F1A\u4E3E\u724C\u7B49\u5019\u3001\u534F\u52A9\u642C\u8FD0\u884C\u674E\u5E76\u76F4\u8FBE\u7D22\u9F99\u7801\u5934\u6216\u4E2D\u8F6C\u9152\u5E97\u3002",
       price_label: "IDR 200,000 / \u8F66\uFF08\u6700\u591A 4 \u540D\u4E58\u5BA2\u53CA\u884C\u674E\uFF09",
+      itinerary: [
+        "\u53F8\u673A\u4E3E\u724C\u5728\u7D22\u9F99 DEO \u673A\u573A\u5230\u8FBE\u51FA\u53E3\u51C6\u65F6\u8FCE\u63A5\u3002",
+        "\u534F\u52A9\u642C\u8FD0\u884C\u674E\u76F4\u8FBE\u7D22\u9F99\u4EBA\u6C11\u7801\u5934\u5E76\u6307\u5F15\u529E\u7406 BLUD \u5361\u3002",
+        "\u5F00\u8239\u524D\u53EF\u9009\u987A\u8DEF\u4EAB\u7528\u65E9\u9910\u6216\u7D22\u9F99\u5E02\u533A\u77ED\u505C\u3002"
+      ],
       facilities: ["\u5B9E\u65F6\u8FFD\u8E2A\u822A\u73ED\u62B5\u8FBE\u65F6\u95F4", "\u7A7A\u8C03\u5546\u52A1\u8F66\u63A5\u9001", "\u51C6\u65F6\u53EF\u9760\u7684\u7D22\u9F99\u5F53\u5730\u53F8\u673A", "\u6307\u5F15\u524D\u5F80\u7D22\u9F99\u7801\u5934 BLUD \u7A97\u53E3"],
       additional_info: "\u82E5\u56DE\u7A0B\u4E3A\u4E0B\u5348\u822A\u73ED\uFF0C\u4E5F\u53EF\u52A0\u9009\u7D22\u9F99\u5E02\u533A\u77ED\u9014\u89C2\u5149\u4E0E\u4F34\u624B\u793C\u91C7\u8D2D\u3002",
       cancellation_policy: "\u5982\u9047\u822A\u73ED\u5EF6\u8BEF\u5C06\u81EA\u52A8\u987A\u5EF6\u8854\u63A5\u7B49\u5F85\u3002"
@@ -538,6 +748,11 @@ var SERVICE_SEED = {
       short_description: "Prise en charge ponctuelle pour les vols de 06h00 WIT afin d\u2019embarquer sereinement sur le ferry de 09h00.",
       full_description: "Les vols de nuit depuis Jakarta ou Makassar atterrissent t\xF4t \xE0 l\u2019a\xE9roport DEO de Sorong. Notre chauffeur vous attend avec une pancarte nominative et vous conduit directement au port ou \xE0 votre h\xF4tel.",
       price_label: "200 000 IDR / voiture (jusqu\u2019\xE0 4 passagers + bagages)",
+      itinerary: [
+        "Le chauffeur vous attend aux arriv\xE9es de l\u2019a\xE9roport DEO de Sorong avec pancarte.",
+        "Transfert des bagages au port de Sorong et orientation vers le guichet BLUD.",
+        "Halte optionnelle petit-d\xE9jeuner ou d\xE9couverte de Sorong avant l\u2019embarquement."
+      ],
       facilities: ["Suivi de l\u2019horaire du vol", "Monospace climatis\xE9", "Chauffeur local ponctuel", "Orientation vers le guichet BLUD du port"],
       additional_info: "Des visites courtes de Sorong (Tembok Berlin, march\xE9 Jembatan Puri, souvenirs) sont \xE9galement possibles avant un vol l\u2019apr\xE8s-midi.",
       cancellation_policy: "Horaires ajust\xE9s sans frais en cas de retard a\xE9rien."
@@ -549,6 +764,11 @@ var SERVICE_SEED = {
       short_description: "\u0422\u043E\u0447\u043D\u0430\u044F \u0432\u0441\u0442\u0440\u0435\u0447\u0430 \u0440\u0435\u0439\u0441\u043E\u0432 \u0432 06:00 WIT, \u0447\u0442\u043E\u0431\u044B \u0441\u043F\u043E\u043A\u043E\u0439\u043D\u043E \u0443\u0441\u043F\u0435\u0442\u044C \u043D\u0430 \u0443\u0442\u0440\u0435\u043D\u043D\u0438\u0439 \u043F\u0430\u0440\u043E\u043C \u0432 \u0412\u0430\u0438\u0441\u0430\u0438 \u0432 09:00 WIT.",
       full_description: "\u041D\u043E\u0447\u043D\u044B\u0435 \u0440\u0435\u0439\u0441\u044B \u0438\u0437 \u0414\u0436\u0430\u043A\u0430\u0440\u0442\u044B \u0438 \u041C\u0430\u043A\u0430\u0441\u0441\u0430\u0440\u0430 \u043F\u0440\u0438\u0431\u044B\u0432\u0430\u044E\u0442 \u0432 \u0421\u043E\u0440\u043E\u043D\u0433 \u0440\u0430\u043D\u043E \u0443\u0442\u0440\u043E\u043C. \u041D\u0430\u0448 \u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C \u0432\u0441\u0442\u0440\u0435\u0442\u0438\u0442 \u0432\u0430\u0441 \u0441 \u0442\u0430\u0431\u043B\u0438\u0447\u043A\u043E\u0439 \u043D\u0430 \u0432\u044B\u0445\u043E\u0434\u0435, \u043F\u043E\u043C\u043E\u0436\u0435\u0442 \u0441 \u0431\u0430\u0433\u0430\u0436\u043E\u043C \u0438 \u0434\u043E\u0441\u0442\u0430\u0432\u0438\u0442 \u043F\u0440\u044F\u043C\u043E \u0432 \u043F\u043E\u0440\u0442 \u0438\u043B\u0438 \u043E\u0442\u0435\u043B\u044C.",
       price_label: "200 000 IDR / \u043C\u0430\u0448\u0438\u043D\u0430 (\u0434\u043E 4 \u043F\u0430\u0441\u0441\u0430\u0436\u0438\u0440\u043E\u0432 \u0441 \u0431\u0430\u0433\u0430\u0436\u043E\u043C)",
+      itinerary: [
+        "\u0412\u043E\u0434\u0438\u0442\u0435\u043B\u044C \u0432\u0441\u0442\u0440\u0435\u0447\u0430\u0435\u0442 \u0432\u0430\u0441 \u0443 \u0432\u044B\u0445\u043E\u0434\u0430 \u0438\u0437 \u0442\u0435\u0440\u043C\u0438\u043D\u0430\u043B\u0430 \u0430\u044D\u0440\u043E\u043F\u043E\u0440\u0442\u0430 DEO \u0421\u043E\u0440\u043E\u043D\u0433 \u0441 \u0442\u0430\u0431\u043B\u0438\u0447\u043A\u043E\u0439.",
+        "\u0414\u043E\u0441\u0442\u0430\u0432\u043A\u0430 \u0431\u0430\u0433\u0430\u0436\u0430 \u0432 \u041D\u0430\u0440\u043E\u0434\u043D\u044B\u0439 \u043F\u043E\u0440\u0442 \u0421\u043E\u0440\u043E\u043D\u0433 \u0438 \u0441\u043E\u043F\u0440\u043E\u0432\u043E\u0436\u0434\u0435\u043D\u0438\u0435 \u043A \u043A\u0430\u0441\u0441\u0435 BLUD.",
+        "\u041F\u043E \u0436\u0435\u043B\u0430\u043D\u0438\u044E \u043A\u043E\u0440\u043E\u0442\u043A\u0430\u044F \u043E\u0441\u0442\u0430\u043D\u043E\u0432\u043A\u0430 \u043D\u0430 \u0437\u0430\u0432\u0442\u0440\u0430\u043A \u0438\u043B\u0438 \u043E\u0431\u0437\u043E\u0440 \u0433\u043E\u0440\u043E\u0434\u0430 \u043F\u0435\u0440\u0435\u0434 \u043F\u0430\u0440\u043E\u043C\u043E\u043C."
+      ],
       facilities: ["\u041E\u0442\u0441\u043B\u0435\u0436\u0438\u0432\u0430\u043D\u0438\u0435 \u0432\u0440\u0435\u043C\u0435\u043D\u0438 \u043F\u0440\u0438\u043B\u0451\u0442\u0430", "\u041C\u0438\u043D\u0438\u0432\u044D\u043D \u0441 \u043A\u043E\u043D\u0434\u0438\u0446\u0438\u043E\u043D\u0435\u0440\u043E\u043C", "\u041F\u0443\u043D\u043A\u0442\u0443\u0430\u043B\u044C\u043D\u044B\u0439 \u043C\u0435\u0441\u0442\u043D\u044B\u0439 \u0432\u043E\u0434\u0438\u0442\u0435\u043B\u044C", "\u041F\u043E\u043C\u043E\u0449\u044C \u0432 \u043E\u0440\u0438\u0435\u043D\u0442\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0438 \u0443 \u043A\u0430\u0441\u0441\u044B BLUD \u0432 \u043F\u043E\u0440\u0442\u0443"],
       additional_info: "\u0414\u043E\u0441\u0442\u0443\u043F\u043D\u044B \u043A\u043E\u0440\u043E\u0442\u043A\u0438\u0435 \u043E\u0431\u0437\u043E\u0440\u043D\u044B\u0435 \u043F\u043E\u0435\u0437\u0434\u043A\u0438 \u043F\u043E \u0421\u043E\u0440\u043E\u043D\u0433\u0443 \u043F\u0435\u0440\u0435\u0434 \u0432\u0435\u0447\u0435\u0440\u043D\u0438\u043C \u0432\u044B\u043B\u0435\u0442\u043E\u043C.",
       cancellation_policy: "\u0412\u0440\u0435\u043C\u044F \u043F\u043E\u0434\u0430\u0447\u0438 \u043A\u043E\u0440\u0440\u0435\u043A\u0442\u0438\u0440\u0443\u0435\u0442\u0441\u044F \u043F\u0440\u0438 \u0437\u0430\u0434\u0435\u0440\u0436\u043A\u0435 \u0440\u0435\u0439\u0441\u0430."
@@ -562,6 +782,10 @@ var SERVICE_SEED = {
       short_description: "Hand-woven Noken bags crafted by Papuan mothers paired with medium-roast Papuan Arabica coffee beans.",
       full_description: "Every purchase directly supports local artisans in Sorong and Raja Ampat. Includes one traditional hand-woven Noken bag, 250g of medium-roast Papuan Arabica coffee, and a Dampier Strait map sticker.",
       price_label: "IDR 350,000 / complete set",
+      itinerary: [
+        "Select your preferred Noken weave and Papuan Arabica highland coffee set.",
+        "Eco-friendly protective packaging with Sorong/Waisai delivery or shipping."
+      ],
       facilities: ["Hand-woven Papuan Noken bag", "250g Papuan Arabica coffee", "Eco-friendly travel packaging", "Pickup in Sorong or shipping available"],
       additional_info: "Each Noken weave pattern is one of a kind as every piece is crafted by hand.",
       cancellation_policy: "Orders can be cancelled anytime prior to dispatch."
@@ -573,6 +797,10 @@ var SERVICE_SEED = {
       short_description: "Borse intrecciate a mano dalle artigiane papuane con caff\xE8 Arabica degli altopiani della Papua.",
       full_description: "Ogni acquisto sostiene direttamente le artigiane locali di Sorong e Raja Ampat. Il set include una borsa Noken tradizionale intrecciata a mano, 250 g di caff\xE8 Arabica tostatura media e adesivo mappa dello Stretto di Dampier.",
       price_label: "350.000 IDR / set completo",
+      itinerary: [
+        "Scelta del motivo Noken e preparazione del caff\xE8 Arabica della Papua.",
+        "Confezionamento ecologico e consegna a Sorong/Waisai o spedizione."
+      ],
       facilities: ["Noken intrecciato a mano da artigiane locali", "Caff\xE8 Arabica della Papua 250 g", "Confezione ecologica", "Ritiro a Sorong o spedizione"],
       additional_info: "Ogni motivo del Noken \xE8 unico perch\xE9 realizzato interamente a mano.",
       cancellation_policy: "Gli ordini non ancora spediti possono essere annullati in qualsiasi momento."
@@ -584,6 +812,10 @@ var SERVICE_SEED = {
       short_description: "\u7531\u5DF4\u5E03\u4E9A\u5F53\u5730\u5988\u5988\u624B\u5DE5\u7F16\u7EC7\u7684 Noken \u4F20\u7EDF\u5305\u642D\u914D\u4E2D\u5EA6\u70D8\u7119\u9AD8\u5C71\u963F\u62C9\u6BD4\u5361\u5496\u5561\u8C46\u3002",
       full_description: "\u6BCF\u4E00\u4EFD\u8D2D\u4E70\u90FD\u76F4\u63A5\u652F\u6301\u7D22\u9F99\u548C\u56DB\u738B\u7FA4\u5C9B\u7684\u5F53\u5730\u624B\u5DE5\u827A\u4EBA\u3002\u5957\u88C5\u5305\u542B\u4E00\u53EA\u4F20\u7EDF\u624B\u5DE5 Noken \u7F16\u7EC7\u5305\u3001250 \u514B\u5DF4\u5E03\u4E9A\u9AD8\u5C71\u963F\u62C9\u6BD4\u5361\u5496\u5561\u53CA\u4E39\u76AE\u5C14\u6D77\u5CE1\u5730\u56FE\u8D34\u7EB8\u3002",
       price_label: "IDR 350,000 / \u5168\u5957\u793C\u76D2",
+      itinerary: [
+        "\u6311\u9009\u5FC3\u4EEA\u7684\u5DF4\u5E03\u4E9A\u624B\u5DE5\u7F16\u7EC7 Noken \u5305\u4E0E\u9AD8\u5C71\u963F\u62C9\u6BD4\u5361\u5496\u5561\u5957\u88C5\u3002",
+        "\u73AF\u4FDD\u793C\u76D2\u5305\u88C5\u540E\u9001\u8FBE\u7D22\u9F99/\u74E6\u4F0A\u8D5B\u9152\u5E97\u6216\u5B89\u6392\u5FEB\u9012\u53D1\u8D27\u3002"
+      ],
       facilities: ["\u5F53\u5730\u624B\u827A\u4EBA\u7EAF\u624B\u5DE5\u7F16\u7EC7 Noken \u5305", "250g \u5DF4\u5E03\u4E9A\u963F\u62C9\u6BD4\u5361\u5496\u5561", "\u73AF\u4FDD\u4FBF\u643A\u5305\u88C5\u888B", "\u652F\u6301\u7D22\u9F99\u81EA\u63D0\u6216\u5FEB\u9012\u5BC4\u9001"],
       additional_info: "\u6BCF\u4EF6 Noken \u5747\u7531\u624B\u5DE5\u72EC\u7ACB\u7F16\u7EC7\uFF0C\u7EB9\u7406\u72EC\u4E00\u65E0\u4E8C\u3002",
       cancellation_policy: "\u53D1\u8D27\u524D\u53EF\u968F\u65F6\u53D6\u6D88\u8BA2\u5355\u3002"
@@ -595,6 +827,10 @@ var SERVICE_SEED = {
       short_description: "Sac Noken tress\xE9 \xE0 la main par les artisanes papoues accompagn\xE9 de caf\xE9 Arabica de Papouasie.",
       full_description: "Chaque achat soutient directement les artisanes locales de Sorong et Raja Ampat. Le coffret comprend un sac Noken tress\xE9 \xE0 la main, 250 g de caf\xE9 Arabica torr\xE9faction moyenne et un autocollant carte du d\xE9troit de Dampier.",
       price_label: "350 000 IDR / coffret complet",
+      itinerary: [
+        "S\xE9lection du mod\xE8le de Noken artisanal et du caf\xE9 Arabica de Papouasie.",
+        "Emballage \xE9cologique et remise \xE0 Sorong/Waisai ou exp\xE9dition."
+      ],
       facilities: ["Sac Noken tress\xE9 \xE0 la main", "Caf\xE9 Arabica de Papouasie 250 g", "Emballage \xE9coresponsable", "Retrait \xE0 Sorong ou exp\xE9dition"],
       additional_info: "Chaque motif de Noken est unique car r\xE9alis\xE9 enti\xE8rement \xE0 la main.",
       cancellation_policy: "Commande annulable sans frais avant exp\xE9dition."
@@ -606,6 +842,10 @@ var SERVICE_SEED = {
       short_description: "\u0422\u0440\u0430\u0434\u0438\u0446\u0438\u043E\u043D\u043D\u0430\u044F \u043F\u043B\u0435\u0442\u0451\u043D\u0430\u044F \u0441\u0443\u043C\u043A\u0430 \u041D\u043E\u043A\u0435\u043D \u0440\u0443\u0447\u043D\u043E\u0439 \u0440\u0430\u0431\u043E\u0442\u044B \u0438 \u043F\u0430\u043F\u0443\u0430\u0441\u0441\u043A\u0438\u0439 \u0433\u043E\u0440\u043D\u044B\u0439 \u043A\u043E\u0444\u0435 \u0410\u0440\u0430\u0431\u0438\u043A\u0430.",
       full_description: "\u041A\u0430\u0436\u0434\u0430\u044F \u043F\u043E\u043A\u0443\u043F\u043A\u0430 \u043D\u0430\u043F\u0440\u044F\u043C\u0443\u044E \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u0438\u0432\u0430\u0435\u0442 \u043C\u0430\u0441\u0442\u0435\u0440\u0438\u0446 \u0421\u043E\u0440\u043E\u043D\u0433\u0430 \u0438 \u0420\u0430\u0434\u0436\u0430-\u0410\u043C\u043F\u0430\u0442. \u0412 \u043D\u0430\u0431\u043E\u0440 \u0432\u0445\u043E\u0434\u0438\u0442 \u043F\u043B\u0435\u0442\u0451\u043D\u044B\u0439 \u041D\u043E\u043A\u0435\u043D, 250 \u0433 \u043A\u043E\u0444\u0435 \u0410\u0440\u0430\u0431\u0438\u043A\u0430 \u0441\u0440\u0435\u0434\u043D\u0435\u0439 \u043E\u0431\u0436\u0430\u0440\u043A\u0438 \u0438 \u043D\u0430\u043A\u043B\u0435\u0439\u043A\u0430 \u0441 \u043A\u0430\u0440\u0442\u043E\u0439 \u043F\u0440\u043E\u043B\u0438\u0432\u0430 \u0414\u0430\u043C\u043F\u0438\u0440.",
       price_label: "350 000 IDR / \u043F\u043E\u043B\u043D\u044B\u0439 \u043D\u0430\u0431\u043E\u0440",
+      itinerary: [
+        "\u0412\u044B\u0431\u043E\u0440 \u0430\u0443\u0442\u0435\u043D\u0442\u0438\u0447\u043D\u043E\u0433\u043E \u043F\u043B\u0435\u0442\u0435\u043D\u0438\u044F \u041D\u043E\u043A\u0435\u043D\u0430 \u0438 \u0433\u043E\u0440\u043D\u043E\u0433\u043E \u043F\u0430\u043F\u0443\u0430\u0441\u0441\u043A\u043E\u0433\u043E \u043A\u043E\u0444\u0435 \u0410\u0440\u0430\u0431\u0438\u043A\u0430.",
+        "\u042D\u043A\u043E\u043B\u043E\u0433\u0438\u0447\u043D\u0430\u044F \u0443\u043F\u0430\u043A\u043E\u0432\u043A\u0430 \u0438 \u0434\u043E\u0441\u0442\u0430\u0432\u043A\u0430 \u043F\u043E \u0421\u043E\u0440\u043E\u043D\u0433\u0443/\u0412\u0430\u0438\u0441\u0430\u0438 \u0438\u043B\u0438 \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0430."
+      ],
       facilities: ["\u0421\u0443\u043C\u043A\u0430 \u041D\u043E\u043A\u0435\u043D \u0440\u0443\u0447\u043D\u043E\u0433\u043E \u043F\u043B\u0435\u0442\u0435\u043D\u0438\u044F", "\u041F\u0430\u043F\u0443\u0430\u0441\u0441\u043A\u0438\u0439 \u043A\u043E\u0444\u0435 \u0410\u0440\u0430\u0431\u0438\u043A\u0430 250 \u0433", "\u042D\u043A\u043E\u043B\u043E\u0433\u0438\u0447\u043D\u0430\u044F \u0443\u043F\u0430\u043A\u043E\u0432\u043A\u0430", "\u0421\u0430\u043C\u043E\u0432\u044B\u0432\u043E\u0437 \u0432 \u0421\u043E\u0440\u043E\u043D\u0433\u0435 \u0438\u043B\u0438 \u0434\u043E\u0441\u0442\u0430\u0432\u043A\u0430"],
       additional_info: "\u041A\u0430\u0436\u0434\u044B\u0439 \u0443\u0437\u043E\u0440 \u041D\u043E\u043A\u0435\u043D\u0430 \u0443\u043D\u0438\u043A\u0430\u043B\u0435\u043D \u0431\u043B\u0430\u0433\u043E\u0434\u0430\u0440\u044F \u0440\u0443\u0447\u043D\u043E\u0439 \u0440\u0430\u0431\u043E\u0442\u0435.",
       cancellation_policy: "\u0417\u0430\u043A\u0430\u0437 \u043C\u043E\u0436\u043D\u043E \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C \u0432 \u043B\u044E\u0431\u043E\u0439 \u043C\u043E\u043C\u0435\u043D\u0442 \u0434\u043E \u043E\u0442\u043F\u0440\u0430\u0432\u043A\u0438."
@@ -619,6 +859,11 @@ var SERVICE_SEED = {
       short_description: "Fast private speedboat charter and island-to-island transfer directly from Sorong or Waisai Harbor to your homestay or resort.",
       full_description: "Need flexible crossing outside public ferry hours or direct island transfers across the Dampier Strait, Kabui Bay, or Misool? We arrange well-maintained twin-engine speedboats with experienced local Papuan captains, safety life jackets, and direct drop-off at your homestay or resort jetty.",
       price_label: "From IDR 2,500,000 / trip (6\u201310 passengers)",
+      itinerary: [
+        "Coordinate harbor docking or flight arrival timing at Sorong / Waisai Harbor.",
+        "Luggage loading onto twin-engine speedboat and safety life-jacket briefing.",
+        "Direct island transfer straight to your homestay or resort jetty in Raja Ampat."
+      ],
       facilities: [
         "Well-maintained twin-engine speedboat",
         "Experienced local Raja Ampat captain & crew",
@@ -636,6 +881,11 @@ var SERVICE_SEED = {
       short_description: "Servizio rapido di noleggio motoscafo e transfer privato dal porto di Sorong o Waisai direttamente al pontile del tuo alloggio.",
       full_description: "Cerchi una traversata flessibile fuori dagli orari dei traghetti di linea o un transfer diretto nello Stretto di Dampier, Kabui o Misool? Mettiamo a disposizione motoscafi bimotore controllati con capitani locali esperti, giubbotti salvagente e attracco diretto al molo del tuo homestay o resort.",
       price_label: "Da 2.500.000 IDR / tratta (6\u201310 passeggeri)",
+      itinerary: [
+        "Coordinamento orario di attracco o arrivo al porto di Sorong / Waisai.",
+        "Imbarco bagagli sul motoscafo bimotore e briefing sicurezza con giubbotti.",
+        "Trasferimento diretto fino al pontile del tuo homestay o resort a Raja Ampat."
+      ],
       facilities: [
         "Motoscafo bimotore regolarmente revisionato",
         "Capitano ed equipaggio locali di Raja Ampat",
@@ -653,6 +903,11 @@ var SERVICE_SEED = {
       short_description: "\u4ECE\u7D22\u9F99\u6216\u74E6\u4F0A\u8D5B\u7801\u5934\u76F4\u8FBE\u6D77\u5C9B\u6C11\u5BBF\u4E0E\u5EA6\u5047\u6751\u7801\u5934\u7684\u5FEB\u901F\u79C1\u4EBA\u5FEB\u8247\u63A5\u9001\u4E0E\u8DE8\u5C9B\u5305\u8239\u670D\u52A1\u3002",
       full_description: "\u9700\u8981\u907F\u5F00\u5E38\u89C4\u8F6E\u6E21\u65F6\u95F4\u7075\u6D3B\u51FA\u6D77\uFF0C\u6216\u524D\u5F80\u4E39\u76AE\u5C14\u6D77\u5CE1\u3001\u5361\u5E03\u4F0A\u6E7E\u53CA\u7C73\u82CF\u5C14\u5C9B\u5417\uFF1F\u6211\u4EEC\u63D0\u4F9B\u5B9A\u671F\u4FDD\u517B\u7684\u53CC\u5F15\u64CE\u5FEB\u8247\uFF0C\u914D\u5907\u7ECF\u9A8C\u4E30\u5BCC\u7684\u56DB\u738B\u7FA4\u5C9B\u672C\u5730\u8239\u957F\u3001\u8DB3\u989D\u6551\u751F\u8863\uFF0C\u5E76\u76F4\u63A5\u505C\u9760\u60A8\u5165\u4F4F\u7684\u6C11\u5BBF\u6216\u5EA6\u5047\u6751\u6728\u6808\u9053\u3002",
       price_label: "IDR 2,500,000 \u8D77 / \u822A\u7A0B\uFF08\u53EF\u4E58 6\u201310 \u4EBA\uFF09",
+      itinerary: [
+        "\u534F\u8C03\u7D22\u9F99\u6216\u74E6\u4F0A\u8D5B\u7801\u5934\u7684\u9760\u6CCA\u4E0E\u63A5\u8239\u65F6\u95F4\u3002",
+        "\u884C\u674E\u88C5\u8F7D\u81F3\u53CC\u5F15\u64CE\u5FEB\u8247\uFF0C\u8239\u957F\u8FDB\u884C\u6551\u751F\u8863\u5B89\u5168\u8BF4\u660E\u3002",
+        "\u76F4\u8FBE\u56DB\u738B\u7FA4\u5C9B\u60A8\u9884\u8BA2\u7684\u6C11\u5BBF\u6216\u5EA6\u5047\u6751\u79C1\u4EBA\u6728\u6808\u9053\u3002"
+      ],
       facilities: [
         "\u4FDD\u517B\u826F\u597D\u7684\u53CC\u5F15\u64CE\u5FEB\u8247",
         "\u7ECF\u9A8C\u4E30\u5BCC\u7684\u56DB\u738B\u7FA4\u5C9B\u672C\u5730\u8239\u957F\u4E0E\u8239\u5458",
@@ -670,6 +925,11 @@ var SERVICE_SEED = {
       short_description: "Affr\xE8tement rapide de hors-bord priv\xE9 et transfert direct depuis le port de Sorong ou Waisai jusqu\u2019au ponton de votre h\xE9bergement.",
       full_description: "Besoin d\u2019une travers\xE9e flexible hors horaires de ferry ou d\u2019un transfert direct dans le d\xE9troit de Dampier, \xE0 Kabui ou vers Misool ? Nous organisons des hors-bords bimoteurs entretenus avec capitaines locaux exp\xE9riment\xE9s, gilets de sauvetage et d\xE9barquement direct \xE0 votre homestay ou resort.",
       price_label: "\xC0 partir de 2 500 000 IDR / trajet (6\u201310 passagers)",
+      itinerary: [
+        "Coordination des horaires d\u2019accostage ou d\u2019arriv\xE9e au port de Sorong / Waisai.",
+        "Embarquement des bagages sur le hors-bord bimoteur et briefing s\xE9curit\xE9.",
+        "Transfert direct jusqu\u2019au ponton de votre homestay ou resort \xE0 Raja Ampat."
+      ],
       facilities: [
         "Hors-bord bimoteur r\xE9guli\xE8rement entretenu",
         "Capitaine et \xE9quipage locaux de Raja Ampat",
@@ -687,6 +947,11 @@ var SERVICE_SEED = {
       short_description: "\u0411\u044B\u0441\u0442\u0440\u0430\u044F \u0447\u0430\u0441\u0442\u043D\u0430\u044F \u043F\u0435\u0440\u0435\u043F\u0440\u0430\u0432\u0430 \u0438 \u043C\u0435\u0436\u043E\u0441\u0442\u0440\u043E\u0432\u043D\u043E\u0439 \u0442\u0440\u0430\u043D\u0441\u0444\u0435\u0440 \u043D\u0430 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u043D\u043E\u043C \u043A\u0430\u0442\u0435\u0440\u0435 \u0438\u0437 \u043F\u043E\u0440\u0442\u043E\u0432 \u0421\u043E\u0440\u043E\u043D\u0433 \u0438 \u0412\u0430\u0438\u0441\u0430\u0438 \u043F\u0440\u044F\u043C\u043E \u043A \u043F\u0440\u0438\u0447\u0430\u043B\u0443 \u0432\u0430\u0448\u0435\u0433\u043E \u043E\u0442\u0435\u043B\u044F.",
       full_description: "\u041D\u0443\u0436\u0435\u043D \u0433\u0438\u0431\u043A\u0438\u0439 \u0432\u044B\u0435\u0437\u0434 \u0432\u043D\u0435 \u0440\u0430\u0441\u043F\u0438\u0441\u0430\u043D\u0438\u044F \u043F\u0430\u0440\u043E\u043C\u043E\u0432 \u0438\u043B\u0438 \u043F\u0440\u044F\u043C\u043E\u0439 \u0442\u0440\u0430\u043D\u0441\u0444\u0435\u0440 \u043F\u043E \u043F\u0440\u043E\u043B\u0438\u0432\u0443 \u0414\u0430\u043C\u043F\u0438\u0440, \u0437\u0430\u043B\u0438\u0432\u0443 \u041A\u0430\u0431\u0443\u0438 \u0438\u043B\u0438 \u043D\u0430 \u041C\u0438\u0441\u043E\u043E\u043B? \u041C\u044B \u043F\u0440\u0435\u0434\u043E\u0441\u0442\u0430\u0432\u043B\u044F\u0435\u043C \u043D\u0430\u0434\u0451\u0436\u043D\u044B\u0435 \u0434\u0432\u0443\u0445\u043C\u043E\u0442\u043E\u0440\u043D\u044B\u0435 \u043A\u0430\u0442\u0435\u0440\u0430 \u0441 \u043E\u043F\u044B\u0442\u043D\u044B\u043C\u0438 \u043C\u0435\u0441\u0442\u043D\u044B\u043C\u0438 \u043A\u0430\u043F\u0438\u0442\u0430\u043D\u0430\u043C\u0438, \u0441\u043F\u0430\u0441\u0430\u0442\u0435\u043B\u044C\u043D\u044B\u043C\u0438 \u0436\u0438\u043B\u0435\u0442\u0430\u043C\u0438 \u0438 \u0432\u044B\u0441\u0430\u0434\u043A\u043E\u0439 \u043F\u0440\u044F\u043C\u043E \u043D\u0430 \u043F\u0438\u0440\u0441\u0435 \u0432\u0430\u0448\u0435\u0433\u043E \u0445\u043E\u0443\u043C\u0441\u0442\u0435\u044F \u0438\u043B\u0438 \u043A\u0443\u0440\u043E\u0440\u0442\u0430.",
       price_label: "\u041E\u0442 2 500 000 IDR / \u0440\u0435\u0439\u0441 (6\u201310 \u043F\u0430\u0441\u0441\u0430\u0436\u0438\u0440\u043E\u0432)",
+      itinerary: [
+        "\u0421\u043E\u0433\u043B\u0430\u0441\u043E\u0432\u0430\u043D\u0438\u0435 \u0432\u0440\u0435\u043C\u0435\u043D\u0438 \u043F\u0440\u0438\u0431\u044B\u0442\u0438\u044F \u0438 \u0448\u0432\u0430\u0440\u0442\u043E\u0432\u043A\u0438 \u0432 \u043F\u043E\u0440\u0442\u0443 \u0421\u043E\u0440\u043E\u043D\u0433 / \u0412\u0430\u0438\u0441\u0430\u0438.",
+        "\u041F\u043E\u0433\u0440\u0443\u0437\u043A\u0430 \u0431\u0430\u0433\u0430\u0436\u0430 \u043D\u0430 \u0434\u0432\u0443\u0445\u043C\u043E\u0442\u043E\u0440\u043D\u044B\u0439 \u043A\u0430\u0442\u0435\u0440 \u0438 \u0438\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u0430\u0436 \u043F\u043E \u0441\u043F\u0430\u0441\u0436\u0438\u043B\u0435\u0442\u0430\u043C.",
+        "\u041F\u0440\u044F\u043C\u0430\u044F \u0434\u043E\u0441\u0442\u0430\u0432\u043A\u0430 \u043A \u043F\u0440\u0438\u0447\u0430\u043B\u0443 \u0432\u0430\u0448\u0435\u0433\u043E \u0445\u043E\u0443\u043C\u0441\u0442\u0435\u044F \u0438\u043B\u0438 \u043A\u0443\u0440\u043E\u0440\u0442\u0430 \u0432 \u0420\u0430\u0434\u0436\u0430-\u0410\u043C\u043F\u0430\u0442."
+      ],
       facilities: [
         "\u041D\u0430\u0434\u0451\u0436\u043D\u044B\u0439 \u0434\u0432\u0443\u0445\u043C\u043E\u0442\u043E\u0440\u043D\u044B\u0439 \u0441\u043A\u043E\u0440\u043E\u0441\u0442\u043D\u043E\u0439 \u043A\u0430\u0442\u0435\u0440",
         "\u041E\u043F\u044B\u0442\u043D\u044B\u0439 \u043C\u0435\u0441\u0442\u043D\u044B\u0439 \u043A\u0430\u043F\u0438\u0442\u0430\u043D \u0438 \u043A\u043E\u043C\u0430\u043D\u0434\u0430 \u0420\u0430\u0434\u0436\u0430-\u0410\u043C\u043F\u0430\u0442",
@@ -1426,7 +1691,23 @@ function mergeTranslationMap(existing, seed) {
     if (!prevEntry) {
       next[loc] = seedEntry;
     } else {
-      next[loc] = { ...seedEntry, ...prevEntry };
+      const merged = { ...seedEntry };
+      const prevRecord = prevEntry;
+      const seedRecord = seedEntry;
+      for (const key of Object.keys(prevRecord)) {
+        const val = prevRecord[key];
+        if (Array.isArray(val)) {
+          if (val.length > 0) merged[key] = val;
+        } else if (typeof val === "string") {
+          if (val.trim()) merged[key] = val;
+        } else if (val !== void 0 && val !== null) {
+          merged[key] = val;
+        }
+      }
+      if (Array.isArray(seedRecord.itinerary) && (!Array.isArray(prevRecord.itinerary) || prevRecord.itinerary.length === 0)) {
+        merged.itinerary = seedRecord.itinerary;
+      }
+      next[loc] = merged;
     }
   }
   return next;
@@ -2316,6 +2597,47 @@ function matchesAnalyticsFilter(dateIso, meta, filter) {
   if (filter.serviceId && meta.serviceId !== filter.serviceId) return false;
   return true;
 }
+function isNotificationForUser(notification, user) {
+  if (notification.recipient_user_id !== null && notification.recipient_user_id !== void 0) {
+    return notification.recipient_user_id === user.id;
+  }
+  if (user.role_slug === "guest" || user.role_slug === "agent") {
+    return false;
+  }
+  if (user.role_slug === "super_admin") {
+    return notification.recipient_role === "super_admin" || notification.recipient_role === "admin" || notification.recipient_role === "all";
+  }
+  if (user.role_slug === "admin") {
+    return notification.recipient_role === "admin" || notification.recipient_role === "all";
+  }
+  return false;
+}
+
+// src/utils/currency.ts
+var MAX_SERVICE_PHOTOS = 5;
+function normalizeServicePhotos(galleryImages, featuredImage) {
+  const seen = /* @__PURE__ */ new Set();
+  const result = [];
+  const pushUnique = (raw) => {
+    const trimmed = typeof raw === "string" ? raw.trim() : "";
+    if (!trimmed || seen.has(trimmed)) return;
+    seen.add(trimmed);
+    result.push(trimmed);
+  };
+  pushUnique(featuredImage);
+  if (Array.isArray(galleryImages)) {
+    for (const img of galleryImages) {
+      if (result.length >= MAX_SERVICE_PHOTOS) break;
+      pushUnique(img);
+    }
+  }
+  return result.slice(0, MAX_SERVICE_PHOTOS);
+}
+function normalizeItinerary(itinerary) {
+  if (!itinerary) return [];
+  const list = Array.isArray(itinerary) ? itinerary : String(itinerary).split(/\r?\n/);
+  return list.map((item) => String(item).trim()).filter(Boolean);
+}
 
 // server/db.ts
 var APP_ROOT = typeof __dirname !== "undefined" && import_node_fs.default.existsSync(import_node_path.default.resolve(__dirname, "package.json")) ? __dirname : process.cwd();
@@ -2525,14 +2847,34 @@ function createSeedData() {
       price_idr: 65e4,
       price_label: "Rp650.000 / orang / malam (termasuk makan 3x)",
       location: "Pulau Gam, Selat Dampier",
+      duration_label: "Minimal 2 Malam (Check-in 14:00 WIT)",
+      meeting_point: "Pelabuhan Waisai (penjemputan perahu 35 menit)",
+      itinerary: [
+        "Hari 1: Penjemputan di Pelabuhan Waisai menuju Kampung Yenbeser & check-in bungalow atas air.",
+        "Hari 1 Sore: Snorkeling santai di house reef depan homestay dan menikmati matahari terbenam.",
+        "Hari 2 Pagi: Sarapan lokal, eksplorasi terumbu karang Selat Dampier & pengamatan burung cenderawasih.",
+        "Hari 2 Siang: Makan siang hangat di dermaga kayu, istirahat & foto di laguna jernih Yenbeser.",
+        "Hari 3 Pagi: Sarapan, persiapan check-out dan pengantaran perahu kembali ke Pelabuhan Waisai."
+      ],
       facilities: ["Makan 3x sehari (menu lokal segar)", "Kopi, teh & air minum isi ulang", "Dermaga snorkeling langsung", "Kamar mandi bersih & kelambu", "Listrik genset 18.00\u201306.00 WIT"],
+      exclusions: [
+        "Kartu konservasi BLUD Raja Ampat Rp1.000.000",
+        "Tiket kapal cepat Sorong\u2013Waisai Rp175.000"
+      ],
+      requirements: [
+        "Paspor atau KTP aktif saat check-in",
+        "Tabir surya ramah karang"
+      ],
       additional_info: "Jarak tempuh perahu sekitar 35 menit dari Pelabuhan Waisai. Tim kami membantu mengatur perahu penjemputan langsung dari dermaga.",
       cancellation_policy: "Pembatalan H-14 mendapat pengembalian penuh kecuali biaya transfer bank. Perubahan jadwal fleksibel menyesuaikan ketersediaan kamar.",
       contact_whatsapp: "https://wa.me/628214959955",
       featured_image: "/src/assets/images/dampier_homestay_1796791820739.jpg",
       gallery_images: [
         "/src/assets/images/dampier_homestay_1796791820739.jpg",
-        "/src/assets/images/hero_raja_ampat_1796791820892.jpg"
+        "/src/assets/images/hero_raja_ampat_1796791820892.jpg",
+        "/src/assets/images/diving_coral_reef_1796791819771.jpg",
+        "/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg",
+        "/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg"
       ],
       is_published: true,
       is_featured: true,
@@ -2561,6 +2903,12 @@ function createSeedData() {
       price_idr: 195e4,
       price_label: "Rp1.950.000 / penyelam (2 dives + perahu)",
       location: "Pulau Kri & Mansuar, Raja Ampat",
+      itinerary: [
+        "07:30 WIT: Persiapan perlengkapan & briefing keselamatan bersama dive guide bersertifikat.",
+        "08:15 WIT: Penyelaman pertama di titik terumbu karang Cape Kri / Sardine Reef.",
+        "10:30 WIT: Istirahat di pantai pasir putih, camilan & air minum hangat.",
+        "11:30 WIT: Penyelaman kedua di Manta Sandy & makan siang di pulau sebelum kembali."
+      ],
       facilities: ["2x guided boat dive", "Tabung & pemberat", "Makan siang & air minum", "Dive guide lokal berpengalaman", "Peralatan keselamatan lengkap"],
       additional_info: "Sertifikat selam minimal Open Water diperlukan. Penyewaan alat selam lengkap tersedia dengan biaya terpisah yang tertera transparan.",
       cancellation_policy: "Jika cuaca atau gelombang dinyatakan tidak aman oleh kapten dan Syahbandar, jadwal digeser atau biaya dikembalikan.",
@@ -2568,7 +2916,10 @@ function createSeedData() {
       featured_image: "/src/assets/images/diving_coral_reef_1796791819771.jpg",
       gallery_images: [
         "/src/assets/images/diving_coral_reef_1796791819771.jpg",
-        "/src/assets/images/hero_raja_ampat_1796791820892.jpg"
+        "/src/assets/images/hero_raja_ampat_1796791820892.jpg",
+        "/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg",
+        "/src/assets/images/dampier_homestay_1796791820739.jpg",
+        "/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg"
       ],
       is_published: true,
       is_featured: true,
@@ -2596,6 +2947,12 @@ function createSeedData() {
       price_idr: 58e5,
       price_label: "Rp5.800.000 / perahu (maks. 8 orang)",
       location: "Piaynemo & Sauwandarek, Raja Ampat",
+      itinerary: [
+        "07:30 WIT: Berangkat dari Waisai atau dermaga homestay dengan speedboat bermesin ganda.",
+        "09:30 WIT: Trekking ringan ke puncak karst Piaynemo & Telaga Bintang.",
+        "12:00 WIT: Istirahat makan siang & snorkeling di dermaga Kampung Wisata Sauwandarek.",
+        "14:30 WIT: Singgah foto di hamparan Pasir Timbul saat air surut dan kembali sore."
+      ],
       facilities: ["Speedboat mesin ganda + BBM", "Kapten & kru lokal berpengalaman", "Jaket pelampung sesuai jumlah tamu", "Kotak pendingin & air mineral", "Koordinasi jam surut Pasir Timbul"],
       additional_info: "Tarif perahu dihitung per unit perahu (bukan per kepala bila memesan private), sehingga lebih hemat untuk rombongan 4\u20138 orang.",
       cancellation_policy: "Perubahan tanggal gratis hingga H-7. Pembatalan karena cuaca buruk mendapat penjadwalan ulang prioritas.",
@@ -2603,7 +2960,10 @@ function createSeedData() {
       featured_image: "/src/assets/images/hero_raja_ampat_1796791820892.jpg",
       gallery_images: [
         "/src/assets/images/hero_raja_ampat_1796791820892.jpg",
-        "/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg"
+        "/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg",
+        "/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg",
+        "/src/assets/images/diving_coral_reef_1796791819771.jpg",
+        "/src/assets/images/dampier_homestay_1796791820739.jpg"
       ],
       is_published: true,
       is_featured: true,
@@ -3341,6 +3701,94 @@ function getDb() {
     });
     dbChanged = true;
   }
+  const defaultItineraries = {
+    1: [
+      "Hari 1: Penjemputan di Pelabuhan Waisai menuju Kampung Yenbeser & check-in bungalow atas air.",
+      "Hari 1 Sore: Snorkeling santai di house reef depan homestay dan menikmati matahari terbenam.",
+      "Hari 2 Pagi: Sarapan lokal, eksplorasi terumbu karang Selat Dampier & pengamatan burung cenderawasih.",
+      "Hari 2 Siang: Makan siang hangat di dermaga kayu, istirahat & foto di laguna jernih Yenbeser.",
+      "Hari 3 Pagi: Sarapan, persiapan check-out dan pengantaran perahu kembali ke Pelabuhan Waisai."
+    ],
+    2: [
+      "07:30 WIT: Persiapan perlengkapan & briefing keselamatan bersama dive guide bersertifikat.",
+      "08:15 WIT: Penyelaman pertama di titik terumbu karang Cape Kri / Sardine Reef.",
+      "10:30 WIT: Istirahat di pantai pasir putih, camilan & air minum hangat.",
+      "11:30 WIT: Penyelaman kedua di Manta Sandy & makan siang di pulau sebelum kembali."
+    ],
+    3: [
+      "07:30 WIT: Berangkat dari Waisai atau dermaga homestay dengan speedboat bermesin ganda.",
+      "09:30 WIT: Trekking ringan ke puncak karst Piaynemo & Telaga Bintang.",
+      "12:00 WIT: Istirahat makan siang & snorkeling di dermaga Kampung Wisata Sauwandarek.",
+      "14:30 WIT: Singgah foto di hamparan Pasir Timbul saat air surut dan kembali sore."
+    ],
+    4: [
+      "08:00 WIT: Tim pelabuhan bertemu tamu di Pelabuhan Rakyat Sorong untuk penyerahan boarding pass.",
+      "09:00 / 14:00 WIT: Pelayaran kapal cepat Sorong \u2013 Waisai (\xB1 2 jam perjalanan nyaman).",
+      "Tiba di Pelabuhan Waisai: Koordinasi penjemputan perahu homestay atau kendaraan darat."
+    ],
+    5: [
+      "Penjemputan tepat waktu di Pelabuhan Waisai atau Bandara Marinda sesuai jadwal kedatangan.",
+      "Singgah ATM / Telkomsel / minimarket logistik di Kota Waisai bila diperlukan.",
+      "Pengantaran langsung ke Kali Biru Warsambin, penginapan, atau titik wisata Waigeo."
+    ],
+    6: [
+      "Driver menunggu di pintu kedatangan Bandara DEO Sorong dengan papan nama tamu.",
+      "Bantuan bagasi menuju Pelabuhan Rakyat Sorong & arahan ke loket resmi kartu BLUD.",
+      "Opsi singgah sarapan/tur singkat Kota Sorong sebelum jadwal keberangkatan kapal."
+    ],
+    7: [
+      "Pemesanan & pemilihan paket Noken serta kopi Arabika Papua asli pengrajin lokal.",
+      "Pengemasan aman ramah lingkungan & pengiriman ke hotel Sorong/Waisai atau ekspedisi."
+    ],
+    8: [
+      "Koordinasi jam sandar kapal atau jadwal kedatangan di Pelabuhan Sorong / Waisai.",
+      "Pemuatan bagasi ke speedboat bermesin ganda & briefing jaket pelampung bersama kapten.",
+      "Pengantaran langsung hingga dermaga homestay atau resort tujuan di Kepulauan Raja Ampat."
+    ]
+  };
+  const defaultGalleries = {
+    1: [
+      "/src/assets/images/dampier_homestay_1796791820739.jpg",
+      "/src/assets/images/hero_raja_ampat_1796791820892.jpg",
+      "/src/assets/images/diving_coral_reef_1796791819771.jpg",
+      "/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg",
+      "/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg"
+    ],
+    2: [
+      "/src/assets/images/diving_coral_reef_1796791819771.jpg",
+      "/src/assets/images/hero_raja_ampat_1796791820892.jpg",
+      "/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg",
+      "/src/assets/images/dampier_homestay_1796791820739.jpg",
+      "/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg"
+    ],
+    3: [
+      "/src/assets/images/hero_raja_ampat_1796791820892.jpg",
+      "/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg",
+      "/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg",
+      "/src/assets/images/diving_coral_reef_1796791819771.jpg",
+      "/src/assets/images/dampier_homestay_1796791820739.jpg"
+    ]
+  };
+  parsed.services = (parsed.services || []).map((srv) => {
+    let changed = false;
+    const next = { ...srv };
+    if ((!Array.isArray(next.itinerary) || next.itinerary.length === 0) && defaultItineraries[next.id]) {
+      next.itinerary = defaultItineraries[next.id];
+      changed = true;
+    }
+    if (defaultGalleries[next.id] && (!Array.isArray(next.gallery_images) || next.gallery_images.length < 3)) {
+      next.gallery_images = defaultGalleries[next.id];
+      changed = true;
+    }
+    const normalizedGallery = normalizeServicePhotos(next.gallery_images, next.featured_image);
+    if (normalizedGallery.length > 0 && (next.gallery_images?.length !== normalizedGallery.length || next.featured_image !== normalizedGallery[0])) {
+      next.gallery_images = normalizedGallery;
+      next.featured_image = normalizedGallery[0];
+      changed = true;
+    }
+    if (changed) dbChanged = true;
+    return next;
+  });
   const seedNow = (/* @__PURE__ */ new Date()).toISOString();
   const defaultRoles = buildDefaultRoles(seedNow);
   for (const defRole of defaultRoles) {
@@ -3747,37 +4195,86 @@ async function translateDatabaseForLocale(db, locale) {
     for (const srv of db.services) {
       if (srv.deleted_at) continue;
       const existing = srv.translations?.[locale];
-      if (!existing || isMissingOrUntranslated(existing.name, srv.name) || isMissingOrUntranslated(existing.short_description, srv.short_description)) {
+      const sourceItinerary = Array.isArray(srv.itinerary) ? srv.itinerary : [];
+      const sourceFacilities = Array.isArray(srv.facilities) ? srv.facilities : [];
+      const sourceExclusions = Array.isArray(srv.exclusions) ? srv.exclusions : [];
+      const sourceRequirements = Array.isArray(srv.requirements) ? srv.requirements : [];
+      const needsItinerary = sourceItinerary.length > 0 && (!existing?.itinerary || existing.itinerary.length !== sourceItinerary.length);
+      const needsFacilities = sourceFacilities.length > 0 && (!existing?.facilities || existing.facilities.length !== sourceFacilities.length);
+      const needsExclusions = sourceExclusions.length > 0 && (!existing?.exclusions || existing.exclusions.length !== sourceExclusions.length);
+      const needsRequirements = sourceRequirements.length > 0 && (!existing?.requirements || existing.requirements.length !== sourceRequirements.length);
+      const needsDuration = Boolean(srv.duration_label?.trim()) && isMissingOrUntranslated(existing?.duration_label, srv.duration_label || "");
+      const needsMeetingPoint = Boolean(srv.meeting_point?.trim()) && isMissingOrUntranslated(existing?.meeting_point, srv.meeting_point || "");
+      const pickField = (prevVal, nextVal, sourceVal) => {
+        if (prevVal && prevVal.trim() && prevVal.trim() !== (sourceVal || "").trim()) {
+          return prevVal;
+        }
+        const trimmedSrc = (sourceVal || "").trim();
+        const trimmedNext = (nextVal || "").trim();
+        if (!trimmedSrc || !trimmedNext) return trimmedNext;
+        if (!hasUsableGeminiKey() && trimmedNext === trimmedSrc && trimmedSrc.includes(" ")) {
+          return prevVal || "";
+        }
+        return nextVal;
+      };
+      const pickList = (prevList, nextList, sourceList) => {
+        if (prevList && prevList.length === sourceList.length && sourceList.length > 0) {
+          const allDistinct = prevList.some((v, idx) => v.trim() !== (sourceList[idx] || "").trim());
+          if (allDistinct) return prevList;
+        }
+        if (sourceList.length === 0) return [];
+        if (!hasUsableGeminiKey()) {
+          const translatedAny = nextList.some((v, idx) => v.trim() !== (sourceList[idx] || "").trim());
+          if (!translatedAny) return prevList && prevList.length === sourceList.length ? prevList : [];
+        }
+        return nextList;
+      };
+      if (!existing || isMissingOrUntranslated(existing.name, srv.name) || isMissingOrUntranslated(existing.short_description, srv.short_description) || needsItinerary || needsFacilities || needsExclusions || needsRequirements || needsDuration || needsMeetingPoint) {
         const cat = db.service_categories.find((c) => c.id === srv.category_id);
-        const catName = cat?.translations?.[locale]?.name || await translateText(srv.category_name || "", locale);
+        const catName = existing?.category_name || cat?.translations?.[locale]?.name || await translateText(srv.category_name || "", locale);
         const baseFields = await translateStrings(
           [
-            srv.name,
-            srv.location,
-            srv.short_description,
-            srv.full_description,
-            srv.price_label,
-            srv.additional_info,
-            srv.cancellation_policy
+            isMissingOrUntranslated(existing?.name, srv.name) ? srv.name : "",
+            isMissingOrUntranslated(existing?.location, srv.location) ? srv.location : "",
+            isMissingOrUntranslated(existing?.short_description, srv.short_description) ? srv.short_description : "",
+            isMissingOrUntranslated(existing?.full_description, srv.full_description) ? srv.full_description : "",
+            isMissingOrUntranslated(existing?.price_label, srv.price_label) ? srv.price_label : "",
+            isMissingOrUntranslated(existing?.additional_info, srv.additional_info || "") ? srv.additional_info || "" : "",
+            isMissingOrUntranslated(existing?.cancellation_policy, srv.cancellation_policy || "") ? srv.cancellation_policy || "" : "",
+            needsDuration ? srv.duration_label || "" : "",
+            needsMeetingPoint ? srv.meeting_point || "" : ""
           ],
           locale
         );
-        const facilities = srv.facilities.length > 0 ? await translateStrings(srv.facilities, locale) : [];
-        srv.translations = {
-          ...srv.translations || {},
-          [locale]: {
-            name: baseFields[0],
-            category_name: catName,
-            location: baseFields[1],
-            short_description: baseFields[2],
-            full_description: baseFields[3],
-            price_label: baseFields[4],
-            facilities,
-            additional_info: baseFields[5],
-            cancellation_policy: baseFields[6]
-          }
+        const facilities = needsFacilities ? await translateStrings(sourceFacilities, locale) : existing?.facilities || [];
+        const itinerary = needsItinerary ? await translateStrings(sourceItinerary, locale) : existing?.itinerary || [];
+        const exclusions = needsExclusions ? await translateStrings(sourceExclusions, locale) : existing?.exclusions || [];
+        const requirements = needsRequirements ? await translateStrings(sourceRequirements, locale) : existing?.requirements || [];
+        const nextEntry = {
+          name: pickField(existing?.name, baseFields[0], srv.name) || srv.name,
+          category_name: catName,
+          location: pickField(existing?.location, baseFields[1], srv.location) || srv.location,
+          short_description: pickField(existing?.short_description, baseFields[2], srv.short_description),
+          full_description: pickField(existing?.full_description, baseFields[3], srv.full_description),
+          price_label: pickField(existing?.price_label, baseFields[4], srv.price_label),
+          duration_label: pickField(existing?.duration_label, baseFields[7], srv.duration_label),
+          meeting_point: pickField(existing?.meeting_point, baseFields[8], srv.meeting_point),
+          itinerary: pickList(existing?.itinerary, itinerary, sourceItinerary),
+          exclusions: pickList(existing?.exclusions, exclusions, sourceExclusions),
+          requirements: pickList(existing?.requirements, requirements, sourceRequirements),
+          facilities: pickList(existing?.facilities, facilities, sourceFacilities),
+          additional_info: pickField(existing?.additional_info, baseFields[5], srv.additional_info),
+          cancellation_policy: pickField(existing?.cancellation_policy, baseFields[6], srv.cancellation_policy)
         };
-        changed = true;
+        const prevSerialized = JSON.stringify(existing || {});
+        const nextSerialized = JSON.stringify(nextEntry);
+        if (prevSerialized !== nextSerialized) {
+          srv.translations = {
+            ...srv.translations || {},
+            [locale]: nextEntry
+          };
+          changed = true;
+        }
       }
     }
     for (const eb of db.ebooks) {
@@ -5223,7 +5720,7 @@ function registerPortalRoutes(app) {
   app.get("/api/portal/notifications", requireAuth, (req, res) => {
     const db = getDb();
     const user = req.authUser;
-    const list = db.notifications.filter((n) => n.recipient_user_id === user.id || n.recipient_role === user.role_slug || n.recipient_role === "all").slice(0, 40);
+    const list = db.notifications.filter((n) => isNotificationForUser(n, user)).slice(0, 40);
     res.json({
       notifications: list,
       unread_count: list.filter((n) => !n.is_read).length
@@ -5232,18 +5729,21 @@ function registerPortalRoutes(app) {
   app.patch("/api/portal/notifications/:id/read", requireAuth, (req, res) => {
     const id = Number(req.params.id);
     const db = getDb();
+    const user = req.authUser;
     const item = db.notifications.find((n) => n.id === id);
-    if (item) {
-      item.is_read = true;
-      saveDb(db);
+    if (!item || !isNotificationForUser(item, user)) {
+      res.status(404).json({ error: "Notifikasi tidak ditemukan." });
+      return;
     }
+    item.is_read = true;
+    saveDb(db);
     res.json({ ok: true });
   });
   app.post("/api/portal/notifications/read-all", requireAuth, (req, res) => {
     const db = getDb();
     const user = req.authUser;
     for (const n of db.notifications) {
-      if (n.recipient_user_id === user.id || n.recipient_role === user.role_slug || n.recipient_role === "all") {
+      if (isNotificationForUser(n, user)) {
         n.is_read = true;
       }
     }
@@ -5466,6 +5966,14 @@ function registerPortalRoutes(app) {
       category: "booking",
       link_tab: "bookings"
     });
+    pushNotification(db, {
+      recipient_user_id: user.id,
+      recipient_role: "guest",
+      title: `Booking ${newBooking.booking_code} Terdaftar`,
+      message: `Pesanan ${service.name} berhasil masuk dan menunggu konfirmasi tim kami.`,
+      category: "booking",
+      link_tab: "bookings"
+    });
     logWithSnapshot(db, req, {
       action: "GUEST_BOOKING_CREATED",
       entity_type: "booking",
@@ -5524,6 +6032,14 @@ function registerPortalRoutes(app) {
       message: `${booking.full_name} mengunggah bukti ${paymentKind.toUpperCase()} Rp${payment.amount.toLocaleString("id-ID")} (${booking.booking_code}).`,
       category: "payment",
       link_tab: "payments"
+    });
+    pushNotification(db, {
+      recipient_user_id: user.id,
+      recipient_role: "guest",
+      title: `Bukti Pembayaran ${payment.payment_code} Diterima`,
+      message: `Bukti ${paymentKind.toUpperCase()} Rp${payment.amount.toLocaleString("id-ID")} untuk booking ${booking.booking_code} sedang diverifikasi admin.`,
+      category: "payment",
+      link_tab: "bookings"
     });
     logWithSnapshot(db, req, {
       action: "GUEST_PAYMENT_SUBMITTED",
@@ -7721,6 +8237,17 @@ async function startServer() {
     const prev = booking.status;
     booking.status = status;
     booking.updated_at = (/* @__PURE__ */ new Date()).toISOString();
+    const targetGuestUserId = booking.guest_user_id ?? db.users.find((u) => u.role_slug === "guest" && u.email.toLowerCase() === booking.email.toLowerCase())?.id ?? null;
+    if (prev !== status && targetGuestUserId) {
+      pushNotification(db, {
+        recipient_user_id: targetGuestUserId,
+        recipient_role: "guest",
+        title: `Pembaruan Booking ${booking.booking_code}`,
+        message: `Status pesanan ${booking.service_name} Anda diperbarui menjadi: ${status}.`,
+        category: "booking",
+        link_tab: "bookings"
+      });
+    }
     appendLog(db, {
       user_id: req.authUser.id,
       user_name: req.authUser.name,
@@ -7844,6 +8371,12 @@ async function startServer() {
     const now = (/* @__PURE__ */ new Date()).toISOString();
     const baseSlug = slugify(String(name));
     const uniqueSlug = db.services.some((s) => s.slug === baseSlug) ? `${baseSlug}-${Date.now()}` : baseSlug;
+    const defaultImg = "/src/assets/images/dampier_homestay_1796791820739.jpg";
+    const galleryImages = normalizeServicePhotos(
+      Array.isArray(req.body.gallery_images) ? req.body.gallery_images : [],
+      String(req.body.featured_image || "").trim() || defaultImg
+    );
+    const featuredImage = galleryImages[0] || defaultImg;
     const item = {
       id: nextId(db.services),
       category_id: category.id,
@@ -7856,12 +8389,17 @@ async function startServer() {
       price_idr: price_idr !== null && price_idr !== void 0 && price_idr !== "" ? Number(price_idr) : null,
       price_label: String(price_label || "Hubungi kami untuk tarif").trim(),
       location: String(location).trim(),
-      facilities: Array.isArray(req.body.facilities) ? req.body.facilities : [],
+      duration_label: String(req.body.duration_label || "").trim(),
+      meeting_point: String(req.body.meeting_point || "").trim(),
+      itinerary: normalizeItinerary(req.body.itinerary),
+      exclusions: normalizeItinerary(req.body.exclusions),
+      requirements: normalizeItinerary(req.body.requirements),
+      facilities: normalizeItinerary(req.body.facilities),
       additional_info: String(req.body.additional_info || "").trim(),
       cancellation_policy: String(req.body.cancellation_policy || "").trim(),
       contact_whatsapp: String(req.body.contact_whatsapp || db.website_settings.whatsapp_link).trim(),
-      featured_image: String(req.body.featured_image || "/src/assets/images/dampier_homestay_1796791820739.jpg"),
-      gallery_images: Array.isArray(req.body.gallery_images) ? req.body.gallery_images : [String(req.body.featured_image || "/src/assets/images/dampier_homestay_1796791820739.jpg")],
+      featured_image: featuredImage,
+      gallery_images: galleryImages.length > 0 ? galleryImages : [featuredImage],
       is_published: req.body.is_published !== false,
       is_featured: Boolean(req.body.is_featured),
       sort_order: Number(req.body.sort_order || db.services.length + 1),
@@ -7894,15 +8432,66 @@ async function startServer() {
     const existing = db.services[idx];
     const catId = Number(req.body.category_id ?? existing.category_id);
     const category = db.service_categories.find((c) => c.id === catId);
-    const updated = clearEntityTranslations({
+    const incomingGallery = Array.isArray(req.body.gallery_images) ? req.body.gallery_images : existing.gallery_images;
+    const incomingFeatured = req.body.featured_image !== void 0 ? String(req.body.featured_image || "").trim() : existing.featured_image;
+    const galleryImages = normalizeServicePhotos(incomingGallery, incomingFeatured);
+    const featuredImage = galleryImages[0] || incomingFeatured || existing.featured_image;
+    const itinerary = req.body.itinerary !== void 0 ? normalizeItinerary(req.body.itinerary) : existing.itinerary || [];
+    const facilities = req.body.facilities !== void 0 ? normalizeItinerary(req.body.facilities) : existing.facilities || [];
+    const exclusions = req.body.exclusions !== void 0 ? normalizeItinerary(req.body.exclusions) : existing.exclusions || [];
+    const requirements = req.body.requirements !== void 0 ? normalizeItinerary(req.body.requirements) : existing.requirements || [];
+    const nextDuration = req.body.duration_label !== void 0 ? String(req.body.duration_label || "").trim() : existing.duration_label || "";
+    const nextMeetingPoint = req.body.meeting_point !== void 0 ? String(req.body.meeting_point || "").trim() : existing.meeting_point || "";
+    const nextAdditionalInfo = req.body.additional_info !== void 0 ? String(req.body.additional_info || "").trim() : existing.additional_info || "";
+    const nextCancellationPolicy = req.body.cancellation_policy !== void 0 ? String(req.body.cancellation_policy || "").trim() : existing.cancellation_policy || "";
+    const nextWhatsapp = req.body.contact_whatsapp !== void 0 ? String(req.body.contact_whatsapp || "").trim() : existing.contact_whatsapp || "";
+    const updatedBase = {
       ...existing,
       ...req.body,
       id: existing.id,
       category_id: catId,
       category_name: category?.name ?? existing.category_name,
       category_slug: category?.slug ?? existing.category_slug,
+      duration_label: nextDuration,
+      meeting_point: nextMeetingPoint,
+      additional_info: nextAdditionalInfo,
+      cancellation_policy: nextCancellationPolicy,
+      contact_whatsapp: nextWhatsapp,
+      featured_image: featuredImage,
+      gallery_images: galleryImages.length > 0 ? galleryImages : [featuredImage],
+      itinerary,
+      facilities,
+      exclusions,
+      requirements,
       updated_at: (/* @__PURE__ */ new Date()).toISOString()
-    });
+    };
+    const strChanged = (a, b) => (a || "").trim() !== (b || "").trim();
+    const arrChanged = (a, b) => JSON.stringify(a || []) !== JSON.stringify(b || []);
+    const preservedTranslations = existing.translations ? { ...existing.translations } : void 0;
+    if (preservedTranslations) {
+      for (const locKey of Object.keys(preservedTranslations)) {
+        const entry = { ...preservedTranslations[locKey] || {} };
+        if (strChanged(existing.name, updatedBase.name)) delete entry.name;
+        if (strChanged(existing.category_name, updatedBase.category_name)) delete entry.category_name;
+        if (strChanged(existing.location, updatedBase.location)) delete entry.location;
+        if (strChanged(existing.short_description, updatedBase.short_description)) delete entry.short_description;
+        if (strChanged(existing.full_description, updatedBase.full_description)) delete entry.full_description;
+        if (strChanged(existing.price_label, updatedBase.price_label)) delete entry.price_label;
+        if (strChanged(existing.duration_label, updatedBase.duration_label)) delete entry.duration_label;
+        if (strChanged(existing.meeting_point, updatedBase.meeting_point)) delete entry.meeting_point;
+        if (strChanged(existing.additional_info, updatedBase.additional_info)) delete entry.additional_info;
+        if (strChanged(existing.cancellation_policy, updatedBase.cancellation_policy)) delete entry.cancellation_policy;
+        if (arrChanged(existing.itinerary, updatedBase.itinerary)) delete entry.itinerary;
+        if (arrChanged(existing.facilities, updatedBase.facilities)) delete entry.facilities;
+        if (arrChanged(existing.exclusions, updatedBase.exclusions)) delete entry.exclusions;
+        if (arrChanged(existing.requirements, updatedBase.requirements)) delete entry.requirements;
+        preservedTranslations[locKey] = entry;
+      }
+    }
+    const updated = {
+      ...updatedBase,
+      translations: preservedTranslations
+    };
     db.services[idx] = updated;
     appendLog(db, {
       user_id: req.authUser.id,

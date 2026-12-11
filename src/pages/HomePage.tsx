@@ -8,6 +8,7 @@ import {
   Youtube,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { convertIdrTextForLocale } from '../utils/currency';
 import { getLocalizedGuide, getLocalizedSettings } from '../utils/localize';
 import { SafeImage } from '../components/SafeImage';
 import { EbookSlider } from '../components/EbookSlider';
@@ -284,7 +285,16 @@ export function HomePage() {
               <div className="rounded-2xl bg-white/95 backdrop-blur-md border border-white/25 divide-y divide-slate-200/80">
                 {guides.map((step) => {
                   const isOpen = openGuideId === step.id;
-                  const locGuide = getLocalizedGuide(step, locale);
+                  const rawGuide = getLocalizedGuide(step, locale);
+                  const locGuide = {
+                    ...rawGuide,
+                    summary: convertIdrTextForLocale(rawGuide.summary, locale),
+                    content: convertIdrTextForLocale(rawGuide.content, locale),
+                    details: rawGuide.details?.map((d) => ({
+                      ...d,
+                      value: convertIdrTextForLocale(d.value, locale),
+                    })),
+                  };
                   const hasSipari =
                     locGuide.summary.toLowerCase().includes('sipari-rajaampat.id') ||
                     locGuide.content.toLowerCase().includes('sipari-rajaampat.id');

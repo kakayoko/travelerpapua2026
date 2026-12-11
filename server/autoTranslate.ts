@@ -214,37 +214,114 @@ export async function translateDatabaseForLocale(db: DatabaseSchema, locale: Tar
     for (const srv of db.services) {
       if (srv.deleted_at) continue;
       const existing = srv.translations?.[locale];
-      if (!existing || isMissingOrUntranslated(existing.name, srv.name) || isMissingOrUntranslated(existing.short_description, srv.short_description)) {
+      const sourceItinerary = Array.isArray(srv.itinerary) ? srv.itinerary : [];
+      const sourceFacilities = Array.isArray(srv.facilities) ? srv.facilities : [];
+      const sourceExclusions = Array.isArray(srv.exclusions) ? srv.exclusions : [];
+      const sourceRequirements = Array.isArray(srv.requirements) ? srv.requirements : [];
+      const needsItinerary =
+        sourceItinerary.length > 0 &&
+        (!existing?.itinerary || existing.itinerary.length !== sourceItinerary.length);
+      const needsFacilities =
+        sourceFacilities.length > 0 &&
+        (!existing?.facilities || existing.facilities.length !== sourceFacilities.length);
+      const needsExclusions =
+        sourceExclusions.length > 0 &&
+        (!existing?.exclusions || existing.exclusions.length !== sourceExclusions.length);
+      const needsRequirements =
+        sourceRequirements.length > 0 &&
+        (!existing?.requirements || existing.requirements.length !== sourceRequirements.length);
+      const needsDuration =
+        Boolean(srv.duration_label?.trim()) && isMissingOrUntranslated(existing?.duration_label, srv.duration_label || '');
+      const needsMeetingPoint =
+        Boolean(srv.meeting_point?.trim()) && isMissingOrUntranslated(existing?.meeting_point, srv.meeting_point || '');
+
+      const pickField = (prevVal: string | undefined, nextVal: string, sourceVal: string | undefined) => {
+        if (prevVal && prevVal.trim() && prevVal.trim() !== (sourceVal || '').trim()) {
+          return prevVal;
+        }
+        const trimmedSrc = (sourceVal || '').trim();
+        const trimmedNext = (nextVal || '').trim();
+        if (!trimmedSrc || !trimmedNext) return trimmedNext;
+        // If offline fallback returned exact multi-word Indonesian text, don't pollute translation slot
+        if (!hasUsableGeminiKey() && trimmedNext === trimmedSrc && trimmedSrc.includes(' ')) {
+          return prevVal || '';
+        }
+        return nextVal;
+      };
+
+      const pickList = (prevList: string[] | undefined, nextList: string[], sourceList: string[]) => {
+        if (prevList && prevList.length === sourceList.length && sourceList.length > 0) {
+          const allDistinct = prevList.some((v, idx) => v.trim() !== (sourceList[idx] || '').trim());
+          if (allDistinct) return prevList;
+        }
+        if (sourceList.length === 0) return [];
+        if (!hasUsableGeminiKey()) {
+          const translatedAny = nextList.some((v, idx) => v.trim() !== (sourceList[idx] || '').trim());
+          if (!translatedAny) return prevList && prevList.length === sourceList.length ? prevList : [];
+        }
+        return nextList;
+      };
+
+      if (
+        !existing ||
+        isMissingOrUntranslated(existing.name, srv.name) ||
+        isMissingOrUntranslated(existing.short_description, srv.short_description) ||
+        needsItinerary ||
+        needsFacilities ||
+        needsExclusions ||
+        needsRequirements ||
+        needsDuration ||
+        needsMeetingPoint
+      ) {
         const cat = db.service_categories.find((c) => c.id === srv.category_id);
-        const catName = cat?.translations?.[locale]?.name || (await translateText(srv.category_name || '', locale));
+        const catName =
+          existing?.category_name ||
+          cat?.translations?.[locale]?.name ||
+          (await translateText(srv.category_name || '', locale));
         const baseFields = await translateStrings(
           [
-            srv.name,
-            srv.location,
-            srv.short_description,
-            srv.full_description,
-            srv.price_label,
-            srv.additional_info,
-            srv.cancellation_policy,
+            isMissingOrUntranslated(existing?.name, srv.name) ? srv.name : '',
+            isMissingOrUntranslated(existing?.location, srv.location) ? srv.location : '',
+            isMissingOrUntranslated(existing?.short_description, srv.short_description) ? srv.short_description : '',
+            isMissingOrUntranslated(existing?.full_description, srv.full_description) ? srv.full_description : '',
+            isMissingOrUntranslated(existing?.price_label, srv.price_label) ? srv.price_label : '',
+            isMissingOrUntranslated(existing?.additional_info, srv.additional_info || '') ? srv.additional_info || '' : '',
+            isMissingOrUntranslated(existing?.cancellation_policy, srv.cancellation_policy || '') ? srv.cancellation_policy || '' : '',
+            needsDuration ? srv.duration_label || '' : '',
+            needsMeetingPoint ? srv.meeting_point || '' : '',
           ],
           locale
         );
-        const facilities = srv.facilities.length > 0 ? await translateStrings(srv.facilities, locale) : [];
-        srv.translations = {
-          ...(srv.translations || {}),
-          [locale]: {
-            name: baseFields[0],
-            category_name: catName,
-            location: baseFields[1],
-            short_description: baseFields[2],
-            full_description: baseFields[3],
-            price_label: baseFields[4],
-            facilities,
-            additional_info: baseFields[5],
-            cancellation_policy: baseFields[6],
-          },
+        const facilities = needsFacilities ? await translateStrings(sourceFacilities, locale) : existing?.facilities || [];
+        const itinerary = needsItinerary ? await translateStrings(sourceItinerary, locale) : existing?.itinerary || [];
+        const exclusions = needsExclusions ? await translateStrings(sourceExclusions, locale) : existing?.exclusions || [];
+        const requirements = needsRequirements ? await translateStrings(sourceRequirements, locale) : existing?.requirements || [];
+
+        const nextEntry = {
+          name: pickField(existing?.name, baseFields[0], srv.name) || srv.name,
+          category_name: catName,
+          location: pickField(existing?.location, baseFields[1], srv.location) || srv.location,
+          short_description: pickField(existing?.short_description, baseFields[2], srv.short_description),
+          full_description: pickField(existing?.full_description, baseFields[3], srv.full_description),
+          price_label: pickField(existing?.price_label, baseFields[4], srv.price_label),
+          duration_label: pickField(existing?.duration_label, baseFields[7], srv.duration_label),
+          meeting_point: pickField(existing?.meeting_point, baseFields[8], srv.meeting_point),
+          itinerary: pickList(existing?.itinerary, itinerary, sourceItinerary),
+          exclusions: pickList(existing?.exclusions, exclusions, sourceExclusions),
+          requirements: pickList(existing?.requirements, requirements, sourceRequirements),
+          facilities: pickList(existing?.facilities, facilities, sourceFacilities),
+          additional_info: pickField(existing?.additional_info, baseFields[5], srv.additional_info),
+          cancellation_policy: pickField(existing?.cancellation_policy, baseFields[6], srv.cancellation_policy),
         };
-        changed = true;
+        const prevSerialized = JSON.stringify(existing || {});
+        const nextSerialized = JSON.stringify(nextEntry);
+        if (prevSerialized !== nextSerialized) {
+          srv.translations = {
+            ...(srv.translations || {}),
+            [locale]: nextEntry,
+          };
+          changed = true;
+        }
       }
     }
 

@@ -11,6 +11,7 @@ interface FileUploadButtonProps {
   previewAlt?: string;
   onUploaded: (url: string) => void;
   onRemove?: () => void;
+  disabled?: boolean;
 }
 
 export function FileUploadButton({
@@ -22,6 +23,7 @@ export function FileUploadButton({
   previewAlt = 'Preview dokumen upload',
   onUploaded,
   onRemove,
+  disabled = false,
 }: FileUploadButtonProps) {
   const { t } = useApp();
   const [uploading, setUploading] = useState(false);
@@ -35,6 +37,7 @@ export function FileUploadButton({
   }, [uploadedUrl]);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    if (disabled) return;
     const file = e.target.files?.[0];
     if (!file) return;
     setUploading(true);
@@ -76,10 +79,16 @@ export function FileUploadButton({
   return (
     <div className="space-y-2">
       <div className="flex flex-wrap items-center gap-2">
-        <label className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-semibold text-[#123B67] bg-slate-100 hover:bg-slate-200 rounded-xl cursor-pointer whitespace-nowrap shrink-0 transition-colors">
+        <label
+          className={`inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[40px] text-xs font-semibold rounded-xl whitespace-nowrap shrink-0 transition-colors ${
+            disabled
+              ? 'text-slate-400 bg-slate-100 cursor-not-allowed opacity-60'
+              : 'text-[#123B67] bg-slate-100 hover:bg-slate-200 cursor-pointer'
+          }`}
+        >
           <Upload className="w-3.5 h-3.5" aria-hidden="true" />
           <span>{uploading ? t('portal.upload_uploading') : label}</span>
-          <input type="file" accept={accept} onChange={handleChange} className="sr-only" />
+          <input type="file" accept={accept} disabled={disabled} onChange={handleChange} className="sr-only" />
         </label>
 
         {uploadedUrl && onRemove && (

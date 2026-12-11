@@ -51,9 +51,14 @@ export function getLocalizedService(
     short_description: t?.short_description || service.short_description,
     full_description: t?.full_description || service.full_description,
     price_label: t?.price_label || service.price_label,
-    facilities: t?.facilities && t.facilities.length > 0 ? t.facilities : service.facilities,
-    additional_info: t?.additional_info || service.additional_info,
-    cancellation_policy: t?.cancellation_policy || service.cancellation_policy,
+    duration_label: t?.duration_label || service.duration_label || '',
+    meeting_point: t?.meeting_point || service.meeting_point || '',
+    itinerary: t?.itinerary && t.itinerary.length > 0 ? t.itinerary : service.itinerary || [],
+    exclusions: t?.exclusions && t.exclusions.length > 0 ? t.exclusions : service.exclusions || [],
+    requirements: t?.requirements && t.requirements.length > 0 ? t.requirements : service.requirements || [],
+    facilities: t?.facilities && t.facilities.length > 0 ? t.facilities : service.facilities || [],
+    additional_info: t?.additional_info || service.additional_info || '',
+    cancellation_policy: t?.cancellation_policy || service.cancellation_policy || '',
   };
 }
 

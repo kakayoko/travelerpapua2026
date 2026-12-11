@@ -42,6 +42,7 @@ import {
   SUPER_ADMIN_PERMISSIONS,
 } from './dbMigrations';
 import { computeBookingPaymentLedger } from '../src/utils/travelSystem';
+import { normalizeServicePhotos } from '../src/utils/currency';
 
 export interface StoredUser extends User {
   password_hash: string;
@@ -298,7 +299,24 @@ function createSeedData(): DatabaseSchema {
       price_idr: 650000,
       price_label: 'Rp650.000 / orang / malam (termasuk makan 3x)',
       location: 'Pulau Gam, Selat Dampier',
+      duration_label: 'Minimal 2 Malam (Check-in 14:00 WIT)',
+      meeting_point: 'Pelabuhan Waisai (penjemputan perahu 35 menit)',
+      itinerary: [
+        'Hari 1: Penjemputan di Pelabuhan Waisai menuju Kampung Yenbeser & check-in bungalow atas air.',
+        'Hari 1 Sore: Snorkeling santai di house reef depan homestay dan menikmati matahari terbenam.',
+        'Hari 2 Pagi: Sarapan lokal, eksplorasi terumbu karang Selat Dampier & pengamatan burung cenderawasih.',
+        'Hari 2 Siang: Makan siang hangat di dermaga kayu, istirahat & foto di laguna jernih Yenbeser.',
+        'Hari 3 Pagi: Sarapan, persiapan check-out dan pengantaran perahu kembali ke Pelabuhan Waisai.',
+      ],
       facilities: ['Makan 3x sehari (menu lokal segar)', 'Kopi, teh & air minum isi ulang', 'Dermaga snorkeling langsung', 'Kamar mandi bersih & kelambu', 'Listrik genset 18.00–06.00 WIT'],
+      exclusions: [
+        'Kartu konservasi BLUD Raja Ampat Rp1.000.000',
+        'Tiket kapal cepat Sorong–Waisai Rp175.000',
+      ],
+      requirements: [
+        'Paspor atau KTP aktif saat check-in',
+        'Tabir surya ramah karang',
+      ],
       additional_info: 'Jarak tempuh perahu sekitar 35 menit dari Pelabuhan Waisai. Tim kami membantu mengatur perahu penjemputan langsung dari dermaga.',
       cancellation_policy: 'Pembatalan H-14 mendapat pengembalian penuh kecuali biaya transfer bank. Perubahan jadwal fleksibel menyesuaikan ketersediaan kamar.',
       contact_whatsapp: 'https://wa.me/628214959955',
@@ -306,6 +324,9 @@ function createSeedData(): DatabaseSchema {
       gallery_images: [
         '/src/assets/images/dampier_homestay_1796791820739.jpg',
         '/src/assets/images/hero_raja_ampat_1796791820892.jpg',
+        '/src/assets/images/diving_coral_reef_1796791819771.jpg',
+        '/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg',
+        '/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg',
       ],
       is_published: true,
       is_featured: true,
@@ -335,6 +356,12 @@ function createSeedData(): DatabaseSchema {
       price_idr: 1950000,
       price_label: 'Rp1.950.000 / penyelam (2 dives + perahu)',
       location: 'Pulau Kri & Mansuar, Raja Ampat',
+      itinerary: [
+        '07:30 WIT: Persiapan perlengkapan & briefing keselamatan bersama dive guide bersertifikat.',
+        '08:15 WIT: Penyelaman pertama di titik terumbu karang Cape Kri / Sardine Reef.',
+        '10:30 WIT: Istirahat di pantai pasir putih, camilan & air minum hangat.',
+        '11:30 WIT: Penyelaman kedua di Manta Sandy & makan siang di pulau sebelum kembali.',
+      ],
       facilities: ['2x guided boat dive', 'Tabung & pemberat', 'Makan siang & air minum', 'Dive guide lokal berpengalaman', 'Peralatan keselamatan lengkap'],
       additional_info: 'Sertifikat selam minimal Open Water diperlukan. Penyewaan alat selam lengkap tersedia dengan biaya terpisah yang tertera transparan.',
       cancellation_policy: 'Jika cuaca atau gelombang dinyatakan tidak aman oleh kapten dan Syahbandar, jadwal digeser atau biaya dikembalikan.',
@@ -343,6 +370,9 @@ function createSeedData(): DatabaseSchema {
       gallery_images: [
         '/src/assets/images/diving_coral_reef_1796791819771.jpg',
         '/src/assets/images/hero_raja_ampat_1796791820892.jpg',
+        '/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg',
+        '/src/assets/images/dampier_homestay_1796791820739.jpg',
+        '/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg',
       ],
       is_published: true,
       is_featured: true,
@@ -371,6 +401,12 @@ function createSeedData(): DatabaseSchema {
       price_idr: 5800000,
       price_label: 'Rp5.800.000 / perahu (maks. 8 orang)',
       location: 'Piaynemo & Sauwandarek, Raja Ampat',
+      itinerary: [
+        '07:30 WIT: Berangkat dari Waisai atau dermaga homestay dengan speedboat bermesin ganda.',
+        '09:30 WIT: Trekking ringan ke puncak karst Piaynemo & Telaga Bintang.',
+        '12:00 WIT: Istirahat makan siang & snorkeling di dermaga Kampung Wisata Sauwandarek.',
+        '14:30 WIT: Singgah foto di hamparan Pasir Timbul saat air surut dan kembali sore.',
+      ],
       facilities: ['Speedboat mesin ganda + BBM', 'Kapten & kru lokal berpengalaman', 'Jaket pelampung sesuai jumlah tamu', 'Kotak pendingin & air mineral', 'Koordinasi jam surut Pasir Timbul'],
       additional_info: 'Tarif perahu dihitung per unit perahu (bukan per kepala bila memesan private), sehingga lebih hemat untuk rombongan 4–8 orang.',
       cancellation_policy: 'Perubahan tanggal gratis hingga H-7. Pembatalan karena cuaca buruk mendapat penjadwalan ulang prioritas.',
@@ -379,6 +415,9 @@ function createSeedData(): DatabaseSchema {
       gallery_images: [
         '/src/assets/images/hero_raja_ampat_1796791820892.jpg',
         '/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg',
+        '/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg',
+        '/src/assets/images/diving_coral_reef_1796791819771.jpg',
+        '/src/assets/images/dampier_homestay_1796791820739.jpg',
       ],
       is_published: true,
       is_featured: true,
@@ -1160,6 +1199,101 @@ export function getDb(): DatabaseSchema {
     });
     dbChanged = true;
   }
+
+  // Ensure default itineraries & capped 5-photo galleries exist on seed services
+  const defaultItineraries: Record<number, string[]> = {
+    1: [
+      'Hari 1: Penjemputan di Pelabuhan Waisai menuju Kampung Yenbeser & check-in bungalow atas air.',
+      'Hari 1 Sore: Snorkeling santai di house reef depan homestay dan menikmati matahari terbenam.',
+      'Hari 2 Pagi: Sarapan lokal, eksplorasi terumbu karang Selat Dampier & pengamatan burung cenderawasih.',
+      'Hari 2 Siang: Makan siang hangat di dermaga kayu, istirahat & foto di laguna jernih Yenbeser.',
+      'Hari 3 Pagi: Sarapan, persiapan check-out dan pengantaran perahu kembali ke Pelabuhan Waisai.',
+    ],
+    2: [
+      '07:30 WIT: Persiapan perlengkapan & briefing keselamatan bersama dive guide bersertifikat.',
+      '08:15 WIT: Penyelaman pertama di titik terumbu karang Cape Kri / Sardine Reef.',
+      '10:30 WIT: Istirahat di pantai pasir putih, camilan & air minum hangat.',
+      '11:30 WIT: Penyelaman kedua di Manta Sandy & makan siang di pulau sebelum kembali.',
+    ],
+    3: [
+      '07:30 WIT: Berangkat dari Waisai atau dermaga homestay dengan speedboat bermesin ganda.',
+      '09:30 WIT: Trekking ringan ke puncak karst Piaynemo & Telaga Bintang.',
+      '12:00 WIT: Istirahat makan siang & snorkeling di dermaga Kampung Wisata Sauwandarek.',
+      '14:30 WIT: Singgah foto di hamparan Pasir Timbul saat air surut dan kembali sore.',
+    ],
+    4: [
+      '08:00 WIT: Tim pelabuhan bertemu tamu di Pelabuhan Rakyat Sorong untuk penyerahan boarding pass.',
+      '09:00 / 14:00 WIT: Pelayaran kapal cepat Sorong – Waisai (± 2 jam perjalanan nyaman).',
+      'Tiba di Pelabuhan Waisai: Koordinasi penjemputan perahu homestay atau kendaraan darat.',
+    ],
+    5: [
+      'Penjemputan tepat waktu di Pelabuhan Waisai atau Bandara Marinda sesuai jadwal kedatangan.',
+      'Singgah ATM / Telkomsel / minimarket logistik di Kota Waisai bila diperlukan.',
+      'Pengantaran langsung ke Kali Biru Warsambin, penginapan, atau titik wisata Waigeo.',
+    ],
+    6: [
+      'Driver menunggu di pintu kedatangan Bandara DEO Sorong dengan papan nama tamu.',
+      'Bantuan bagasi menuju Pelabuhan Rakyat Sorong & arahan ke loket resmi kartu BLUD.',
+      'Opsi singgah sarapan/tur singkat Kota Sorong sebelum jadwal keberangkatan kapal.',
+    ],
+    7: [
+      'Pemesanan & pemilihan paket Noken serta kopi Arabika Papua asli pengrajin lokal.',
+      'Pengemasan aman ramah lingkungan & pengiriman ke hotel Sorong/Waisai atau ekspedisi.',
+    ],
+    8: [
+      'Koordinasi jam sandar kapal atau jadwal kedatangan di Pelabuhan Sorong / Waisai.',
+      'Pemuatan bagasi ke speedboat bermesin ganda & briefing jaket pelampung bersama kapten.',
+      'Pengantaran langsung hingga dermaga homestay atau resort tujuan di Kepulauan Raja Ampat.',
+    ],
+  };
+
+  const defaultGalleries: Record<number, string[]> = {
+    1: [
+      '/src/assets/images/dampier_homestay_1796791820739.jpg',
+      '/src/assets/images/hero_raja_ampat_1796791820892.jpg',
+      '/src/assets/images/diving_coral_reef_1796791819771.jpg',
+      '/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg',
+      '/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg',
+    ],
+    2: [
+      '/src/assets/images/diving_coral_reef_1796791819771.jpg',
+      '/src/assets/images/hero_raja_ampat_1796791820892.jpg',
+      '/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg',
+      '/src/assets/images/dampier_homestay_1796791820739.jpg',
+      '/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg',
+    ],
+    3: [
+      '/src/assets/images/hero_raja_ampat_1796791820892.jpg',
+      '/src/assets/images/speedboat_sorong_waisai_1796791821367.jpg',
+      '/src/assets/images/misool_raja_ampat_lagoon_1796827875267.jpg',
+      '/src/assets/images/diving_coral_reef_1796791819771.jpg',
+      '/src/assets/images/dampier_homestay_1796791820739.jpg',
+    ],
+  };
+
+  parsed.services = (parsed.services || []).map((srv) => {
+    let changed = false;
+    const next = { ...srv };
+    if ((!Array.isArray(next.itinerary) || next.itinerary.length === 0) && defaultItineraries[next.id]) {
+      next.itinerary = defaultItineraries[next.id];
+      changed = true;
+    }
+    if (defaultGalleries[next.id] && (!Array.isArray(next.gallery_images) || next.gallery_images.length < 3)) {
+      next.gallery_images = defaultGalleries[next.id];
+      changed = true;
+    }
+    const normalizedGallery = normalizeServicePhotos(next.gallery_images, next.featured_image);
+    if (
+      normalizedGallery.length > 0 &&
+      (next.gallery_images?.length !== normalizedGallery.length || next.featured_image !== normalizedGallery[0])
+    ) {
+      next.gallery_images = normalizedGallery;
+      next.featured_image = normalizedGallery[0];
+      changed = true;
+    }
+    if (changed) dbChanged = true;
+    return next;
+  });
 
   // Ensure 4 roles & permissions are synced without clobbering custom admin role tweaks
   const seedNow = new Date().toISOString();

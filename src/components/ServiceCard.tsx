@@ -1,6 +1,7 @@
 import { ArrowUpRight, MapPin, Maximize2 } from 'lucide-react';
 import type { Service } from '../types';
 import { useApp } from '../context/AppContext';
+import { formatServicePriceLabel, normalizeServicePhotos } from '../utils/currency';
 import { getLocalizedService } from '../utils/localize';
 import { SafeImage } from './SafeImage';
 import { ShareMenu } from './ShareMenu';
@@ -17,7 +18,8 @@ export function ServiceCard({ service, compact = false, onOpenDetail }: ServiceC
   const localized = getLocalizedService(service, locale, data?.categories || []);
   const name = localized.name;
   const shortDesc = localized.short_description;
-  const priceLabel = localized.price_label;
+  const priceLabel = formatServicePriceLabel(localized.price_label, service.price_idr, locale);
+  const coverImage = normalizeServicePhotos(service.gallery_images, service.featured_image)[0] || service.featured_image;
 
   const handleDetail = () => {
     if (onOpenDetail) {
@@ -37,7 +39,7 @@ export function ServiceCard({ service, compact = false, onOpenDetail }: ServiceC
         >
           <div className="w-20 h-20 sm:w-22 sm:h-22 rounded-xl overflow-hidden bg-slate-100 shrink-0 border border-slate-200/60">
             <SafeImage
-              src={service.featured_image}
+              src={coverImage}
               alt={name}
               fallbackTitle={name}
               className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"
@@ -96,7 +98,7 @@ export function ServiceCard({ service, compact = false, onOpenDetail }: ServiceC
         className="block aspect-[4/3] overflow-hidden rounded-t-xl bg-slate-100"
       >
         <SafeImage
-          src={service.featured_image}
+          src={coverImage}
           alt={name}
           fallbackTitle={name}
           className="w-full h-full object-cover transition-transform duration-300 group-hover:scale-105"

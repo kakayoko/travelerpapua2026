@@ -135,7 +135,14 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
     if (!data || locale === 'id') return;
     const hasMissing =
       data.categories.some((c) => !c.translations?.[locale]?.name) ||
-      data.services.some((s) => !s.translations?.[locale]?.name) ||
+      data.services.some(
+        (s) =>
+          !s.translations?.[locale]?.name ||
+          (Array.isArray(s.itinerary) &&
+            s.itinerary.length > 0 &&
+            (!s.translations?.[locale]?.itinerary ||
+              s.translations[locale]!.itinerary!.length !== s.itinerary.length))
+      ) ||
       data.ebooks.some((e) => !e.translations?.[locale]?.title) ||
       data.travel_guides.some((g) => !g.translations?.[locale]?.title) ||
       data.article_categories.some((c) => !c.translations?.[locale]?.name) ||
@@ -188,10 +195,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
 
   const openBookingModal = useCallback(
     (serviceId: number | null = null) => {
-      if (authUser?.role_slug === 'guest') {
-        const params = new URLSearchParams({ tab: 'new_booking' });
-        if (serviceId) params.set('service_id', String(serviceId));
-        navigate(`/portal?${params.toString()}`);
+      if (authUser?.role_slug === 'guest' && serviceId === null) {
+        navigate('/portal?tab=new_booking');
         return;
       }
       setBookingInitialServiceId(serviceId);

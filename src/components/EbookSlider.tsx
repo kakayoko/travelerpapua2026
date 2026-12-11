@@ -7,12 +7,12 @@ import {
   X,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { formatCurrencyAmount, formatEbookPriceForLocale, convertIdrAmount } from '../utils/currency';
 import { getLocalizedEbook } from '../utils/localize';
 import { SafeImage } from './SafeImage';
 import { ShareMenu } from './ShareMenu';
 import {
   calculateEbookOrderTotal,
-  formatUsd,
   validateEbookOrderInput,
 } from '../utils/validation';
 import type { Ebook, EbookOrder } from '../types';
@@ -41,7 +41,9 @@ export function EbookSlider() {
   const subtitle = loc.subtitle;
   const description = loc.description;
 
+  const priceIdr = current.price_idr ?? 150000;
   const priceUsd = current.price_usd ?? 10;
+  const displayPrice = formatEbookPriceForLocale(priceIdr, priceUsd, locale);
 
   const handlePrev = () => setActiveIndex((i) => (i - 1 + ebooks.length) % ebooks.length);
   const handleNext = () => setActiveIndex((i) => (i + 1) % ebooks.length);
@@ -66,7 +68,15 @@ export function EbookSlider() {
   const modalDesc = modalLoc?.description || '';
   const modalPriceIdr = orderModalEbook?.price_idr ?? 150000;
   const modalPriceUsd = orderModalEbook?.price_usd ?? 10;
-  const modalCalc = calculateEbookOrderTotal('USD', modalPriceIdr, modalPriceUsd, quantity);
+  const orderCurrency = locale === 'id' ? ('IDR' as const) : ('USD' as const);
+  const modalCalc = calculateEbookOrderTotal(orderCurrency, modalPriceIdr, modalPriceUsd, quantity);
+  const displayUnitPrice = formatEbookPriceForLocale(modalPriceIdr, modalPriceUsd, locale);
+  const displayTotalPrice =
+    locale === 'id'
+      ? modalCalc.formattedTotal
+      : locale === 'en'
+        ? modalCalc.formattedTotal
+        : formatCurrencyAmount(convertIdrAmount(modalPriceIdr, locale) * quantity, locale);
 
   const handleCreateOrder = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -75,7 +85,7 @@ export function EbookSlider() {
 
     const payload = {
       ebook_id: orderModalEbook.id,
-      currency: 'USD' as const,
+      currency: orderCurrency,
       quantity: Number(quantity),
       buyer_name: buyerName,
       buyer_email: buyerEmail,
@@ -181,7 +191,7 @@ export function EbookSlider() {
                   data-testid="ebook-active-price"
                   className="text-lg font-extrabold text-[#123B67] tabular-nums"
                 >
-                  {formatUsd(priceUsd)}
+                  {displayPrice}
                 </span>
               </div>
 
@@ -249,7 +259,14 @@ export function EbookSlider() {
                   <div>
                     <span className="block text-xs text-slate-500">{t('ebook.order_total')}</span>
                     <span className="font-bold text-base text-[#1687C9] tabular-nums">
-                      {formatUsd(createdOrder.total_amount)}
+                      {createdOrder.currency === 'IDR'
+                        ? formatCurrencyAmount(createdOrder.total_amount, 'id')
+                        : locale === 'en'
+                          ? formatCurrencyAmount(createdOrder.total_amount, 'en')
+                          : formatCurrencyAmount(
+                              convertIdrAmount(modalPriceIdr, locale) * createdOrder.quantity,
+                              locale
+                            )}
                     </span>
                   </div>
                   <div>
@@ -293,7 +310,7 @@ export function EbookSlider() {
                       {t('ebook.price_label')}
                     </span>
                     <div className="px-3 py-2 text-sm font-bold text-[#123B67] bg-slate-50 border border-slate-200 rounded-lg tabular-nums">
-                      {formatUsd(modalPriceUsd)}
+                      {displayUnitPrice}
                     </div>
                   </div>
 
@@ -378,10 +395,10 @@ export function EbookSlider() {
                   <span className="text-xs font-semibold text-slate-600">{t('ebook.order_total')}</span>
                   <div className="text-right">
                     <span className="text-lg font-extrabold text-[#123B67] tabular-nums">
-                      {modalCalc.formattedTotal}
+                      {displayTotalPrice}
                     </span>
                     <p className="text-[11px] text-slate-500 tabular-nums">
-                      {quantity}x · {modalCalc.formattedUnit}
+                      {quantity}x · {displayUnitPrice}
                     </p>
                   </div>
                 </div>

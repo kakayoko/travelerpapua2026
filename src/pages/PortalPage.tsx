@@ -32,7 +32,12 @@ import type {
   PaymentTransaction,
   TripSchedule,
 } from '../types';
-import { BOOKING_STATUS_STYLE, formatIdr } from '../utils/validation';
+import { BOOKING_STATUS_STYLE } from '../utils/validation';
+import {
+  convertIdrTextForLocale,
+  formatCurrencyForLocale,
+  formatServicePriceLabel,
+} from '../utils/currency';
 import { getPaymentStatusLabel, getStatusLabel, getTicketStatusLabel } from '../utils/i18n';
 import { getLocalizedService } from '../utils/localize';
 import { PAYMENT_STATUS_STYLE } from '../utils/travelSystem';
@@ -822,7 +827,7 @@ export function PortalPage() {
               >
                 <p className="text-[10px] sm:text-xs font-medium text-slate-500 leading-tight">{t('portal.kpi_remaining')}</p>
                 <p className="text-xs sm:text-xl font-extrabold font-mono text-amber-700 tabular-nums tracking-tight leading-none break-words">
-                  {formatIdr(remainingTotal)}
+                  {formatCurrencyForLocale(remainingTotal, locale)}
                 </p>
               </button>
             </div>
@@ -834,7 +839,7 @@ export function PortalPage() {
                 <div className="space-y-1 min-w-0">
                   <h2 className="text-xs sm:text-sm font-bold text-[#123B67]">{t('portal.retribution_title')}</h2>
                   <p className="text-xs text-slate-700 leading-relaxed">
-                    <LinkifiedText text={t('portal.retribution_desc')} />
+                    <LinkifiedText text={convertIdrTextForLocale(t('portal.retribution_desc'), locale)} />
                   </p>
                 </div>
               </div>
@@ -898,7 +903,7 @@ export function PortalPage() {
                       </div>
                       <div className="flex items-center justify-between gap-2 pt-2 border-t border-slate-100">
                         <div>
-                          <p className="font-mono font-bold text-[#123B67]">{formatIdr(b.total_amount)}</p>
+                          <p className="font-mono font-bold text-[#123B67]">{formatCurrencyForLocale(b.total_amount, locale)}</p>
                           <span className={`inline-block mt-1 px-2 py-0.5 rounded border text-[10px] font-semibold ${payStyle}`}>
                             {getPaymentStatusLabel(b.payment_status, locale, data?.translations)}
                           </span>
@@ -986,13 +991,13 @@ export function PortalPage() {
                             </p>
                           </td>
                           <td className="py-3 px-4 text-right font-mono tabular-nums whitespace-nowrap">
-                            <p className="font-bold text-[#123B67]">{formatIdr(b.total_amount)}</p>
+                            <p className="font-bold text-[#123B67]">{formatCurrencyForLocale(b.total_amount, locale)}</p>
                             <p className="text-[11px] text-emerald-700">
-                              {t('portal.paid_prefix')}: {formatIdr(b.paid_amount)}
+                              {t('portal.paid_prefix')}: {formatCurrencyForLocale(b.paid_amount, locale)}
                             </p>
                             {b.remaining_amount > 0 && (
                               <p className="text-[11px] text-amber-700">
-                                {t('portal.rem_prefix')}: {formatIdr(b.remaining_amount)}
+                                {t('portal.rem_prefix')}: {formatCurrencyForLocale(b.remaining_amount, locale)}
                               </p>
                             )}
                           </td>
@@ -1082,7 +1087,7 @@ export function PortalPage() {
                     const loc = getLocalizedService(s, locale, data?.categories || []);
                     return (
                       <option key={s.id} value={String(s.id)}>
-                        {loc.name} ({s.price_idr ? formatIdr(s.price_idr) : loc.price_label})
+                        {loc.name} ({formatServicePriceLabel(loc.price_label, s.price_idr, locale)})
                       </option>
                     );
                   })}
@@ -1109,7 +1114,7 @@ export function PortalPage() {
                     .map((sc) => (
                       <option key={sc.id} value={String(sc.id)} disabled={sc.capacity - sc.booked_seats <= 0}>
                         {sc.departure_date} ({t('portal.seats_left').replace('{n}', String(Math.max(0, sc.capacity - sc.booked_seats)))} ·{' '}
-                        {formatIdr(sc.adult_price_idr)})
+                        {formatCurrencyForLocale(sc.adult_price_idr, locale)})
                       </option>
                     ))}
                 </select>
@@ -1372,7 +1377,7 @@ export function PortalPage() {
             <div className="p-3 rounded-xl bg-slate-50 border border-slate-200 flex flex-wrap justify-between gap-2">
               <span>{t('portal.pay_remaining')}</span>
               <strong className="font-mono text-[#123B67] tabular-nums">
-                {formatIdr(payModalBooking.remaining_amount)}
+                {formatCurrencyForLocale(payModalBooking.remaining_amount, locale)}
               </strong>
             </div>
 

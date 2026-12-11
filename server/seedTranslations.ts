@@ -203,7 +203,24 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Located along the calm shore of Yenbeser Village on Gam Island, this homestay is run by a local Papuan family verified in person by our DAMPIER team. Rooms feature mosquito nets, clean bedding, evening-to-morning power outlets, and a private jetty for snorkeling right outside your bungalow.',
       price_label: 'IDR 650,000 / guest / night (3 meals included)',
+      duration_label: 'Minimum 2 Nights (Check-in 14:00 WIT)',
+      meeting_point: 'Waisai Harbor (35-minute boat pickup)',
       facilities: ['3 daily meals (fresh local menu)', 'Coffee, tea & refillable drinking water', 'Direct house-reef snorkeling jetty', 'Clean bathroom & mosquito net', 'Generator electricity 18:00–06:00 WIT'],
+      itinerary: [
+        'Day 1: Pickup at Waisai Harbor to Yenbeser Village & overwater bungalow check-in.',
+        'Day 1 Evening: Relaxed house-reef snorkeling right off the jetty at sunset.',
+        'Day 2 Morning: Home-cooked breakfast, Dampier Strait coral exploration & Bird-of-Paradise walk.',
+        'Day 2 Afternoon: Warm lunch on the wooden pier, lagoon rest & photos in clear water.',
+        'Day 3 Morning: Breakfast, check-out & boat transfer back to Waisai Harbor.',
+      ],
+      exclusions: [
+        'Raja Ampat BLUD marine conservation card IDR 1,000,000',
+        'Sorong–Waisai fast ferry tickets IDR 175,000',
+      ],
+      requirements: [
+        'Valid passport or ID card (KTP) upon check-in',
+        'Reef-safe sunscreen',
+      ],
       additional_info: 'Around 35 minutes by boat from Waisai Harbor. Our team coordinates direct jetty pickup for arriving guests.',
       cancellation_policy: 'Full refund (minus bank transfer fee) for cancellations up to 14 days prior. Flexible rescheduling subject to room availability.',
     },
@@ -215,7 +232,24 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Situato lungo la costa tranquilla del villaggio di Yenbeser sull’isola di Gam, questo homestay è gestito da una famiglia locale verificata di persona dal team DAMPIER. Le camere dispongono di zanzariere, letti puliti, prese elettriche serali e pontile privato per fare snorkeling davanti alla camera.',
       price_label: '650.000 IDR / ospite / notte (3 pasti inclusi)',
+      duration_label: 'Minimo 2 Notti (Check-in 14:00 WIT)',
+      meeting_point: 'Porto di Waisai (trasferimento in barca 35 minuti)',
+      itinerary: [
+        'Giorno 1: Accoglienza al porto di Waisai, trasferimento a Yenbeser e check-in nel bungalow sull’acqua.',
+        'Giorno 1 Sera: Snorkeling rilassante sul reef davanti all’alloggio al tramonto.',
+        'Giorno 2 Mattina: Colazione locale, esplorazione coralli dello Stretto di Dampier e passeggiata naturalistica.',
+        'Giorno 2 Pomeriggio: Pranzo caldo sul pontile in legno, relax e foto nella laguna cristallina.',
+        'Giorno 3 Mattina: Colazione, check-out e rientro in barca al porto di Waisai.',
+      ],
       facilities: ['3 pasti al giorno (cucina locale fresca)', 'Caffè, tè e acqua potabile illimitata', 'Pontile diretto per snorkeling sul reef', 'Bagno pulito e zanzariera', 'Elettricità con generatore 18:00–06:00 WIT'],
+      exclusions: [
+        'Carta di conservazione marina BLUD Raja Ampat 1.000.000 IDR',
+        'Biglietti traghetto veloce Sorong–Waisai 175.000 IDR',
+      ],
+      requirements: [
+        'Passaporto o documento d’identità valido al check-in',
+        'Crema solare reef-safe',
+      ],
       additional_info: 'Circa 35 minuti in barca dal porto di Waisai. Il nostro team organizza il trasferimento diretto dal molo.',
       cancellation_policy: 'Rimborso completo (al netto delle spese bancarie) fino a 14 giorni prima. Cambio date flessibile secondo disponibilità.',
     },
@@ -227,7 +261,24 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '坐落于甘岛延贝塞尔村宁静海岸，由经 DAMPIER 团队实地核实的当地家庭经营。房间配备防蚊帐、整洁床品、夜间至清晨供电插座以及专供门口浮潜的私人木栈道。',
       price_label: 'IDR 650,000 / 人 / 晚（含每日三餐）',
+      duration_label: '至少连住 2 晚（14:00 WIT 办理入住）',
+      meeting_point: '瓦伊赛码头（船程接送约 35 分钟）',
+      itinerary: [
+        '第 1 天：瓦伊赛码头接船前往延贝塞尔村，入住水上木屋民宿。',
+        '第 1 天傍晚：在民宿门前木栈道直接下水浮潜并欣赏海上日落。',
+        '第 2 天上午：享用当地早餐，探索丹皮尔海峡珊瑚礁并清晨林间观天堂鸟。',
+        '第 2 天下午：木栈道热食午餐、泻湖碧海拍照与休闲时光。',
+        '第 3 天上午：早餐后退房，乘船送回瓦伊赛码头。',
+      ],
       facilities: ['每日三餐（新鲜当地餐食）', '咖啡、茶与免费直饮水补给', '门前直通珊瑚礁浮潜栈道', '洁净卫浴与防蚊帐', '发电机供电 18:00–06:00 WIT'],
+      exclusions: [
+        '四王群岛 BLUD 海洋保育卡 IDR 1,000,000',
+        '索龙–瓦伊赛快艇船票 IDR 175,000',
+      ],
+      requirements: [
+        '办理入住时出示有效护照或身份证件',
+        '珊瑚友好型防晒霜',
+      ],
       additional_info: '距瓦伊赛码头乘船约 35 分钟，我们团队可为您协调码头接船服务。',
       cancellation_policy: '入住前 14 天取消可全额退款（扣除银行转账手续费）；可根据空房灵活改期。',
     },
@@ -239,7 +290,24 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Situé sur la côte paisible du village de Yenbeser à Gam, cet homestay est géré par une famille papoue vérifiée sur place par notre équipe DAMPIER. Chambres équipées de moustiquaires, literie propre, électricité en soirée et ponton privé pour le snorkeling.',
       price_label: '650 000 IDR / pers. / nuit (3 repas inclus)',
+      duration_label: 'Minimum 2 Nuits (Check-in 14h00 WIT)',
+      meeting_point: 'Port de Waisai (transfert bateau 35 minutes)',
+      itinerary: [
+        'Jour 1 : Prise en charge au port de Waisai vers le village de Yenbeser et installation sur pilotis.',
+        'Jour 1 Soir : Snorkeling paisible devant le bungalow au coucher du soleil.',
+        'Jour 2 Matin : Petit-déjeuner local, découverte des récifs du détroit de Dampier et observation des oiseaux.',
+        'Jour 2 Après-midi : Déjeuner chaud sur le ponton, détente et baignade dans le lagon cristallin.',
+        'Jour 3 Matin : Petit-déjeuner, départ et transfert retour en bateau vers le port de Waisai.',
+      ],
       facilities: ['3 repas par jour (cuisine locale fraîche)', 'Café, thé et eau potable à volonté', 'Ponton privé sur le récif corallien', 'Salle d’eau propre et moustiquaire', 'Électricité par générateur 18h00–06h00 WIT'],
+      exclusions: [
+        'Carte de conservation marine BLUD Raja Ampat 1 000 000 IDR',
+        'Billets ferry rapide Sorong–Waisai 175 000 IDR',
+      ],
+      requirements: [
+        'Passeport ou pièce d’identité valide à l’arrivée',
+        'Crème solaire respectueuse des coraux',
+      ],
       additional_info: 'À environ 35 minutes en bateau du port de Waisai. Notre équipe coordonne le bateau de prise en charge.',
       cancellation_policy: 'Remboursement intégral (hors frais bancaires) jusqu’à J-14. Modification de dates flexible selon disponibilité.',
     },
@@ -251,7 +319,24 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Расположен на спокойном побережье деревни Йенбесер (остров Гам) и управляется местной семьёй, проверенной командой DAMPIER. В номерах есть москитные сетки, чистое бельё, вечернее электричество и собственный пирс для снорклинга прямо у бунгало.',
       price_label: '650 000 IDR / гость / ночь (3-разовое питание включено)',
+      duration_label: 'Минимум 2 ночи (заезд с 14:00 WIT)',
+      meeting_point: 'Порт Ваисаи (трансфер на лодке 35 минут)',
+      itinerary: [
+        'День 1: Встреча в порту Ваисаи, лодка в деревню Йенбесер и заселение в бунгало на воде.',
+        'День 1 Вечер: Снорклинг у домашнего рифа прямо с пирса на закате.',
+        'День 2 Утро: Домашний завтрак, рифы пролива Дампир и наблюдение за райскими птицами.',
+        'День 2 День: Тёплый обед на деревянном пирсе и отдых в прозрачной лагуне Йенбесер.',
+        'День 3 Утро: Завтрак, выезд и обратный трансфер на лодке в порт Ваисаи.',
+      ],
       facilities: ['3-разовое свежее местное питание', 'Кофе, чай и питьевая вода', 'Собственный пирс для снорклинга', 'Чистый санузел и москитная сетка', 'Генератор 18:00–06:00 WIT'],
+      exclusions: [
+        'Природоохранная карта BLUD Раджа-Ампат 1 000 000 IDR',
+        'Билеты на скоростной паром Соронг–Ваисаи 175 000 IDR',
+      ],
+      requirements: [
+        'Действующий паспорт или удостоверение личности при заезде',
+        'Солнцезащитный крем, безопасный для кораллов',
+      ],
       additional_info: 'Около 35 минут на лодке от порта Ваисаи. Наша команда организует встречу прямо у причала.',
       cancellation_policy: 'Полный возврат (за вычетом банковской комиссии) при отмене за 14 дней. Возможен перенос дат при наличии мест.',
     },
@@ -265,6 +350,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Explore the highest marine biodiversity on Earth with verified local dive centers on Kri and Mansuar. Dive boats carry tank racks, life jackets, first-aid kits, emergency oxygen, and serve a warm island lunch.',
       price_label: 'IDR 1,950,000 / diver (2 dives + boat)',
+      itinerary: [
+        '07:30 WIT: Gear check and safety briefing with certified local dive guide.',
+        '08:15 WIT: First boat dive at Cape Kri or Sardine Reef.',
+        '10:30 WIT: Surface interval on a sandy beach with warm tea and snacks.',
+        '11:30 WIT: Second dive at Manta Sandy followed by hot island lunch.',
+      ],
       facilities: ['2x guided boat dives', 'Tanks & weights included', 'Hot island lunch & drinking water', 'Experienced local dive guide', 'Full marine safety equipment'],
       additional_info: 'Minimum Open Water certification required. Full dive gear rental is available separately with transparent rates.',
       cancellation_policy: 'If weather or sea conditions are declared unsafe by the captain and harbor authority, dives are rescheduled or refunded.',
@@ -277,6 +368,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Esplora la più ricca biodiversità marina del pianeta con i centri diving locali partner a Kri e Mansuar. Barche attrezzate con portabombole, giubbotti salvagente, kit medico, ossigeno d’emergenza e pranzo caldo sull’isola.',
       price_label: '1.950.000 IDR / sub (2 immersioni + barca)',
+      itinerary: [
+        '07:30 WIT: Controllo attrezzatura e briefing di sicurezza con guida sub certificata.',
+        '08:15 WIT: Prima immersione dalla barca a Cape Kri o Sardine Reef.',
+        '10:30 WIT: Pausa su spiaggia bianca con tè caldo e snack.',
+        '11:30 WIT: Seconda immersione a Manta Sandy e pranzo caldo sull’isola.',
+      ],
       facilities: ['2 immersioni guidate dalla barca', 'Bombole e zavorre incluse', 'Pranzo e acqua potabile', 'Guida sub locale esperta', 'Dotazioni complete di sicurezza'],
       additional_info: 'Richiesto brevetto minimo Open Water. Noleggio attrezzatura completa disponibile con tariffa trasparente.',
       cancellation_policy: 'In caso di meteo o mare avverso dichiarato non sicuro dal capitano, l’uscita viene spostata o rimborsata.',
@@ -289,6 +386,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '与克里岛及曼苏阿尔岛合作潜水中心一起探索地球上海洋生物多样性最丰富的海域。潜船配有气瓶架、救生衣、急救箱、应急氧气以及热食岛屿午餐。',
       price_label: 'IDR 1,950,000 / 潜水员（2 潜 + 潜船）',
+      itinerary: [
+        '07:30 WIT：检查潜水装备并由持证潜导进行安全简报。',
+        '08:15 WIT：前往 Cape Kri 或 Sardine Reef 完成第一潜。',
+        '10:30 WIT：登上白沙滩休息水面间隔，享用热茶与茶点。',
+        '11:30 WIT：前往 Manta Sandy 进行第二潜并在海岛享用热食午餐。',
+      ],
       facilities: ['2 次当地潜导船潜', '含气瓶与配重', '岛屿热食午餐与饮用水', '经验丰富的当地潜导', '全套海上安全急救装备'],
       additional_info: '需持有至少 Open Water 开放水域潜水证；如需租赁全套潜水装备可单独透明计费。',
       cancellation_policy: '若船长与海事部门判定海况或天气不安全，可改期或退费。',
@@ -301,6 +404,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Découvrez la plus grande biodiversité marine au monde avec nos centres partenaires locaux à Kri et Mansuar. Bateaux équipés de porte-bouteilles, gilets, trousse de secours, oxygène d’urgence et déjeuner chaud sur l’île.',
       price_label: '1 950 000 IDR / plongeur (2 plongées + bateau)',
+      itinerary: [
+        '07h30 WIT : Vérification du matériel et briefing sécurité avec guide certifié.',
+        '08h15 WIT : Première plongée bateau à Cape Kri ou Sardine Reef.',
+        '10h30 WIT : Pause sur une plage de sable blanc avec boisson chaude.',
+        '11h30 WIT : Seconde plongée à Manta Sandy suivie d’un déjeuner chaud sur l’île.',
+      ],
       facilities: ['2 plongées encadrées en bateau', 'Bouteilles & plombs inclus', 'Déjeuner chaud & eau potable', 'Guide de plongée local expérimenté', 'Équipement complet de sécurité'],
       additional_info: 'Niveau minimum Open Water requis. Location d’équipement complet disponible séparément à tarif transparent.',
       cancellation_policy: 'Si la météo ou la mer est jugée dangereuse par le capitaine, report ou remboursement garanti.',
@@ -313,6 +422,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Откройте богатое морское биоразнообразие вместе с проверенными дайв-центрами на Кри и Мансуаре. Лодки оборудованы стойками для баллонов, жилетами, аптечкой, кислородом и горячим обедом на острове.',
       price_label: '1 950 000 IDR / дайвер (2 погружения + лодка)',
+      itinerary: [
+        '07:30 WIT: Проверка снаряжения и инструктаж по безопасности с гидом.',
+        '08:15 WIT: Первое погружение с лодки на Cape Kri или Sardine Reef.',
+        '10:30 WIT: Отдых на белом песчаном пляже, чай и лёгкие закуски.',
+        '11:30 WIT: Второе погружение на Manta Sandy и горячий обед на острове.',
+      ],
       facilities: ['2 погружения с гидом с лодки', 'Баллоны и грузы', 'Обед и питьевая вода', 'Опытный местный дайв-гид', 'Полный комплект средств безопасности'],
       additional_info: 'Требуется сертификат не ниже Open Water. Аренда полного комплекта снаряжения доступна отдельно.',
       cancellation_policy: 'При неблагоприятной погоде и запрете капитана выход переносится или возвращается оплата.',
@@ -327,6 +442,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'An iconic Raja Ampat day route paced comfortably without rushing. Depart early from Waisai or your Dampier Strait homestay to climb Piaynemo viewpoint and Telaga Bintang, swim with reef fish beneath Sauwandarek jetty, and stop at Pasir Timbul sandbank at low tide.',
       price_label: 'IDR 5,800,000 / boat (up to 8 guests)',
+      itinerary: [
+        '07:30 WIT: Morning departure from Waisai or your homestay jetty by twin-engine speedboat.',
+        '09:30 WIT: Guided walk up Piaynemo karst viewpoint & Star Lagoon (Telaga Bintang).',
+        '12:00 WIT: Lunch break & fish-filled snorkeling beneath Sauwandarek jetty.',
+        '14:30 WIT: Low-tide photo stop at Pasir Timbul sandbank before afternoon return.',
+      ],
       facilities: ['Twin-engine speedboat + fuel', 'Experienced local captain & crew', 'Life jackets for every guest', 'Cooler box & bottled water', 'Low-tide timing coordination for Pasir Timbul'],
       additional_info: 'Rate is charged per boat charter rather than per person, making it cost-effective for groups of 4–8 travelers.',
       cancellation_policy: 'Free date change up to 7 days prior. Weather-related cancellations receive priority rescheduling.',
@@ -339,6 +460,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Itinerario iconico di Raja Ampat pensato con ritmi rilassati. Partenza al mattino da Waisai o dal tuo homestay nello Stretto di Dampier verso il punto panoramico di Piaynemo, Telaga Bintang, snorkeling al molo di Sauwandarek e sosta a Pasir Timbul con la bassa marea.',
       price_label: '5.800.000 IDR / barca (fino a 8 ospiti)',
+      itinerary: [
+        '07:30 WIT: Partenza da Waisai o dal tuo homestay con motoscafo bimotore privato.',
+        '09:30 WIT: Salita panoramica ai belvedere carsici di Piaynemo e Telaga Bintang.',
+        '12:00 WIT: Pausa pranzo e snorkeling ricco di pesci al molo di Sauwandarek.',
+        '14:30 WIT: Sosta fotografica a Pasir Timbul con bassa marea e rientro pomeridiano.',
+      ],
       facilities: ['Motoscafo bimotore + carburante', 'Capitano e equipaggio locale esperto', 'Giubbotti salvagente per tutti', 'Borsa frigo e acqua minerale', 'Coordinamento orari marea per Pasir Timbul'],
       additional_info: 'Il prezzo è inteso per intera imbarcazione, molto conveniente per gruppi da 4 a 8 persone.',
       cancellation_policy: 'Cambio data gratuito fino a 7 giorni prima. Riprogrammazione prioritaria in caso di maltempo.',
@@ -351,6 +478,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '节奏舒适不赶路的四王群岛经典一日路线。清晨从瓦伊赛或丹皮尔海峡民宿出发，登上皮亚涅莫观景台、探访星形泻湖、在绍万达雷克木栈道下与鱼群共游，并在退潮时登陆白沙滩沙洲。',
       price_label: 'IDR 5,800,000 / 船（最多 8 位客人）',
+      itinerary: [
+        '07:30 WIT：从瓦伊赛或民宿栈道乘双引擎快艇出发。',
+        '09:30 WIT：徒步登上皮亚涅莫喀斯特观景台与星形泻湖。',
+        '12:00 WIT：午餐休息，随后在绍万达雷克栈道下浮潜观赏鱼群。',
+        '14:30 WIT：退潮时停靠 Pasir Timbul 拖尾白沙滩拍照后返程。',
+      ],
       facilities: ['双引擎快艇 + 燃油费', '经验丰富的当地船长与船员', '按人数配备救生衣', '冷藏箱与瓶装饮用水', '精准安排退潮时段登陆沙洲'],
       additional_info: '按整船计费而非按人头收费，非常适合 4–8 人小团体分摊费用。',
       cancellation_policy: '出发前 7 天可免费改期；如遇恶劣天气将优先安排改期。',
@@ -363,6 +496,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Un circuit emblématique de Raja Ampat pensé pour profiter sans précipitation. Départ matinal depuis Waisai ou votre homestay vers le panorama de Piaynemo, Telaga Bintang, snorkeling au ponton de Sauwandarek et halte au banc de sable de Pasir Timbul à marée basse.',
       price_label: '5 800 000 IDR / bateau (jusqu’à 8 pers.)',
+      itinerary: [
+        '07h30 WIT : Départ de Waisai ou de votre homestay en hors-bord bimoteur.',
+        '09h30 WIT : Montée panoramique au belvédère de Piaynemo et Lagon Étoile.',
+        '12h00 WIT : Déjeuner et snorkeling poissonneux sous le ponton de Sauwandarek.',
+        '14h30 WIT : Halte photo à Pasir Timbul à marée basse puis retour.',
+      ],
       facilities: ['Hors-bord bimoteur + carburant', 'Capitaine et équipage locaux expérimentés', 'Gilets de sauvetage pour chaque passager', 'Glacière et eau minérale', 'Coordination de la marée pour Pasir Timbul'],
       additional_info: 'Tarif calculé par bateau et non par personne, très avantageux pour des groupes de 4 à 8 voyageurs.',
       cancellation_policy: 'Modification gratuite jusqu’à J-7. Report prioritaire en cas de mauvaise météo.',
@@ -375,6 +514,12 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Классический маршрут Раджа-Ампат в спокойном темпе. Утренний выезд из Ваисаи или вашего хоумстея к панораме Пиайнемо, озеру Телага Бинтанг, снорклинг у пирса Саувандарек и остановка на песчаной косе Пасир Тимбул во время отлива.',
       price_label: '5 800 000 IDR / лодка (до 8 человек)',
+      itinerary: [
+        '07:30 WIT: Выезд из Ваисаи или от причала хоумстея на двухмоторном катере.',
+        '09:30 WIT: Подъём на смотровую площадку Пиайнемо и Звёздную лагуну.',
+        '12:00 WIT: Обед и снорклинг среди рыб у пирса деревни Саувандарек.',
+        '14:30 WIT: Фотоостановка на песчаной отмели Пасир Тимбул во время отлива и возвращение.',
+      ],
       facilities: ['Двухмоторный катер и топливо', 'Опытный местный капитан и команда', 'Спасжилеты для всех гостей', 'Холодильник и питьевая вода', 'Учёт времени отлива для Пасир Тимбул'],
       additional_info: 'Оплата за лодку целиком, что особенно выгодно для компаний из 4–8 человек.',
       cancellation_policy: 'Бесплатный перенос даты за 7 дней. При плохой погоде приоритетный перенос.',
@@ -389,6 +534,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'We secure official fast ferry seats (Bahari Express / Marina Express) between Sorong Harbor and Waisai Harbor, while guiding port levy payments and BLUD conservation card pickup.',
       price_label: 'From IDR 175,000 (Domestic Eco) · IDR 300,000 (VIP)',
+      itinerary: [
+        '08:00 WIT: Port coordinator meets guests at Sorong Rakyat Harbor with boarding passes.',
+        '09:00 / 14:00 WIT: Fast ferry crossing from Sorong to Waisai (~2 hours).',
+        'Arrival in Waisai: Direct coordination with your homestay boat or local driver.',
+      ],
       facilities: ['Confirmed official ferry seats', 'Boarding pass handed by port crew', 'Guidance for Sorong BLUD card desk', 'Real-time updates on departure gates'],
       additional_info: 'Official rates: VIP IDR 300,000 · Foreign Economy IDR 200,000 · Non-local Indonesian IDR 175,000 · Raja Ampat ID IDR 125,000. Port levies: Sorong IDR 12,000 & Waisai IDR 5,000.',
       cancellation_policy: 'Subject to official Sorong–Waisai fast ferry operator terms.',
@@ -401,6 +551,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Garantiamo posti ufficiali sui traghetti veloci (Bahari Express / Marina Express) tra il porto di Sorong e quello di Waisai, assistendo anche per le tasse portuali e la carta di conservazione BLUD.',
       price_label: 'Da 175.000 IDR (Economica) · 300.000 IDR (VIP)',
+      itinerary: [
+        '08:00 WIT: Il nostro staff accoglie gli ospiti al porto di Sorong con le carte d’imbarco.',
+        '09:00 / 14:00 WIT: Traversata in traghetto veloce Sorong–Waisai (~2 ore).',
+        'Arrivo a Waisai: Coordinamento diretto con barca dell’homestay o autista locale.',
+      ],
       facilities: ['Posti ufficiali confermati', 'Consegna carta d’imbarco al porto', 'Assistenza per carta BLUD a Sorong', 'Aggiornamenti orari in tempo reale'],
       additional_info: 'Tariffe ufficiali: VIP 300.000 IDR · Stranieri Economy 200.000 IDR · Residenti ID 175.000 IDR. Tasse portuali: Sorong 12.000 IDR e Waisai 5.000 IDR.',
       cancellation_policy: 'Secondo regolamento ufficiale dell’operatore navale Sorong–Waisai.',
@@ -413,6 +568,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '协助锁定 Bahari Express / Marina Express 索龙人民码头至瓦伊赛码头官方快艇座位，并指引办理港口费及 BLUD 海洋保育卡。',
       price_label: '经济舱 IDR 175,000 起 · VIP 舱 IDR 300,000',
+      itinerary: [
+        '08:00 WIT：码头团队在索龙人民码头与旅客会合并交付登船牌。',
+        '09:00 / 14:00 WIT：搭乘高速客轮前往瓦伊赛（航程约 2 小时）。',
+        '抵达瓦伊赛：现场衔接民宿接船或陆地车辆。',
+      ],
       facilities: ['锁定官方实名船位', '码头工作人员现场交付登船牌', '协助指引办理索龙 BLUD 保育卡', '实时通报航班靠泊变化'],
       additional_info: '官方票价：VIP 300,000 IDR · 外籍经济舱 200,000 IDR · 印尼国民 175,000 IDR。港口费：索龙 12,000 IDR，瓦伊赛 5,000 IDR。',
       cancellation_policy: '遵循索龙–瓦伊赛快艇船运公司官方退改规定。',
@@ -425,6 +585,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Nous réservons vos places officielles à bord des ferries rapides (Bahari Express / Marina Express) entre Sorong et Waisai et vous guidons pour les taxes portuaires et la carte de conservation BLUD.',
       price_label: 'Dès 175 000 IDR (Éco) · 300 000 IDR (VIP)',
+      itinerary: [
+        '08h00 WIT : Accueil au port de Sorong et remise des cartes d’embarquement.',
+        '09h00 / 14h00 WIT : Traversée rapide en ferry Sorong–Waisai (~2 heures).',
+        'Arrivée à Waisai : Coordination directe avec le bateau de votre homestay ou chauffeur.',
+      ],
       facilities: ['Sièges officiels confirmés', 'Remise de la carte d’embarquement au port', 'Accompagnement carte BLUD à Sorong', 'Suivi en direct des horaires d’embarquement'],
       additional_info: 'Tarifs officiels : VIP 300 000 IDR · Étrangers Éco 200 000 IDR · Indonésiens 175 000 IDR. Taxes portuaires : Sorong 12 000 IDR, Waisai 5 000 IDR.',
       cancellation_policy: 'Soumis aux conditions officielles de la compagnie maritime Sorong–Waisai.',
@@ -437,6 +602,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Мы бронируем официальные места на скоростном пароме (Bahari Express / Marina Express) между Соронгом и Ваисаи и помогаем с портовыми сборами и получением карты BLUD.',
       price_label: 'От 175 000 IDR (Эконом) · 300 000 IDR (VIP)',
+      itinerary: [
+        '08:00 WIT: Координатор встречает гостей в порту Соронг и передаёт посадочные талоны.',
+        '09:00 / 14:00 WIT: Переправа на скоростном пароме Соронг–Ваисаи (~2 часа).',
+        'Прибытие в Ваисаи: Встреча с лодкой хоумстея или местным водителем.',
+      ],
       facilities: ['Подтверждённые официальные места', 'Передача посадочного талона в порту', 'Помощь с оформлением карты BLUD', 'Актуальная информация о посадке'],
       additional_info: 'Официальные тарифы: VIP 300 000 IDR · Иностранцы Эконом 200 000 IDR · Граждане Индонезии 175 000 IDR. Сборы порта: Соронг 12 000 IDR, Ваисаи 5 000 IDR.',
       cancellation_policy: 'Согласно официальным правилам перевозчика Соронг–Ваисаи.',
@@ -451,6 +621,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Clean air-conditioned MPV vehicles with indigenous Waigeo drivers who know road conditions, working ATMs, Telkomsel kiosks, and scenic land routes such as Kali Biru and Bird-of-Paradise viewing spots.',
       price_label: 'From IDR 250,000 (transfer) · IDR 750,000 (full day)',
+      itinerary: [
+        'Punctual pickup at Waisai Harbor or Marinda Airport upon arrival.',
+        'Optional stop at working ATMs, Telkomsel kiosks, or supply shops in Waisai.',
+        'Direct transfer to Kali Biru Warsambin, accommodation, or Waigeo sites.',
+      ],
       facilities: ['Air-conditioned MPV for 4–6 guests', 'Experienced local Waigeo driver', 'Fuel included for Waisai town routes', 'Optional ATM & convenience store stops'],
       additional_info: 'Longer routes such as Kali Biru or Warsambin are priced clearly by distance prior to departure.',
       cancellation_policy: 'Free cancellation up to 24 hours before pickup.',
@@ -463,6 +638,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Veicoli MPV climatizzati con autisti locali originari di Waigeo che conoscono perfettamente strade, bancomat attivi, punti Telkomsel e percorsi verso Kali Biru e i punti di osservazione degli uccelli del paradiso.',
       price_label: 'Da 250.000 IDR (transfer) · 750.000 IDR (giornata)',
+      itinerary: [
+        'Accoglienza puntuale al porto di Waisai o all’aeroporto Marinda all’arrivo.',
+        'Sosta opzionale a bancomat, negozi Telkomsel o minimarket a Waisai.',
+        'Trasferimento diretto verso Kali Biru Warsambin, alloggi o mete su Waigeo.',
+      ],
       facilities: ['Auto MPV climatizzata per 4–6 ospiti', 'Autista locale esperto di Waigeo', 'Carburante incluso per tratte urbane', 'Sosta ATM e minimarket su richiesta'],
       additional_info: 'Per tratte lunghe come Kali Biru o Warsambin la tariffa viene comunicata con precisione prima della partenza.',
       cancellation_policy: 'Cancellazione gratuita fino a 24 ore prima del ritiro.',
@@ -475,6 +655,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '整洁空调七座商务车配熟悉路况的卫吉岛当地司机，可顺路协助寻找可用 ATM、Telkomsel 电话卡网点及前往蓝河与天堂鸟观鸟点。',
       price_label: '单程接送 IDR 250,000 起 · 包天 IDR 750,000',
+      itinerary: [
+        '按时在瓦伊赛码头或马林达机场接驳抵达旅客。',
+        '如有需要可顺路在瓦伊赛市区停靠 ATM、Telkomsel 或采购补给。',
+        '直达 Kali Biru 蓝河、酒店民宿或卫吉岛观光景点。',
+      ],
       facilities: ['空调商务车（可乘 4–6 位客人）', '熟悉路况的当地司机', '含瓦伊赛市区行程油费', '可顺路停靠 ATM 或超市采购'],
       additional_info: '前往 Kali Biru 或 Warsambin 等远途路线将按里程在出发前明码标价。',
       cancellation_policy: '接送前 24 小时可免费取消。',
@@ -487,6 +672,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Monospaces climatisés avec chauffeurs originaires de Waigeo connaissant l’état des routes, les distributeurs fonctionnels, les boutiques Telkomsel et les sites de Kali Biru ou d’observation des oiseaux de paradis.',
       price_label: 'Dès 250 000 IDR (transfert) · 750 000 IDR (journée)',
+      itinerary: [
+        'Prise en charge ponctuelle au port de Waisai ou à l’aéroport Marinda.',
+        'Arrêt optionnel aux distributeurs, boutiques Telkomsel ou commerces à Waisai.',
+        'Trajet direct vers Kali Biru Warsambin, votre hébergement ou les sites de Waigeo.',
+      ],
       facilities: ['Monospace climatisé 4–6 passagers', 'Chauffeur local expérimenté', 'Carburant inclus en zone urbaine', 'Arrêt distributeur / supérette sur demande'],
       additional_info: 'Les trajets plus longs comme Kali Biru sont tarifés clairement selon la distance avant le départ.',
       cancellation_policy: 'Annulation gratuite jusqu’à 24h avant la prise en charge.',
@@ -499,6 +689,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Комфортные минивэны с кондиционером и местными водителями Вайгео, знающими работающие банкоматы, точки Telkomsel и маршруты к Кали Биру и местам наблюдения за райскими птицами.',
       price_label: 'От 250 000 IDR (трансфер) · 750 000 IDR (полный день)',
+      itinerary: [
+        'Своевременная подача автомобиля в порт Ваисаи или аэропорт Маринда.',
+        'По желанию остановка у банкомата, Telkomsel или в магазине в Ваисаи.',
+        'Прямая доставка к реке Кали Биру, отелю или локациям на острове Вайгео.',
+      ],
       facilities: ['Минивэн с кондиционером на 4–6 гостей', 'Опытный местный водитель', 'Топливо по городу включено', 'Остановка у банкомата и магазина'],
       additional_info: 'Для дальних маршрутов (Кали Биру, Варсамбин) цена рассчитывается заранее по расстоянию.',
       cancellation_policy: 'Бесплатная отмена за 24 часа до подачи автомобиля.',
@@ -513,6 +708,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Overnight flights from Jakarta or Makassar land early at Domine Eduard Osok (SOQ) Airport in Sorong. Our driver meets you at arrivals with a name sign, handles luggage, and drives straight to Sorong Harbor or your transit hotel.',
       price_label: 'IDR 200,000 / car (up to 4 passengers + luggage)',
+      itinerary: [
+        'Driver waits at Sorong DEO Airport arrivals gate holding a guest name sign.',
+        'Luggage transfer straight to Sorong Harbor with directions to the official BLUD desk.',
+        'Optional short Sorong breakfast or city stop prior to ferry departure.',
+      ],
       facilities: ['Live flight arrival monitoring', 'Air-conditioned MPV vehicle', 'Punctual local Sorong driver', 'Guidance to Sorong Harbor BLUD desk'],
       additional_info: 'Short Sorong city tours (Tembok Berlin, Jembatan Puri market, or souvenir stops) are also available for afternoon departures.',
       cancellation_policy: 'Adjusts flexibly to airline flight delays.',
@@ -525,6 +725,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'I voli notturni da Giacarta o Makassar arrivano all’alba all’aeroporto DEO di Sorong. Il nostro autista ti accoglie agli arrivi con cartello nominativo, ti aiuta con i bagagli e ti accompagna al porto o in hotel.',
       price_label: '200.000 IDR / auto (max 4 passeggeri + bagagli)',
+      itinerary: [
+        'L’autista attende agli arrivi dell’aeroporto DEO di Sorong con cartello nominativo.',
+        'Trasferimento bagagli al porto di Sorong e supporto per sportello BLUD.',
+        'Sosta opzionale per colazione o breve giro in città prima del traghetto.',
+      ],
       facilities: ['Monitoraggio orario di atterraggio', 'Auto MPV climatizzata', 'Autista locale puntuale', 'Assistenza per sportello BLUD al porto'],
       additional_info: 'Disponibili anche brevi tour di Sorong (Tembok Berlin, mercato o negozi souvenir) per partenze pomeridiane.',
       cancellation_policy: 'Si adatta automaticamente a eventuali ritardi dei voli.',
@@ -537,6 +742,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '雅加达或望加锡夜班航班通常清晨抵达索龙 DEO 机场。我们的司机会举牌等候、协助搬运行李并直达索龙码头或中转酒店。',
       price_label: 'IDR 200,000 / 车（最多 4 名乘客及行李）',
+      itinerary: [
+        '司机举牌在索龙 DEO 机场到达出口准时迎接。',
+        '协助搬运行李直达索龙人民码头并指引办理 BLUD 卡。',
+        '开船前可选顺路享用早餐或索龙市区短停。',
+      ],
       facilities: ['实时追踪航班抵达时间', '空调商务车接送', '准时可靠的索龙当地司机', '指引前往索龙码头 BLUD 窗口'],
       additional_info: '若回程为下午航班，也可加选索龙市区短途观光与伴手礼采购。',
       cancellation_policy: '如遇航班延误将自动顺延衔接等待。',
@@ -549,6 +759,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Les vols de nuit depuis Jakarta ou Makassar atterrissent tôt à l’aéroport DEO de Sorong. Notre chauffeur vous attend avec une pancarte nominative et vous conduit directement au port ou à votre hôtel.',
       price_label: '200 000 IDR / voiture (jusqu’à 4 passagers + bagages)',
+      itinerary: [
+        'Le chauffeur vous attend aux arrivées de l’aéroport DEO de Sorong avec pancarte.',
+        'Transfert des bagages au port de Sorong et orientation vers le guichet BLUD.',
+        'Halte optionnelle petit-déjeuner ou découverte de Sorong avant l’embarquement.',
+      ],
       facilities: ['Suivi de l’horaire du vol', 'Monospace climatisé', 'Chauffeur local ponctuel', 'Orientation vers le guichet BLUD du port'],
       additional_info: 'Des visites courtes de Sorong (Tembok Berlin, marché Jembatan Puri, souvenirs) sont également possibles avant un vol l’après-midi.',
       cancellation_policy: 'Horaires ajustés sans frais en cas de retard aérien.',
@@ -561,6 +776,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Ночные рейсы из Джакарты и Макассара прибывают в Соронг рано утром. Наш водитель встретит вас с табличкой на выходе, поможет с багажом и доставит прямо в порт или отель.',
       price_label: '200 000 IDR / машина (до 4 пассажиров с багажом)',
+      itinerary: [
+        'Водитель встречает вас у выхода из терминала аэропорта DEO Соронг с табличкой.',
+        'Доставка багажа в Народный порт Соронг и сопровождение к кассе BLUD.',
+        'По желанию короткая остановка на завтрак или обзор города перед паромом.',
+      ],
       facilities: ['Отслеживание времени прилёта', 'Минивэн с кондиционером', 'Пунктуальный местный водитель', 'Помощь в ориентировании у кассы BLUD в порту'],
       additional_info: 'Доступны короткие обзорные поездки по Соронгу перед вечерним вылетом.',
       cancellation_policy: 'Время подачи корректируется при задержке рейса.',
@@ -575,6 +795,10 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Every purchase directly supports local artisans in Sorong and Raja Ampat. Includes one traditional hand-woven Noken bag, 250g of medium-roast Papuan Arabica coffee, and a Dampier Strait map sticker.',
       price_label: 'IDR 350,000 / complete set',
+      itinerary: [
+        'Select your preferred Noken weave and Papuan Arabica highland coffee set.',
+        'Eco-friendly protective packaging with Sorong/Waisai delivery or shipping.',
+      ],
       facilities: ['Hand-woven Papuan Noken bag', '250g Papuan Arabica coffee', 'Eco-friendly travel packaging', 'Pickup in Sorong or shipping available'],
       additional_info: 'Each Noken weave pattern is one of a kind as every piece is crafted by hand.',
       cancellation_policy: 'Orders can be cancelled anytime prior to dispatch.',
@@ -587,6 +811,10 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Ogni acquisto sostiene direttamente le artigiane locali di Sorong e Raja Ampat. Il set include una borsa Noken tradizionale intrecciata a mano, 250 g di caffè Arabica tostatura media e adesivo mappa dello Stretto di Dampier.',
       price_label: '350.000 IDR / set completo',
+      itinerary: [
+        'Scelta del motivo Noken e preparazione del caffè Arabica della Papua.',
+        'Confezionamento ecologico e consegna a Sorong/Waisai o spedizione.',
+      ],
       facilities: ['Noken intrecciato a mano da artigiane locali', 'Caffè Arabica della Papua 250 g', 'Confezione ecologica', 'Ritiro a Sorong o spedizione'],
       additional_info: 'Ogni motivo del Noken è unico perché realizzato interamente a mano.',
       cancellation_policy: 'Gli ordini non ancora spediti possono essere annullati in qualsiasi momento.',
@@ -599,6 +827,10 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '每一份购买都直接支持索龙和四王群岛的当地手工艺人。套装包含一只传统手工 Noken 编织包、250 克巴布亚高山阿拉比卡咖啡及丹皮尔海峡地图贴纸。',
       price_label: 'IDR 350,000 / 全套礼盒',
+      itinerary: [
+        '挑选心仪的巴布亚手工编织 Noken 包与高山阿拉比卡咖啡套装。',
+        '环保礼盒包装后送达索龙/瓦伊赛酒店或安排快递发货。',
+      ],
       facilities: ['当地手艺人纯手工编织 Noken 包', '250g 巴布亚阿拉比卡咖啡', '环保便携包装袋', '支持索龙自提或快递寄送'],
       additional_info: '每件 Noken 均由手工独立编织，纹理独一无二。',
       cancellation_policy: '发货前可随时取消订单。',
@@ -611,6 +843,10 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Chaque achat soutient directement les artisanes locales de Sorong et Raja Ampat. Le coffret comprend un sac Noken tressé à la main, 250 g de café Arabica torréfaction moyenne et un autocollant carte du détroit de Dampier.',
       price_label: '350 000 IDR / coffret complet',
+      itinerary: [
+        'Sélection du modèle de Noken artisanal et du café Arabica de Papouasie.',
+        'Emballage écologique et remise à Sorong/Waisai ou expédition.',
+      ],
       facilities: ['Sac Noken tressé à la main', 'Café Arabica de Papouasie 250 g', 'Emballage écoresponsable', 'Retrait à Sorong ou expédition'],
       additional_info: 'Chaque motif de Noken est unique car réalisé entièrement à la main.',
       cancellation_policy: 'Commande annulable sans frais avant expédition.',
@@ -623,6 +859,10 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Каждая покупка напрямую поддерживает мастериц Соронга и Раджа-Ампат. В набор входит плетёный Нокен, 250 г кофе Арабика средней обжарки и наклейка с картой пролива Дампир.',
       price_label: '350 000 IDR / полный набор',
+      itinerary: [
+        'Выбор аутентичного плетения Нокена и горного папуасского кофе Арабика.',
+        'Экологичная упаковка и доставка по Соронгу/Ваисаи или отправка.',
+      ],
       facilities: ['Сумка Нокен ручного плетения', 'Папуасский кофе Арабика 250 г', 'Экологичная упаковка', 'Самовывоз в Соронге или доставка'],
       additional_info: 'Каждый узор Нокена уникален благодаря ручной работе.',
       cancellation_policy: 'Заказ можно отменить в любой момент до отправки.',
@@ -637,6 +877,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Need flexible crossing outside public ferry hours or direct island transfers across the Dampier Strait, Kabui Bay, or Misool? We arrange well-maintained twin-engine speedboats with experienced local Papuan captains, safety life jackets, and direct drop-off at your homestay or resort jetty.',
       price_label: 'From IDR 2,500,000 / trip (6–10 passengers)',
+      itinerary: [
+        'Coordinate harbor docking or flight arrival timing at Sorong / Waisai Harbor.',
+        'Luggage loading onto twin-engine speedboat and safety life-jacket briefing.',
+        'Direct island transfer straight to your homestay or resort jetty in Raja Ampat.',
+      ],
       facilities: [
         'Well-maintained twin-engine speedboat',
         'Experienced local Raja Ampat captain & crew',
@@ -657,6 +902,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Cerchi una traversata flessibile fuori dagli orari dei traghetti di linea o un transfer diretto nello Stretto di Dampier, Kabui o Misool? Mettiamo a disposizione motoscafi bimotore controllati con capitani locali esperti, giubbotti salvagente e attracco diretto al molo del tuo homestay o resort.',
       price_label: 'Da 2.500.000 IDR / tratta (6–10 passeggeri)',
+      itinerary: [
+        'Coordinamento orario di attracco o arrivo al porto di Sorong / Waisai.',
+        'Imbarco bagagli sul motoscafo bimotore e briefing sicurezza con giubbotti.',
+        'Trasferimento diretto fino al pontile del tuo homestay o resort a Raja Ampat.',
+      ],
       facilities: [
         'Motoscafo bimotore regolarmente revisionato',
         'Capitano ed equipaggio locali di Raja Ampat',
@@ -677,6 +927,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         '需要避开常规轮渡时间灵活出海，或前往丹皮尔海峡、卡布伊湾及米苏尔岛吗？我们提供定期保养的双引擎快艇，配备经验丰富的四王群岛本地船长、足额救生衣，并直接停靠您入住的民宿或度假村木栈道。',
       price_label: 'IDR 2,500,000 起 / 航程（可乘 6–10 人）',
+      itinerary: [
+        '协调索龙或瓦伊赛码头的靠泊与接船时间。',
+        '行李装载至双引擎快艇，船长进行救生衣安全说明。',
+        '直达四王群岛您预订的民宿或度假村私人木栈道。',
+      ],
       facilities: [
         '保养良好的双引擎快艇',
         '经验丰富的四王群岛本地船长与船员',
@@ -697,6 +952,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Besoin d’une traversée flexible hors horaires de ferry ou d’un transfert direct dans le détroit de Dampier, à Kabui ou vers Misool ? Nous organisons des hors-bords bimoteurs entretenus avec capitaines locaux expérimentés, gilets de sauvetage et débarquement direct à votre homestay ou resort.',
       price_label: 'À partir de 2 500 000 IDR / trajet (6–10 passagers)',
+      itinerary: [
+        'Coordination des horaires d’accostage ou d’arrivée au port de Sorong / Waisai.',
+        'Embarquement des bagages sur le hors-bord bimoteur et briefing sécurité.',
+        'Transfert direct jusqu’au ponton de votre homestay ou resort à Raja Ampat.',
+      ],
       facilities: [
         'Hors-bord bimoteur régulièrement entretenu',
         'Capitaine et équipage locaux de Raja Ampat',
@@ -717,6 +977,11 @@ const SERVICE_SEED: Record<number, NonNullable<Service['translations']>> = {
       full_description:
         'Нужен гибкий выезд вне расписания паромов или прямой трансфер по проливу Дампир, заливу Кабуи или на Мисоол? Мы предоставляем надёжные двухмоторные катера с опытными местными капитанами, спасательными жилетами и высадкой прямо на пирсе вашего хоумстея или курорта.',
       price_label: 'От 2 500 000 IDR / рейс (6–10 пассажиров)',
+      itinerary: [
+        'Согласование времени прибытия и швартовки в порту Соронг / Ваисаи.',
+        'Погрузка багажа на двухмоторный катер и инструктаж по спасжилетам.',
+        'Прямая доставка к причалу вашего хоумстея или курорта в Раджа-Ампат.',
+      ],
       facilities: [
         'Надёжный двухмоторный скоростной катер',
         'Опытный местный капитан и команда Раджа-Ампат',
@@ -1514,7 +1779,26 @@ function mergeTranslationMap<T extends Record<string, unknown>>(
     if (!prevEntry) {
       next[loc] = seedEntry;
     } else {
-      next[loc] = { ...seedEntry, ...prevEntry };
+      const merged = { ...seedEntry } as Record<string, unknown>;
+      const prevRecord = prevEntry as Record<string, unknown>;
+      const seedRecord = seedEntry as Record<string, unknown>;
+      for (const key of Object.keys(prevRecord)) {
+        const val = prevRecord[key];
+        if (Array.isArray(val)) {
+          if (val.length > 0) merged[key] = val;
+        } else if (typeof val === 'string') {
+          if (val.trim()) merged[key] = val;
+        } else if (val !== undefined && val !== null) {
+          merged[key] = val;
+        }
+      }
+      if (
+        Array.isArray(seedRecord.itinerary) &&
+        (!Array.isArray(prevRecord.itinerary) || prevRecord.itinerary.length === 0)
+      ) {
+        merged.itinerary = seedRecord.itinerary;
+      }
+      next[loc] = merged as T;
     }
   }
   return next;

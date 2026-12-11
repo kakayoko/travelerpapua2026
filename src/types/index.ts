@@ -168,6 +168,11 @@ export interface Service {
     short_description?: string;
     full_description?: string;
     price_label?: string;
+    duration_label?: string;
+    meeting_point?: string;
+    itinerary?: string[];
+    exclusions?: string[];
+    requirements?: string[];
     facilities?: string[];
     additional_info?: string;
     cancellation_policy?: string;

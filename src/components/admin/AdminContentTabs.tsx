@@ -16,6 +16,7 @@ import type {
 } from '../../types';
 import { FileUploadButton } from './FileUploadButton';
 import { buildWhatsAppLink, formatIdr, formatUsd } from '../../utils/validation';
+import { MAX_SERVICE_PHOTOS, normalizeItinerary, normalizeServicePhotos } from '../../utils/currency';
 import { ConfirmDeleteModal, ResponsiveModal } from '../common/ResponsiveModal';
 
 interface ServicesTabProps {
@@ -28,15 +29,76 @@ interface ServicesTabProps {
 export function AdminServicesTab({ services, categories, authToken, onRefresh }: ServicesTabProps) {
   const [editing, setEditing] = useState<Partial<Service> | null>(null);
   const [newCatName, setNewCatName] = useState('');
+  const [photoUrlInput, setPhotoUrlInput] = useState('');
+  const [itineraryInput, setItineraryInput] = useState('');
   const [saving, setSaving] = useState(false);
   const [deleteServiceId, setDeleteServiceId] = useState<number | null>(null);
   const [deleting, setDeleting] = useState(false);
+
+  const currentPhotos = editing
+    ? normalizeServicePhotos(editing.gallery_images, editing.featured_image)
+    : [];
+
+  const setServicePhotos = (nextPhotos: string[]) => {
+    if (!editing) return;
+    const capped = nextPhotos.map((u) => u.trim()).filter(Boolean).slice(0, MAX_SERVICE_PHOTOS);
+    setEditing({
+      ...editing,
+      gallery_images: capped,
+      featured_image: capped[0] || '',
+    });
+  };
+
+  const handleAddPhotoUrl = (rawUrl: string) => {
+    if (!editing) return;
+    const trimmed = rawUrl.trim();
+    if (!trimmed) return;
+    if (currentPhotos.length >= MAX_SERVICE_PHOTOS) return;
+    if (currentPhotos.includes(trimmed)) {
+      setPhotoUrlInput('');
+      return;
+    }
+    setServicePhotos([...currentPhotos, trimmed]);
+    setPhotoUrlInput('');
+  };
+
+  const handleAddItineraryStep = () => {
+    if (!editing || !itineraryInput.trim()) return;
+    const lines = itineraryInput
+      .split(/\r?\n/)
+      .map((l) => l.trim())
+      .filter(Boolean);
+    setEditing({
+      ...editing,
+      itinerary: [...(editing.itinerary || []), ...lines],
+    });
+    setItineraryInput('');
+  };
 
   const handleSaveService = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!editing?.name || !editing.location || !editing.short_description) return;
     setSaving(true);
     try {
+      const photos = normalizeServicePhotos(editing.gallery_images, editing.featured_image);
+      const pendingLines = itineraryInput
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter(Boolean);
+      const payload: Partial<Service> = {
+        ...editing,
+        duration_label: (editing.duration_label || '').trim(),
+        meeting_point: (editing.meeting_point || '').trim(),
+        contact_whatsapp: (editing.contact_whatsapp || '').trim(),
+        additional_info: (editing.additional_info || '').trim(),
+        cancellation_policy: (editing.cancellation_policy || '').trim(),
+        facilities: normalizeItinerary(editing.facilities),
+        exclusions: normalizeItinerary(editing.exclusions),
+        requirements: normalizeItinerary(editing.requirements),
+        featured_image: photos[0] || editing.featured_image || '/src/assets/images/dampier_homestay_1796791820739.jpg',
+        gallery_images: photos.length > 0 ? photos : ['/src/assets/images/dampier_homestay_1796791820739.jpg'],
+        itinerary: normalizeItinerary([...(editing.itinerary || []), ...pendingLines]),
+      };
       const url = editing.id ? `/api/admin/services/${editing.id}` : '/api/admin/services';
       const method = editing.id ? 'PUT' : 'POST';
       await fetch(url, {
@@ -45,9 +107,11 @@ export function AdminServicesTab({ services, categories, authToken, onRefresh }:
           'Content-Type': 'application/json',
           Authorization: `Bearer ${authToken}`,
         },
-        body: JSON.stringify(editing),
+        body: JSON.stringify(payload),
       });
       setEditing(null);
+      setPhotoUrlInput('');
+      setItineraryInput('');
       await onRefresh();
     } finally {
       setSaving(false);
@@ -97,7 +161,10 @@ export function AdminServicesTab({ services, categories, authToken, onRefresh }:
         </div>
         <button
           type="button"
-          onClick={() =>
+          onClick={() => {
+            const defaultImg = '/src/assets/images/dampier_homestay_1796791820739.jpg';
+            setPhotoUrlInput('');
+            setItineraryInput('');
             setEditing({
               category_id: categories[0]?.id || 1,
               name: '',
@@ -106,11 +173,20 @@ export function AdminServicesTab({ services, categories, authToken, onRefresh }:
               price_idr: null,
               price_label: '',
               location: '',
+              duration_label: '',
+              meeting_point: '',
+              contact_whatsapp: '',
+              itinerary: [],
               facilities: [],
+              exclusions: [],
+              requirements: [],
+              additional_info: '',
+              cancellation_policy: '',
               is_published: true,
-              featured_image: '/src/assets/images/dampier_homestay_1796791820739.jpg',
-            })
-          }
+              featured_image: defaultImg,
+              gallery_images: [defaultImg],
+            });
+          }}
           className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold text-white bg-[#1687C9] hover:bg-[#123B67] rounded-lg cursor-pointer"
         >
           <Plus className="w-4 h-4" />
@@ -191,7 +267,7 @@ export function AdminServicesTab({ services, categories, authToken, onRefresh }:
               />
             </div>
             <div>
-              <label className="block font-semibold text-[#123B67] mb-1">Nominal IDR (untuk sorting)</label>
+              <label className="block font-semibold text-[#123B67] mb-1">Nominal IDR (konversi mata uang &amp; sorting)</label>
               <input
                 type="number"
                 value={editing.price_idr ?? ''}
@@ -200,22 +276,141 @@ export function AdminServicesTab({ services, categories, authToken, onRefresh }:
               />
             </div>
             <div>
-              <label className="block font-semibold text-[#123B67] mb-1">Foto Utama</label>
-              <div className="flex items-center gap-2">
-                <input
-                  type="text"
-                  value={editing.featured_image || ''}
-                  onChange={(e) => setEditing({ ...editing, featured_image: e.target.value })}
-                  className="flex-1 px-3 py-2 border border-slate-300 rounded-lg"
-                />
-                <FileUploadButton
-                  authToken={authToken}
-                  accept="image/*"
-                  label="Upload Foto"
-                  onUploaded={(url) => setEditing({ ...editing, featured_image: url })}
-                />
-              </div>
+              <label className="block font-semibold text-[#123B67] mb-1">Durasi Layanan</label>
+              <input
+                type="text"
+                value={editing.duration_label || ''}
+                onChange={(e) => setEditing({ ...editing, duration_label: e.target.value })}
+                placeholder="Contoh: 3 Hari 2 Malam / Per Malam"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
             </div>
+            <div>
+              <label className="block font-semibold text-[#123B67] mb-1">Titik Kumpul (Meeting Point)</label>
+              <input
+                type="text"
+                value={editing.meeting_point || ''}
+                onChange={(e) => setEditing({ ...editing, meeting_point: e.target.value })}
+                placeholder="Contoh: Pelabuhan Waisai / Bandara Sorong"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
+            </div>
+            <div className="sm:col-span-2">
+              <label className="block font-semibold text-[#123B67] mb-1">Link WhatsApp Mitra / Koordinator</label>
+              <input
+                type="text"
+                value={editing.contact_whatsapp || ''}
+                onChange={(e) => setEditing({ ...editing, contact_whatsapp: e.target.value })}
+                placeholder="https://wa.me/628214959955"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
+            </div>
+          </div>
+
+          {/* Galeri Foto (Maks. 5 Foto) */}
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3 text-xs">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span className="font-bold text-[#123B67] block">
+                  Galeri Foto Layanan (Maks. {MAX_SERVICE_PHOTOS} Foto)
+                </span>
+                <span className="text-[11px] text-slate-500">
+                  Foto pertama otomatis menjadi foto utama kartu &amp; pratinjau Booking.
+                </span>
+              </div>
+              <span
+                data-testid="admin-service-photo-count"
+                className="px-2.5 py-1 rounded-lg bg-white border border-slate-200 font-mono font-bold text-[#123B67]"
+              >
+                {currentPhotos.length} / {MAX_SERVICE_PHOTOS} foto
+              </span>
+            </div>
+
+            {currentPhotos.length > 0 && (
+              <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+                {currentPhotos.map((imgUrl, idx) => (
+                  <div
+                    key={`${imgUrl}-${idx}`}
+                    data-testid={`admin-service-photo-${idx}`}
+                    className="bg-white border border-slate-200 rounded-lg overflow-hidden flex flex-col"
+                  >
+                    <div className="aspect-[4/3] bg-slate-100 relative">
+                      <img src={imgUrl} alt={`Foto ${idx + 1}`} className="w-full h-full object-cover" />
+                      {idx === 0 && (
+                        <span className="absolute top-1.5 left-1.5 px-1.5 py-0.5 rounded bg-[#123B67]/85 text-white text-[10px] font-semibold">
+                          Utama
+                        </span>
+                      )}
+                    </div>
+                    <div className="p-1.5 flex items-center justify-between gap-1 text-[10px]">
+                      {idx > 0 ? (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            const reordered = [imgUrl, ...currentPhotos.filter((_, i) => i !== idx)];
+                            setServicePhotos(reordered);
+                          }}
+                          className="text-[#1687C9] font-semibold hover:underline cursor-pointer"
+                        >
+                          Jadikan Utama
+                        </button>
+                      ) : (
+                        <span className="text-slate-400">#{idx + 1}</span>
+                      )}
+                      <button
+                        type="button"
+                        onClick={() => setServicePhotos(currentPhotos.filter((_, i) => i !== idx))}
+                        aria-label={`Hapus foto ${idx + 1}`}
+                        className="p-1 text-rose-600 hover:bg-rose-50 rounded cursor-pointer"
+                      >
+                        <Trash2 className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            <div className="flex flex-wrap items-center gap-2">
+              <input
+                type="text"
+                disabled={currentPhotos.length >= MAX_SERVICE_PHOTOS}
+                value={photoUrlInput}
+                onChange={(e) => setPhotoUrlInput(e.target.value)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    e.preventDefault();
+                    handleAddPhotoUrl(photoUrlInput);
+                  }
+                }}
+                placeholder={
+                  currentPhotos.length >= MAX_SERVICE_PHOTOS
+                    ? `Maksimal ${MAX_SERVICE_PHOTOS} foto tercapai`
+                    : 'Tempel URL foto atau unggah file di samping...'
+                }
+                className="flex-1 min-w-[200px] px-3 py-2 border border-slate-300 rounded-lg bg-white disabled:bg-slate-100"
+              />
+              <button
+                type="button"
+                disabled={currentPhotos.length >= MAX_SERVICE_PHOTOS || !photoUrlInput.trim()}
+                onClick={() => handleAddPhotoUrl(photoUrlInput)}
+                className="px-3 py-2 text-xs font-semibold text-[#123B67] bg-white border border-slate-300 hover:bg-slate-100 rounded-lg cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+              >
+                Tambah URL
+              </button>
+              <FileUploadButton
+                authToken={authToken}
+                accept="image/*"
+                label="Upload Foto"
+                disabled={currentPhotos.length >= MAX_SERVICE_PHOTOS}
+                onUploaded={(url) => handleAddPhotoUrl(url)}
+              />
+            </div>
+            {currentPhotos.length >= MAX_SERVICE_PHOTOS && (
+              <p className="text-[11px] font-medium text-amber-700">
+                Batas maksimal {MAX_SERVICE_PHOTOS} foto untuk layanan ini telah tercapai. Hapus salah satu foto untuk mengganti.
+              </p>
+            )}
           </div>
 
           <div className="text-xs">
@@ -237,6 +432,130 @@ export function AdminServicesTab({ services, categories, authToken, onRefresh }:
               onChange={(e) => setEditing({ ...editing, full_description: e.target.value })}
               className="w-full px-3 py-2 border border-slate-300 rounded-lg"
             />
+          </div>
+
+          {/* Itinerary Editor */}
+          <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-3 text-xs">
+            <div className="flex items-center justify-between gap-2">
+              <div>
+                <span className="font-bold text-[#123B67] block">Itinerary Perjalanan / Rincian Aktivitas</span>
+                <span className="text-[11px] text-slate-500">
+                  Otomatis diterjemahkan saat pengunjung memilih bahasa lain.
+                </span>
+              </div>
+              <span className="text-[11px] font-mono text-slate-500">
+                {(editing.itinerary || []).length} item
+              </span>
+            </div>
+
+            {(editing.itinerary || []).length > 0 && (
+              <div className="space-y-2">
+                {(editing.itinerary || []).map((step, idx) => (
+                  <div key={idx} className="flex items-center gap-2">
+                    <span className="w-6 text-right font-mono font-bold text-[#1687C9] shrink-0">
+                      {idx + 1}.
+                    </span>
+                    <input
+                      type="text"
+                      value={step}
+                      onChange={(e) => {
+                        const nextList = [...(editing.itinerary || [])];
+                        nextList[idx] = e.target.value;
+                        setEditing({ ...editing, itinerary: nextList });
+                      }}
+                      className="flex-1 px-3 py-1.5 border border-slate-300 rounded-lg bg-white"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const nextList = (editing.itinerary || []).filter((_, i) => i !== idx);
+                        setEditing({ ...editing, itinerary: nextList });
+                      }}
+                      aria-label={`Hapus itinerary ${idx + 1}`}
+                      className="p-1.5 text-rose-600 hover:bg-rose-50 rounded cursor-pointer"
+                    >
+                      <Trash2 className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            <div className="flex flex-wrap items-start gap-2">
+              <textarea
+                rows={2}
+                value={itineraryInput}
+                onChange={(e) => setItineraryInput(e.target.value)}
+                placeholder="Tulis 1 atau beberapa baris itinerary (pisah baris baru untuk beberapa poin)..."
+                className="flex-1 min-w-[220px] px-3 py-2 border border-slate-300 rounded-lg bg-white"
+              />
+              <button
+                type="button"
+                onClick={handleAddItineraryStep}
+                disabled={!itineraryInput.trim()}
+                className="px-3.5 py-2 text-xs font-semibold text-white bg-[#1687C9] hover:bg-[#123B67] rounded-lg cursor-pointer disabled:opacity-50"
+              >
+                Tambah Itinerary
+              </button>
+            </div>
+          </div>
+
+          {/* Fasilitas, Pengecualian & Persiapan */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+            <div>
+              <label className="block font-semibold text-[#123B67] mb-1">Fasilitas Termasuk (1 baris per poin)</label>
+              <textarea
+                rows={4}
+                value={(editing.facilities || []).join('\n')}
+                onChange={(e) => setEditing({ ...editing, facilities: e.target.value.split(/\r?\n/) })}
+                placeholder="Makan 3x sehari&#10;Dermaga snorkeling&#10;Air minum isi ulang"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
+            </div>
+            <div>
+              <label className="block font-semibold text-[#123B67] mb-1">Tidak Termasuk (1 baris per poin)</label>
+              <textarea
+                rows={4}
+                value={(editing.exclusions || []).join('\n')}
+                onChange={(e) => setEditing({ ...editing, exclusions: e.target.value.split(/\r?\n/) })}
+                placeholder="Tiket pesawat ke Sorong&#10;Kartu konservasi BLUD Rp1.000.000"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
+            </div>
+            <div>
+              <label className="block font-semibold text-[#123B67] mb-1">Syarat &amp; Persiapan (1 baris per poin)</label>
+              <textarea
+                rows={4}
+                value={(editing.requirements || []).join('\n')}
+                onChange={(e) => setEditing({ ...editing, requirements: e.target.value.split(/\r?\n/) })}
+                placeholder="Paspor / KTP berlaku&#10;Tabir surya ramah karang"
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
+            </div>
+          </div>
+
+          {/* Informasi Tambahan & Kebijakan Pembatalan */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
+            <div>
+              <label className="block font-semibold text-[#123B67] mb-1">Informasi Tambahan</label>
+              <textarea
+                rows={3}
+                value={editing.additional_info || ''}
+                onChange={(e) => setEditing({ ...editing, additional_info: e.target.value })}
+                placeholder="Catatan akses dermaga, sinyal, atau penjemputan..."
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
+            </div>
+            <div>
+              <label className="block font-semibold text-[#123B67] mb-1">Kebijakan Pembatalan</label>
+              <textarea
+                rows={3}
+                value={editing.cancellation_policy || ''}
+                onChange={(e) => setEditing({ ...editing, cancellation_policy: e.target.value })}
+                placeholder="Ketentuan refund atau perubahan jadwal..."
+                className="w-full px-3 py-2 border border-slate-300 rounded-lg"
+              />
+            </div>
           </div>
 
           <div className="flex items-center justify-between pt-2">
@@ -286,7 +605,25 @@ export function AdminServicesTab({ services, categories, authToken, onRefresh }:
                 <td className="py-3 px-4 text-right whitespace-nowrap space-x-2">
                   <button
                     type="button"
-                    onClick={() => setEditing(s)}
+                    onClick={() => {
+                      const photos = normalizeServicePhotos(s.gallery_images, s.featured_image);
+                      setPhotoUrlInput('');
+                      setItineraryInput('');
+                      setEditing({
+                        ...s,
+                        duration_label: s.duration_label || '',
+                        meeting_point: s.meeting_point || '',
+                        contact_whatsapp: s.contact_whatsapp || '',
+                        facilities: s.facilities || [],
+                        exclusions: s.exclusions || [],
+                        requirements: s.requirements || [],
+                        additional_info: s.additional_info || '',
+                        cancellation_policy: s.cancellation_policy || '',
+                        gallery_images: photos,
+                        featured_image: photos[0] || s.featured_image,
+                        itinerary: s.itinerary || [],
+                      });
+                    }}
                     className="text-[#1687C9] font-semibold hover:underline cursor-pointer"
                   >
                     Edit

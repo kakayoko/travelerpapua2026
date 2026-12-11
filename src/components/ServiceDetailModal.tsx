@@ -1,7 +1,24 @@
 import { useEffect, useState } from 'react';
-import { Check, MapPin, MessageCircle, ShieldAlert, X } from 'lucide-react';
+import {
+  Check,
+  ClipboardCheck,
+  Clock,
+  ListOrdered,
+  MapPin,
+  MessageCircle,
+  MinusCircle,
+  Navigation,
+  ShieldAlert,
+  X,
+} from 'lucide-react';
 import type { Service } from '../types';
 import { useApp } from '../context/AppContext';
+import {
+  convertIdrTextForLocale,
+  formatServicePriceLabel,
+  getCurrencyForLocale,
+  normalizeServicePhotos,
+} from '../utils/currency';
 import { getLocalizedService } from '../utils/localize';
 import { SafeImage } from './SafeImage';
 import { ShareMenu } from './ShareMenu';
@@ -39,13 +56,15 @@ export function ServiceDetailModal({ service, onClose }: ServiceDetailModalProps
 
   const loc = getLocalizedService(service, locale, data?.categories || []);
   const name = loc.name;
-  const fullDesc = loc.full_description;
-  const priceLabel = loc.price_label;
-  const gallery =
-    service.gallery_images && service.gallery_images.length > 0
-      ? service.gallery_images
-      : [service.featured_image];
-  const currentImg = gallery[activeImg] || service.featured_image;
+  const shortDesc = convertIdrTextForLocale(loc.short_description, locale);
+  const fullDesc = convertIdrTextForLocale(loc.full_description, locale);
+  const showShortSummary = Boolean(shortDesc && shortDesc.trim() && shortDesc.trim() !== fullDesc.trim());
+  const durationLabel = convertIdrTextForLocale(loc.duration_label, locale);
+  const meetingPoint = convertIdrTextForLocale(loc.meeting_point, locale);
+  const currency = getCurrencyForLocale(locale);
+  const priceLabel = formatServicePriceLabel(loc.price_label, service.price_idr, locale);
+  const gallery = normalizeServicePhotos(service.gallery_images, service.featured_image);
+  const currentImg = gallery[activeImg] || gallery[0] || service.featured_image;
 
   return (
     <div
@@ -135,19 +154,61 @@ export function ServiceDetailModal({ service, onClose }: ServiceDetailModalProps
                 >
                   {name}
                 </h3>
-                <p className="text-sm text-slate-600 leading-relaxed whitespace-pre-line">
-                  {fullDesc}
-                </p>
+                {showShortSummary && (
+                  <p className="text-sm font-medium text-[#123B67]/90 leading-relaxed">
+                    {shortDesc}
+                  </p>
+                )}
+                {fullDesc && (
+                  <p className="text-sm text-slate-600 leading-relaxed whitespace-pre-line">
+                    {fullDesc}
+                  </p>
+                )}
               </div>
 
               <div className="p-4 rounded-xl bg-[#F4F8FB] border border-slate-200/90 flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4">
-                <span className="text-xs font-medium text-slate-500 whitespace-nowrap shrink-0">
-                  {t('services.transparent_rate')}
-                </span>
-                <span className="text-base sm:text-lg font-extrabold text-[#123B67] tabular-nums sm:text-right">
+                <div className="flex items-center gap-2 shrink-0">
+                  <span className="text-xs font-medium text-slate-500 whitespace-nowrap">
+                    {t('services.transparent_rate')}
+                  </span>
+                  <span
+                    data-testid="service-detail-currency-badge"
+                    className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white border border-slate-200 font-mono text-[11px] font-bold text-[#1687C9]"
+                  >
+                    <span>{currency.symbol}</span>
+                    <span>{currency.code}</span>
+                  </span>
+                </div>
+                <span
+                  data-testid="service-detail-price"
+                  className="text-base sm:text-lg font-extrabold text-[#123B67] tabular-nums sm:text-right"
+                >
                   {priceLabel}
                 </span>
               </div>
+
+              {(durationLabel || meetingPoint) && (
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                  {durationLabel && (
+                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 space-y-0.5">
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                        <Clock className="w-3.5 h-3.5 text-[#1687C9]" aria-hidden="true" />
+                        <span>{t('services.duration_label')}</span>
+                      </span>
+                      <p className="text-xs sm:text-sm font-semibold text-[#123B67]">{durationLabel}</p>
+                    </div>
+                  )}
+                  {meetingPoint && (
+                    <div className="p-3 rounded-xl bg-slate-50 border border-slate-200/80 space-y-0.5">
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-slate-500">
+                        <Navigation className="w-3.5 h-3.5 text-[#1687C9]" aria-hidden="true" />
+                        <span>{t('services.meeting_point')}</span>
+                      </span>
+                      <p className="text-xs sm:text-sm font-semibold text-[#123B67]">{meetingPoint}</p>
+                    </div>
+                  )}
+                </div>
+              )}
 
               {loc.facilities.length > 0 && (
                 <div className="pt-3 border-t border-slate-200/80 space-y-2.5">
@@ -158,7 +219,59 @@ export function ServiceDetailModal({ service, onClose }: ServiceDetailModalProps
                     {loc.facilities.map((fac, idx) => (
                       <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
                         <Check className="w-4 h-4 text-[#1687C9] shrink-0 mt-0.5" aria-hidden="true" />
-                        <span>{fac}</span>
+                        <span>{convertIdrTextForLocale(fac, locale)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {loc.itinerary && loc.itinerary.length > 0 && (
+                <div className="pt-3 border-t border-slate-200/80 space-y-2.5">
+                  <h4 className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#123B67]">
+                    <ListOrdered className="w-3.5 h-3.5 text-[#1687C9]" aria-hidden="true" />
+                    <span>{t('services.itinerary')}</span>
+                  </h4>
+                  <ol className="space-y-1.5">
+                    {loc.itinerary.map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
+                        <span className="font-mono text-[11px] font-bold text-[#1687C9] shrink-0 mt-0.5 tabular-nums">
+                          {idx + 1}.
+                        </span>
+                        <span>{convertIdrTextForLocale(item, locale)}</span>
+                      </li>
+                    ))}
+                  </ol>
+                </div>
+              )}
+
+              {loc.exclusions && loc.exclusions.length > 0 && (
+                <div className="pt-3 border-t border-slate-200/80 space-y-2.5">
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-[#123B67]">
+                    {t('services.exclusions')}
+                  </h4>
+                  <ul className="space-y-1.5">
+                    {loc.exclusions.map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-600">
+                        <MinusCircle className="w-4 h-4 text-slate-400 shrink-0 mt-0.5" aria-hidden="true" />
+                        <span>{convertIdrTextForLocale(item, locale)}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
+              {loc.requirements && loc.requirements.length > 0 && (
+                <div className="pt-3 border-t border-slate-200/80 space-y-2.5">
+                  <h4 className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#123B67]">
+                    <ClipboardCheck className="w-3.5 h-3.5 text-[#1687C9]" aria-hidden="true" />
+                    <span>{t('services.requirements')}</span>
+                  </h4>
+                  <ul className="space-y-1.5">
+                    {loc.requirements.map((item, idx) => (
+                      <li key={idx} className="flex items-start gap-2 text-xs sm:text-sm text-slate-700">
+                        <span className="font-mono text-[11px] font-bold text-[#1687C9] shrink-0 mt-0.5">•</span>
+                        <span>{convertIdrTextForLocale(item, locale)}</span>
                       </li>
                     ))}
                   </ul>
@@ -170,8 +283,8 @@ export function ServiceDetailModal({ service, onClose }: ServiceDetailModalProps
                   <h4 className="text-xs font-bold uppercase tracking-wider text-[#123B67]">
                     {t('services.additional_info')}
                   </h4>
-                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                    {loc.additional_info}
+                  <p className="text-xs sm:text-sm text-slate-600 leading-relaxed whitespace-pre-line">
+                    {convertIdrTextForLocale(loc.additional_info, locale)}
                   </p>
                 </div>
               )}
@@ -182,7 +295,9 @@ export function ServiceDetailModal({ service, onClose }: ServiceDetailModalProps
                     <ShieldAlert className="w-3.5 h-3.5 text-[#1687C9]" aria-hidden="true" />
                     <span>{t('services.cancellation')}</span>
                   </div>
-                  <p className="text-xs text-slate-600 leading-relaxed">{loc.cancellation_policy}</p>
+                  <p className="text-xs text-slate-600 leading-relaxed whitespace-pre-line">
+                    {convertIdrTextForLocale(loc.cancellation_policy, locale)}
+                  </p>
                 </div>
               )}
             </div>

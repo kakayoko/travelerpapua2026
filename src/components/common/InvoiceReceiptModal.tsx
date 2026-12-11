@@ -1,6 +1,6 @@
 import { Printer, Receipt, X } from 'lucide-react';
 import type { Booking, PaymentBankAccount, PaymentTransaction } from '../../types';
-import { formatIdr } from '../../utils/validation';
+import { formatCurrencyForLocale } from '../../utils/currency';
 import { getPaymentStatusLabel } from '../../utils/i18n';
 import { getLocalizedService } from '../../utils/localize';
 import { useApp } from '../../context/AppContext';
@@ -102,7 +102,7 @@ export function InvoiceReceiptModal({ booking, payments, banks = [], onClose }: 
                     {booking.guests_count} {t('portal.participants_unit')}
                   </td>
                   <td className="py-3 px-4 text-right font-mono font-bold text-[#123B67] tabular-nums">
-                    {formatIdr(booking.total_amount)}
+                    {formatCurrencyForLocale(booking.total_amount, locale)}
                   </td>
                 </tr>
               </tbody>
@@ -113,19 +113,19 @@ export function InvoiceReceiptModal({ booking, payments, banks = [], onClose }: 
             <div className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
               <p className="text-slate-500">{t('invoice.min_dp')}</p>
               <p className="text-sm font-bold font-mono text-[#123B67] mt-0.5 tabular-nums">
-                {formatIdr(booking.dp_required_amount)}
+                {formatCurrencyForLocale(booking.dp_required_amount, locale)}
               </p>
             </div>
             <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-200">
               <p className="text-emerald-700">{t('invoice.verified_paid')}</p>
               <p className="text-sm font-bold font-mono text-emerald-800 mt-0.5 tabular-nums">
-                {formatIdr(booking.paid_amount)}
+                {formatCurrencyForLocale(booking.paid_amount, locale)}
               </p>
             </div>
             <div className="p-3.5 rounded-xl bg-sky-50 border border-sky-200">
               <p className="text-[#123B67]">{t('invoice.remaining')}</p>
               <p className="text-sm font-bold font-mono text-[#1687C9] mt-0.5 tabular-nums">
-                {formatIdr(booking.remaining_amount)}
+                {formatCurrencyForLocale(booking.remaining_amount, locale)}
               </p>
             </div>
           </div>
@@ -149,7 +149,9 @@ export function InvoiceReceiptModal({ booking, payments, banks = [], onClose }: 
                       </p>
                     </div>
                     <div className="text-right">
-                      <p className="font-mono font-bold text-[#123B67] tabular-nums">{formatIdr(p.amount)}</p>
+                      <p className="font-mono font-bold text-[#123B67] tabular-nums">
+                        {formatCurrencyForLocale(p.amount, locale)}
+                      </p>
                       <p
                         className={`text-[11px] font-semibold ${
                           p.status === 'verified'

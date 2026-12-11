@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Search } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { formatCurrencyForLocale } from '../utils/currency';
 import { getLocalizedCategory, getLocalizedService } from '../utils/localize';
 import { EbookSlider } from '../components/EbookSlider';
 import { ServiceCard } from '../components/ServiceCard';
@@ -134,9 +135,11 @@ export function ExplorePage() {
                   className="w-full px-3.5 py-2.5 text-sm border border-slate-200 rounded-lg bg-white text-[#123B67] focus:outline-none focus:ring-2 focus:ring-[#1687C9]"
                 >
                   <option value="all">{t('services.filter_price')}</option>
-                  <option value="under_500k">{t('services.price_under_500k')}</option>
-                  <option value="500k_2m">{t('services.price_500k_2m')}</option>
-                  <option value="above_2m">{t('services.price_above_2m')}</option>
+                  <option value="under_500k">&lt; {formatCurrencyForLocale(500000, locale)}</option>
+                  <option value="500k_2m">
+                    {formatCurrencyForLocale(500000, locale)} – {formatCurrencyForLocale(2000000, locale)}
+                  </option>
+                  <option value="above_2m">&gt; {formatCurrencyForLocale(2000000, locale)}</option>
                 </select>
               </div>
 

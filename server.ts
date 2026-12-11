@@ -28,6 +28,7 @@ import {
   canDeleteUser,
 } from './src/utils/validation';
 import { computeBookingAmounts } from './src/utils/travelSystem';
+import { normalizeItinerary, normalizeServicePhotos } from './src/utils/currency';
 import type { BookingStatus, EbookCurrency, EbookOrderStatus, User } from './src/types';
 import {
   APP_ROOT,
@@ -666,6 +667,12 @@ async function startServer() {
     const now = new Date().toISOString();
     const baseSlug = slugify(String(name));
     const uniqueSlug = db.services.some((s) => s.slug === baseSlug) ? `${baseSlug}-${Date.now()}` : baseSlug;
+    const defaultImg = '/src/assets/images/dampier_homestay_1796791820739.jpg';
+    const galleryImages = normalizeServicePhotos(
+      Array.isArray(req.body.gallery_images) ? req.body.gallery_images : [],
+      String(req.body.featured_image || '').trim() || defaultImg
+    );
+    const featuredImage = galleryImages[0] || defaultImg;
     const item = {
       id: nextId(db.services),
       category_id: category.id,
@@ -678,14 +685,17 @@ async function startServer() {
       price_idr: price_idr !== null && price_idr !== undefined && price_idr !== '' ? Number(price_idr) : null,
       price_label: String(price_label || 'Hubungi kami untuk tarif').trim(),
       location: String(location).trim(),
-      facilities: Array.isArray(req.body.facilities) ? req.body.facilities : [],
+      duration_label: String(req.body.duration_label || '').trim(),
+      meeting_point: String(req.body.meeting_point || '').trim(),
+      itinerary: normalizeItinerary(req.body.itinerary),
+      exclusions: normalizeItinerary(req.body.exclusions),
+      requirements: normalizeItinerary(req.body.requirements),
+      facilities: normalizeItinerary(req.body.facilities),
       additional_info: String(req.body.additional_info || '').trim(),
       cancellation_policy: String(req.body.cancellation_policy || '').trim(),
       contact_whatsapp: String(req.body.contact_whatsapp || db.website_settings.whatsapp_link).trim(),
-      featured_image: String(req.body.featured_image || '/src/assets/images/dampier_homestay_1796791820739.jpg'),
-      gallery_images: Array.isArray(req.body.gallery_images)
-        ? req.body.gallery_images
-        : [String(req.body.featured_image || '/src/assets/images/dampier_homestay_1796791820739.jpg')],
+      featured_image: featuredImage,
+      gallery_images: galleryImages.length > 0 ? galleryImages : [featuredImage],
       is_published: req.body.is_published !== false,
       is_featured: Boolean(req.body.is_featured),
       sort_order: Number(req.body.sort_order || db.services.length + 1),
@@ -719,15 +729,88 @@ async function startServer() {
     const existing = db.services[idx];
     const catId = Number(req.body.category_id ?? existing.category_id);
     const category = db.service_categories.find((c) => c.id === catId);
-    const updated = clearEntityTranslations({
+    const incomingGallery = Array.isArray(req.body.gallery_images)
+      ? req.body.gallery_images
+      : existing.gallery_images;
+    const incomingFeatured =
+      req.body.featured_image !== undefined ? String(req.body.featured_image || '').trim() : existing.featured_image;
+    const galleryImages = normalizeServicePhotos(incomingGallery, incomingFeatured);
+    const featuredImage = galleryImages[0] || incomingFeatured || existing.featured_image;
+    const itinerary =
+      req.body.itinerary !== undefined ? normalizeItinerary(req.body.itinerary) : existing.itinerary || [];
+    const facilities =
+      req.body.facilities !== undefined ? normalizeItinerary(req.body.facilities) : existing.facilities || [];
+    const exclusions =
+      req.body.exclusions !== undefined ? normalizeItinerary(req.body.exclusions) : existing.exclusions || [];
+    const requirements =
+      req.body.requirements !== undefined ? normalizeItinerary(req.body.requirements) : existing.requirements || [];
+
+    const nextDuration =
+      req.body.duration_label !== undefined ? String(req.body.duration_label || '').trim() : existing.duration_label || '';
+    const nextMeetingPoint =
+      req.body.meeting_point !== undefined ? String(req.body.meeting_point || '').trim() : existing.meeting_point || '';
+    const nextAdditionalInfo =
+      req.body.additional_info !== undefined ? String(req.body.additional_info || '').trim() : existing.additional_info || '';
+    const nextCancellationPolicy =
+      req.body.cancellation_policy !== undefined
+        ? String(req.body.cancellation_policy || '').trim()
+        : existing.cancellation_policy || '';
+    const nextWhatsapp =
+      req.body.contact_whatsapp !== undefined
+        ? String(req.body.contact_whatsapp || '').trim()
+        : existing.contact_whatsapp || '';
+
+    const updatedBase = {
       ...existing,
       ...req.body,
       id: existing.id,
       category_id: catId,
       category_name: category?.name ?? existing.category_name,
       category_slug: category?.slug ?? existing.category_slug,
+      duration_label: nextDuration,
+      meeting_point: nextMeetingPoint,
+      additional_info: nextAdditionalInfo,
+      cancellation_policy: nextCancellationPolicy,
+      contact_whatsapp: nextWhatsapp,
+      featured_image: featuredImage,
+      gallery_images: galleryImages.length > 0 ? galleryImages : [featuredImage],
+      itinerary,
+      facilities,
+      exclusions,
+      requirements,
       updated_at: new Date().toISOString(),
-    });
+    };
+
+    const strChanged = (a?: string, b?: string) => (a || '').trim() !== (b || '').trim();
+    const arrChanged = (a?: string[], b?: string[]) =>
+      JSON.stringify(a || []) !== JSON.stringify(b || []);
+
+    const preservedTranslations = existing.translations ? { ...existing.translations } : undefined;
+    if (preservedTranslations) {
+      for (const locKey of Object.keys(preservedTranslations) as Array<keyof typeof preservedTranslations>) {
+        const entry = { ...(preservedTranslations[locKey] || {}) };
+        if (strChanged(existing.name, updatedBase.name)) delete entry.name;
+        if (strChanged(existing.category_name, updatedBase.category_name)) delete entry.category_name;
+        if (strChanged(existing.location, updatedBase.location)) delete entry.location;
+        if (strChanged(existing.short_description, updatedBase.short_description)) delete entry.short_description;
+        if (strChanged(existing.full_description, updatedBase.full_description)) delete entry.full_description;
+        if (strChanged(existing.price_label, updatedBase.price_label)) delete entry.price_label;
+        if (strChanged(existing.duration_label, updatedBase.duration_label)) delete entry.duration_label;
+        if (strChanged(existing.meeting_point, updatedBase.meeting_point)) delete entry.meeting_point;
+        if (strChanged(existing.additional_info, updatedBase.additional_info)) delete entry.additional_info;
+        if (strChanged(existing.cancellation_policy, updatedBase.cancellation_policy)) delete entry.cancellation_policy;
+        if (arrChanged(existing.itinerary, updatedBase.itinerary)) delete entry.itinerary;
+        if (arrChanged(existing.facilities, updatedBase.facilities)) delete entry.facilities;
+        if (arrChanged(existing.exclusions, updatedBase.exclusions)) delete entry.exclusions;
+        if (arrChanged(existing.requirements, updatedBase.requirements)) delete entry.requirements;
+        preservedTranslations[locKey] = entry;
+      }
+    }
+
+    const updated = {
+      ...updatedBase,
+      translations: preservedTranslations,
+    };
     db.services[idx] = updated;
     appendLog(db, {
       user_id: req.authUser!.id,
